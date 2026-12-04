@@ -1,0 +1,4116 @@
+{
+  "test": {
+    "ppo": {
+      "episodes": 40,
+      "success_rate": 0.725,
+      "collision_rate": 0.0,
+      "mean_time_s": 81.61,
+      "path_efficiency": 0.603,
+      "override_rate": 0.3422,
+      "mean_return": -2.31,
+      "rows": [
+        {
+          "task": "static_obstacles",
+          "arrived": false,
+          "collided": false,
+          "time_s": 225.6,
+          "path_m": 18.97,
+          "route_m": 103.42,
+          "return": -162.57,
+          "override_rate": 0.9158
+        },
+        {
+          "task": "random:radiology_waiting",
+          "arrived": true,
+          "collided": false,
+          "time_s": 40.35,
+          "path_m": 25.56,
+          "route_m": 21.18,
+          "return": 22.23,
+          "override_rate": 0.2327
+        },
+        {
+          "task": "dynamic_pedestrians",
+          "arrived": true,
+          "collided": false,
+          "time_s": 99.95,
+          "path_m": 55.61,
+          "route_m": 18.05,
+          "return": 13.18,
+          "override_rate": 0.482
+        },
+        {
+          "task": "static_obstacles",
+          "arrived": false,
+          "collided": false,
+          "time_s": 225.6,
+          "path_m": 137.52,
+          "route_m": 13.69,
+          "return": -12.29,
+          "override_rate": 0.434
+        },
+        {
+          "task": "static_obstacles",
+          "arrived": false,
+          "collided": false,
+          "time_s": 225.6,
+          "path_m": 97.58,
+          "route_m": 108.29,
+          "return": -31.48,
+          "override_rate": 0.5754
+        },
+        {
+          "task": "static_obstacles",
+          "arrived": false,
+          "collided": false,
+          "time_s": 225.6,
+          "path_m": 138.29,
+          "route_m": 78.1,
+          "return": -17.24,
+          "override_rate": 0.4047
+        },
+        {
+          "task": "random:nurse_station_2",
+          "arrived": true,
+          "collided": false,
+          "time_s": 58.6,
+          "path_m": 44.14,
+          "route_m": 32.9,
+          "return": 26.97,
+          "override_rate": 0.6724
+        },
+        {
+          "task": "random:patient_sorting",
+          "arrived": true,
+          "collided": false,
+          "time_s": 45.0,
+          "path_m": 21.61,
+          "route_m": 2.09,
+          "return": 1.58,
+          "override_rate": 0.4778
+        },
+        {
+          "task": "dynamic_pedestrians",
+          "arrived": true,
+          "collided": false,
+          "time_s": 163.7,
+          "path_m": 58.85,
+          "route_m": 24.11,
+          "return": -53.87,
+          "override_rate": 0.3348
+        },
+        {
+          "task": "complex",
+          "arrived": false,
+          "collided": false,
+          "time_s": 235.9,
+          "path_m": 133.28,
+          "route_m": 62.25,
+          "return": -101.59,
+          "override_rate": 0.3853
+        },
+        {
+          "task": "random:ed_waiting",
+          "arrived": true,
+          "collided": false,
+          "time_s": 19.05,
+          "path_m": 17.88,
+          "route_m": 16.72,
+          "return": 23.31,
+          "override_rate": 0.1571
+        },
+        {
+          "task": "random:xray_control",
+          "arrived": true,
+          "collided": false,
+          "time_s": 45.7,
+          "path_m": 43.56,
+          "route_m": 44.22,
+          "return": 45.47,
+          "override_rate": 0.1729
+        },
+        {
+          "task": "static_obstacles",
+          "arrived": false,
+          "collided": false,
+          "time_s": 225.6,
+          "path_m": 124.41,
+          "route_m": 70.23,
+          "return": -13.21,
+          "override_rate": 0.3936
+        },
+        {
+          "task": "random:shared_space_2",
+          "arrived": true,
+          "collided": false,
+          "time_s": 35.55,
+          "path_m": 37.08,
+          "route_m": 37.29,
+          "return": 42.63,
+          "override_rate": 0.0618
+        },
+        {
+          "task": "complex",
+          "arrived": true,
+          "collided": false,
+          "time_s": 124.0,
+          "path_m": 74.59,
+          "route_m": 26.38,
+          "return": 29.5,
+          "override_rate": 0.404
+        },
+        {
+          "task": "random:ambulance_entrance",
+          "arrived": true,
+          "collided": false,
+          "time_s": 7.8,
+          "path_m": 6.03,
+          "route_m": 6.05,
+          "return": 13.92,
+          "override_rate": 0.3462
+        },
+        {
+          "task": "random:space_2",
+          "arrived": true,
+          "collided": false,
+          "time_s": 27.15,
+          "path_m": 26.39,
+          "route_m": 26.67,
+          "return": 31.8,
+          "override_rate": 0.1581
+        },
+        {
+          "task": "dynamic_pedestrians",
+          "arrived": true,
+          "collided": false,
+          "time_s": 113.45,
+          "path_m": 54.0,
+          "route_m": 15.3,
+          "return": -11.5,
+          "override_rate": 0.6749
+        },
+        {
+          "task": "complex",
+          "arrived": true,
+          "collided": false,
+          "time_s": 184.75,
+          "path_m": 74.92,
+          "route_m": 26.02,
+          "return": -15.86,
+          "override_rate": 0.3512
+        },
+        {
+          "task": "static_obstacles",
+          "arrived": true,
+          "collided": false,
+          "time_s": 102.4,
+          "path_m": 107.43,
+          "route_m": 91.92,
+          "return": 63.1,
+          "override_rate": 0.0566
+        },
+        {
+          "task": "complex",
+          "arrived": true,
+          "collided": false,
+          "time_s": 167.4,
+          "path_m": 161.84,
+          "route_m": 39.62,
+          "return": 47.02,
+          "override_rate": 0.1643
+        },
+        {
+          "task": "static_obstacles",
+          "arrived": true,
+          "collided": false,
+          "time_s": 117.25,
+          "path_m": 123.15,
+          "route_m": 15.09,
+          "return": 61.36,
+          "override_rate": 0.0537
+        },
+        {
+          "task": "random:sample_withdrawal",
+          "arrived": true,
+          "collided": false,
+          "time_s": 66.8,
+          "path_m": 21.03,
+          "route_m": 21.84,
+          "return": -19.88,
+          "override_rate": 0.3593
+        },
+        {
+          "task": "static_obstacles",
+          "arrived": false,
+          "collided": false,
+          "time_s": 225.6,
+          "path_m": 120.53,
+          "route_m": 64.49,
+          "return": -15.58,
+          "override_rate": 0.4832
+        },
+        {
+          "task": "complex",
+          "arrived": true,
+          "collided": false,
+          "time_s": 167.45,
+          "path_m": 75.59,
+          "route_m": 26.53,
+          "return": 15.28,
+          "override_rate": 0.4907
+        },
+        {
+          "task": "static_obstacles",
+          "arrived": false,
+          "collided": false,
+          "time_s": 225.6,
+          "path_m": 86.0,
+          "route_m": 96.71,
+          "return": -40.24,
+          "override_rate": 0.6192
+        },
+        {
+          "task": "static_obstacles",
+          "arrived": true,
+          "collided": false,
+          "time_s": 133.3,
+          "path_m": 131.79,
+          "route_m": 15.31,
+          "return": 52.01,
+          "override_rate": 0.1058
+        },
+        {
+          "task": "random:retail",
+          "arrived": true,
+          "collided": false,
+          "time_s": 77.0,
+          "path_m": 41.34,
+          "route_m": 13.91,
+          "return": 14.5,
+          "override_rate": 0.1857
+        },
+        {
+          "task": "random:labs_waiting",
+          "arrived": true,
+          "collided": false,
+          "time_s": 19.45,
+          "path_m": 18.32,
+          "route_m": 18.24,
+          "return": 25.44,
+          "override_rate": 0.0872
+        },
+        {
+          "task": "static_obstacles",
+          "arrived": false,
+          "collided": false,
+          "time_s": 225.6,
+          "path_m": 91.85,
+          "route_m": 18.02,
+          "return": -38.65,
+          "override_rate": 0.6046
+        },
+        {
+          "task": "dynamic_pedestrians",
+          "arrived": true,
+          "collided": false,
+          "time_s": 83.55,
+          "path_m": 56.74,
+          "route_m": 6.99,
+          "return": 36.37,
+          "override_rate": 0.2823
+        },
+        {
+          "task": "random:nurse_station_2",
+          "arrived": true,
+          "collided": false,
+          "time_s": 50.0,
+          "path_m": 32.66,
+          "route_m": 18.84,
+          "return": 29.51,
+          "override_rate": 0.134
+        },
+        {
+          "task": "random:doctors_rest",
+          "arrived": true,
+          "collided": false,
+          "time_s": 21.45,
+          "path_m": 22.14,
+          "route_m": 22.34,
+          "return": 29.69,
+          "override_rate": 0.0465
+        },
+        {
+          "task": "random:inquiries",
+          "arrived": true,
+          "collided": false,
+          "time_s": 7.75,
+          "path_m": 6.55,
+          "route_m": 6.85,
+          "return": 15.32,
+          "override_rate": 0.1923
+        },
+        {
+          "task": "random:ambulance_entrance",
+          "arrived": false,
+          "collided": false,
+          "time_s": 93.0,
+          "path_m": 9.5,
+          "route_m": 5.71,
+          "return": -72.18,
+          "override_rate": 0.229
+        },
+        {
+          "task": "dynamic_pedestrians",
+          "arrived": true,
+          "collided": false,
+          "time_s": 131.1,
+          "path_m": 54.05,
+          "route_m": 7.4,
+          "return": -21.69,
+          "override_rate": 0.5248
+        },
+        {
+          "task": "complex",
+          "arrived": false,
+          "collided": false,
+          "time_s": 235.9,
+          "path_m": 26.05,
+          "route_m": 46.62,
+          "return": -149.81,
+          "override_rate": 0.8415
+        },
+        {
+          "task": "random:clinic_3",
+          "arrived": true,
+          "collided": false,
+          "time_s": 26.8,
+          "path_m": 27.21,
+          "route_m": 27.28,
+          "return": 33.55,
+          "override_rate": 0.0784
+        },
+        {
+          "task": "complex",
+          "arrived": true,
+          "collided": false,
+          "time_s": 176.2,
+          "path_m": 94.24,
+          "route_m": 31.7,
+          "return": 1.52,
+          "override_rate": 0.2509
+        },
+        {
+          "task": "random:main_reading",
+          "arrived": true,
+          "collided": false,
+          "time_s": 53.7,
+          "path_m": 27.96,
+          "route_m": 23.64,
+          "return": 9.85,
+          "override_rate": 0.2626
+        }
+      ]
+    },
+    "pure_pursuit": {
+      "episodes": 40,
+      "success_rate": 0.775,
+      "collision_rate": 0.0,
+      "mean_time_s": 76.21,
+      "path_efficiency": 0.607,
+      "override_rate": 0.2784,
+      "mean_return": 11.23,
+      "rows": [
+        {
+          "task": "static_obstacles",
+          "arrived": false,
+          "collided": false,
+          "time_s": 225.6,
+          "path_m": 151.21,
+          "route_m": 78.6,
+          "return": -16.14,
+          "override_rate": 0.3582
+        },
+        {
+          "task": "random:radiology_waiting",
+          "arrived": true,
+          "collided": false,
+          "time_s": 40.6,
+          "path_m": 25.18,
+          "route_m": 21.09,
+          "return": 20.02,
+          "override_rate": 0.2956
+        },
+        {
+          "task": "dynamic_pedestrians",
+          "arrived": true,
+          "collided": false,
+          "time_s": 111.1,
+          "path_m": 52.94,
+          "route_m": 5.45,
+          "return": -16.33,
+          "override_rate": 0.8218
+        },
+        {
+          "task": "static_obstacles",
+          "arrived": false,
+          "collided": false,
+          "time_s": 225.6,
+          "path_m": 186.82,
+          "route_m": 13.67,
+          "return": 9.85,
+          "override_rate": 0.219
+        },
+        {
+          "task": "static_obstacles",
+          "arrived": false,
+          "collided": false,
+          "time_s": 225.6,
+          "path_m": 96.25,
+          "route_m": 108.29,
+          "return": -32.52,
+          "override_rate": 0.586
+        },
+        {
+          "task": "static_obstacles",
+          "arrived": false,
+          "collided": false,
+          "time_s": 225.6,
+          "path_m": 136.12,
+          "route_m": 78.12,
+          "return": -20.32,
+          "override_rate": 0.43
+        },
+        {
+          "task": "random:nurse_station_2",
+          "arrived": true,
+          "collided": false,
+          "time_s": 51.35,
+          "path_m": 43.27,
+          "route_m": 30.1,
+          "return": 42.73,
+          "override_rate": 0.1342
+        },
+        {
+          "task": "random:patient_sorting",
+          "arrived": true,
+          "collided": false,
+          "time_s": 21.6,
+          "path_m": 18.18,
+          "route_m": 6.72,
+          "return": 23.03,
+          "override_rate": 0.2037
+        },
+        {
+          "task": "dynamic_pedestrians",
+          "arrived": true,
+          "collided": false,
+          "time_s": 104.0,
+          "path_m": 53.18,
+          "route_m": 5.4,
+          "return": 8.01,
+          "override_rate": 0.2788
+        },
+        {
+          "task": "complex",
+          "arrived": true,
+          "collided": false,
+          "time_s": 167.15,
+          "path_m": 92.33,
+          "route_m": 23.37,
+          "return": 4.37,
+          "override_rate": 0.3349
+        },
+        {
+          "task": "random:ed_waiting",
+          "arrived": true,
+          "collided": false,
+          "time_s": 17.6,
+          "path_m": 16.3,
+          "route_m": 16.72,
+          "return": 23.96,
+          "override_rate": 0.1136
+        },
+        {
+          "task": "random:xray_control",
+          "arrived": true,
+          "collided": false,
+          "time_s": 42.65,
+          "path_m": 43.07,
+          "route_m": 44.22,
+          "return": 47.27,
+          "override_rate": 0.1148
+        },
+        {
+          "task": "static_obstacles",
+          "arrived": false,
+          "collided": false,
+          "time_s": 225.6,
+          "path_m": 118.38,
+          "route_m": 70.49,
+          "return": -28.27,
+          "override_rate": 0.4929
+        },
+        {
+          "task": "random:shared_space_2",
+          "arrived": true,
+          "collided": false,
+          "time_s": 34.55,
+          "path_m": 36.29,
+          "route_m": 37.29,
+          "return": 43.73,
+          "override_rate": 0.0058
+        },
+        {
+          "task": "complex",
+          "arrived": true,
+          "collided": false,
+          "time_s": 113.8,
+          "path_m": 72.88,
+          "route_m": 26.41,
+          "return": 37.73,
+          "override_rate": 0.2671
+        },
+        {
+          "task": "random:ambulance_entrance",
+          "arrived": true,
+          "collided": false,
+          "time_s": 7.75,
+          "path_m": 5.85,
+          "route_m": 6.05,
+          "return": 14.27,
+          "override_rate": 0.2564
+        },
+        {
+          "task": "random:space_2",
+          "arrived": true,
+          "collided": false,
+          "time_s": 25.55,
+          "path_m": 25.85,
+          "route_m": 26.67,
+          "return": 33.06,
+          "override_rate": 0.082
+        },
+        {
+          "task": "dynamic_pedestrians",
+          "arrived": true,
+          "collided": false,
+          "time_s": 90.75,
+          "path_m": 53.13,
+          "route_m": 5.4,
+          "return": 18.43,
+          "override_rate": 0.609
+        },
+        {
+          "task": "complex",
+          "arrived": true,
+          "collided": false,
+          "time_s": 96.2,
+          "path_m": 70.8,
+          "route_m": 26.02,
+          "return": 48.13,
+          "override_rate": 0.2775
+        },
+        {
+          "task": "static_obstacles",
+          "arrived": true,
+          "collided": false,
+          "time_s": 113.5,
+          "path_m": 119.21,
+          "route_m": 88.59,
+          "return": 63.94,
+          "override_rate": 0.0167
+        },
+        {
+          "task": "complex",
+          "arrived": true,
+          "collided": false,
+          "time_s": 181.85,
+          "path_m": 158.37,
+          "route_m": 27.92,
+          "return": 39.4,
+          "override_rate": 0.1171
+        },
+        {
+          "task": "static_obstacles",
+          "arrived": true,
+          "collided": false,
+          "time_s": 114.95,
+          "path_m": 120.83,
+          "route_m": 15.13,
+          "return": 63.89,
+          "override_rate": 0.0148
+        },
+        {
+          "task": "random:sample_withdrawal",
+          "arrived": true,
+          "collided": false,
+          "time_s": 68.3,
+          "path_m": 20.75,
+          "route_m": 21.4,
+          "return": -20.62,
+          "override_rate": 0.2753
+        },
+        {
+          "task": "static_obstacles",
+          "arrived": false,
+          "collided": false,
+          "time_s": 225.6,
+          "path_m": 118.03,
+          "route_m": 64.52,
+          "return": -17.66,
+          "override_rate": 0.4969
+        },
+        {
+          "task": "complex",
+          "arrived": true,
+          "collided": false,
+          "time_s": 84.7,
+          "path_m": 71.66,
+          "route_m": 26.53,
+          "return": 58.24,
+          "override_rate": 0.1877
+        },
+        {
+          "task": "static_obstacles",
+          "arrived": false,
+          "collided": false,
+          "time_s": 225.6,
+          "path_m": 85.12,
+          "route_m": 96.75,
+          "return": -42.84,
+          "override_rate": 0.6423
+        },
+        {
+          "task": "static_obstacles",
+          "arrived": true,
+          "collided": false,
+          "time_s": 128.55,
+          "path_m": 130.09,
+          "route_m": 94.98,
+          "return": 56.83,
+          "override_rate": 0.056
+        },
+        {
+          "task": "random:retail",
+          "arrived": true,
+          "collided": false,
+          "time_s": 59.65,
+          "path_m": 40.87,
+          "route_m": 22.52,
+          "return": 30.61,
+          "override_rate": 0.2596
+        },
+        {
+          "task": "random:labs_waiting",
+          "arrived": true,
+          "collided": false,
+          "time_s": 18.3,
+          "path_m": 17.46,
+          "route_m": 18.24,
+          "return": 25.46,
+          "override_rate": 0.1038
+        },
+        {
+          "task": "static_obstacles",
+          "arrived": false,
+          "collided": false,
+          "time_s": 225.6,
+          "path_m": 91.27,
+          "route_m": 18.1,
+          "return": -36.21,
+          "override_rate": 0.6108
+        },
+        {
+          "task": "dynamic_pedestrians",
+          "arrived": true,
+          "collided": false,
+          "time_s": 86.7,
+          "path_m": 53.26,
+          "route_m": 6.34,
+          "return": 22.6,
+          "override_rate": 0.4487
+        },
+        {
+          "task": "random:nurse_station_2",
+          "arrived": true,
+          "collided": false,
+          "time_s": 108.25,
+          "path_m": 85.0,
+          "route_m": 32.21,
+          "return": 7.46,
+          "override_rate": 0.1994
+        },
+        {
+          "task": "random:doctors_rest",
+          "arrived": true,
+          "collided": false,
+          "time_s": 21.0,
+          "path_m": 21.87,
+          "route_m": 22.34,
+          "return": 30.24,
+          "override_rate": 0.0
+        },
+        {
+          "task": "random:inquiries",
+          "arrived": true,
+          "collided": false,
+          "time_s": 7.2,
+          "path_m": 6.33,
+          "route_m": 6.85,
+          "return": 15.63,
+          "override_rate": 0.1389
+        },
+        {
+          "task": "random:ambulance_entrance",
+          "arrived": true,
+          "collided": false,
+          "time_s": 80.2,
+          "path_m": 13.11,
+          "route_m": 3.06,
+          "return": -44.8,
+          "override_rate": 0.308
+        },
+        {
+          "task": "dynamic_pedestrians",
+          "arrived": true,
+          "collided": false,
+          "time_s": 99.6,
+          "path_m": 52.98,
+          "route_m": 30.55,
+          "return": 9.51,
+          "override_rate": 0.3112
+        },
+        {
+          "task": "complex",
+          "arrived": false,
+          "collided": false,
+          "time_s": 235.9,
+          "path_m": 95.39,
+          "route_m": 62.08,
+          "return": -114.52,
+          "override_rate": 0.4239
+        },
+        {
+          "task": "random:clinic_3",
+          "arrived": true,
+          "collided": false,
+          "time_s": 27.45,
+          "path_m": 26.17,
+          "route_m": 27.28,
+          "return": 31.73,
+          "override_rate": 0.1127
+        },
+        {
+          "task": "complex",
+          "arrived": true,
+          "collided": false,
+          "time_s": 201.45,
+          "path_m": 87.0,
+          "route_m": 30.63,
+          "return": -18.43,
+          "override_rate": 0.3747
+        },
+        {
+          "task": "random:main_reading",
+          "arrived": true,
+          "collided": false,
+          "time_s": 36.35,
+          "path_m": 26.76,
+          "route_m": 24.08,
+          "return": 27.64,
+          "override_rate": 0.1566
+        }
+      ]
+    },
+    "pid": {
+      "episodes": 40,
+      "success_rate": 0.75,
+      "collision_rate": 0.025,
+      "mean_time_s": 75.37,
+      "path_efficiency": 0.651,
+      "override_rate": 0.2756,
+      "mean_return": 5.14,
+      "rows": [
+        {
+          "task": "static_obstacles",
+          "arrived": false,
+          "collided": false,
+          "time_s": 225.6,
+          "path_m": 152.8,
+          "route_m": 78.58,
+          "return": -13.4,
+          "override_rate": 0.3462
+        },
+        {
+          "task": "random:radiology_waiting",
+          "arrived": true,
+          "collided": false,
+          "time_s": 42.1,
+          "path_m": 25.98,
+          "route_m": 21.07,
+          "return": 19.63,
+          "override_rate": 0.2874
+        },
+        {
+          "task": "dynamic_pedestrians",
+          "arrived": true,
+          "collided": false,
+          "time_s": 82.75,
+          "path_m": 53.12,
+          "route_m": 32.84,
+          "return": 15.65,
+          "override_rate": 0.8889
+        },
+        {
+          "task": "static_obstacles",
+          "arrived": false,
+          "collided": true,
+          "time_s": 110.7,
+          "path_m": 117.58,
+          "route_m": 78.43,
+          "return": -29.27,
+          "override_rate": 0.0108
+        },
+        {
+          "task": "static_obstacles",
+          "arrived": false,
+          "collided": false,
+          "time_s": 225.6,
+          "path_m": 97.57,
+          "route_m": 108.29,
+          "return": -31.84,
+          "override_rate": 0.5798
+        },
+        {
+          "task": "static_obstacles",
+          "arrived": false,
+          "collided": false,
+          "time_s": 225.6,
+          "path_m": 137.52,
+          "route_m": 78.09,
+          "return": -19.14,
+          "override_rate": 0.4233
+        },
+        {
+          "task": "random:nurse_station_2",
+          "arrived": true,
+          "collided": false,
+          "time_s": 51.55,
+          "path_m": 43.61,
+          "route_m": 30.1,
+          "return": 43.24,
+          "override_rate": 0.1221
+        },
+        {
+          "task": "random:patient_sorting",
+          "arrived": true,
+          "collided": false,
+          "time_s": 22.45,
+          "path_m": 18.95,
+          "route_m": 6.95,
+          "return": 23.05,
+          "override_rate": 0.1822
+        },
+        {
+          "task": "dynamic_pedestrians",
+          "arrived": true,
+          "collided": false,
+          "time_s": 105.7,
+          "path_m": 52.99,
+          "route_m": 6.78,
+          "return": 5.56,
+          "override_rate": 0.2876
+        },
+        {
+          "task": "complex",
+          "arrived": false,
+          "collided": false,
+          "time_s": 235.9,
+          "path_m": 117.37,
+          "route_m": 102.2,
+          "return": -112.55,
+          "override_rate": 0.2556
+        },
+        {
+          "task": "random:ed_waiting",
+          "arrived": true,
+          "collided": false,
+          "time_s": 17.7,
+          "path_m": 16.41,
+          "route_m": 16.72,
+          "return": 23.95,
+          "override_rate": 0.113
+        },
+        {
+          "task": "random:xray_control",
+          "arrived": true,
+          "collided": false,
+          "time_s": 43.45,
+          "path_m": 43.81,
+          "route_m": 44.22,
+          "return": 47.04,
+          "override_rate": 0.1195
+        },
+        {
+          "task": "static_obstacles",
+          "arrived": false,
+          "collided": false,
+          "time_s": 225.6,
+          "path_m": 120.65,
+          "route_m": 70.7,
+          "return": -26.99,
+          "override_rate": 0.4809
+        },
+        {
+          "task": "random:shared_space_2",
+          "arrived": true,
+          "collided": false,
+          "time_s": 35.3,
+          "path_m": 36.91,
+          "route_m": 37.29,
+          "return": 43.36,
+          "override_rate": 0.0227
+        },
+        {
+          "task": "complex",
+          "arrived": true,
+          "collided": false,
+          "time_s": 191.85,
+          "path_m": 71.32,
+          "route_m": 26.63,
+          "return": -41.08,
+          "override_rate": 0.2949
+        },
+        {
+          "task": "random:ambulance_entrance",
+          "arrived": true,
+          "collided": false,
+          "time_s": 7.75,
+          "path_m": 5.85,
+          "route_m": 6.05,
+          "return": 14.27,
+          "override_rate": 0.2564
+        },
+        {
+          "task": "random:space_2",
+          "arrived": true,
+          "collided": false,
+          "time_s": 26.1,
+          "path_m": 26.24,
+          "route_m": 26.67,
+          "return": 32.86,
+          "override_rate": 0.092
+        },
+        {
+          "task": "dynamic_pedestrians",
+          "arrived": true,
+          "collided": false,
+          "time_s": 85.35,
+          "path_m": 53.15,
+          "route_m": 7.21,
+          "return": 24.5,
+          "override_rate": 0.5621
+        },
+        {
+          "task": "complex",
+          "arrived": true,
+          "collided": false,
+          "time_s": 96.85,
+          "path_m": 71.13,
+          "route_m": 25.96,
+          "return": 48.12,
+          "override_rate": 0.2776
+        },
+        {
+          "task": "static_obstacles",
+          "arrived": true,
+          "collided": false,
+          "time_s": 115.05,
+          "path_m": 120.76,
+          "route_m": 88.6,
+          "return": 63.93,
+          "override_rate": 0.0139
+        },
+        {
+          "task": "complex",
+          "arrived": true,
+          "collided": false,
+          "time_s": 190.05,
+          "path_m": 160.58,
+          "route_m": 32.47,
+          "return": 35.43,
+          "override_rate": 0.141
+        },
+        {
+          "task": "static_obstacles",
+          "arrived": true,
+          "collided": false,
+          "time_s": 116.55,
+          "path_m": 122.43,
+          "route_m": 15.09,
+          "return": 63.88,
+          "override_rate": 0.012
+        },
+        {
+          "task": "random:sample_withdrawal",
+          "arrived": true,
+          "collided": false,
+          "time_s": 93.6,
+          "path_m": 43.96,
+          "route_m": 20.62,
+          "return": -20.54,
+          "override_rate": 0.1175
+        },
+        {
+          "task": "static_obstacles",
+          "arrived": false,
+          "collided": false,
+          "time_s": 225.6,
+          "path_m": 119.48,
+          "route_m": 64.49,
+          "return": -16.72,
+          "override_rate": 0.4894
+        },
+        {
+          "task": "complex",
+          "arrived": true,
+          "collided": false,
+          "time_s": 162.15,
+          "path_m": 73.6,
+          "route_m": 26.55,
+          "return": -7.18,
+          "override_rate": 0.3903
+        },
+        {
+          "task": "static_obstacles",
+          "arrived": false,
+          "collided": false,
+          "time_s": 225.6,
+          "path_m": 85.93,
+          "route_m": 96.75,
+          "return": -42.34,
+          "override_rate": 0.6379
+        },
+        {
+          "task": "static_obstacles",
+          "arrived": true,
+          "collided": false,
+          "time_s": 124.2,
+          "path_m": 131.05,
+          "route_m": 16.02,
+          "return": 63.07,
+          "override_rate": 0.0121
+        },
+        {
+          "task": "random:retail",
+          "arrived": true,
+          "collided": false,
+          "time_s": 60.5,
+          "path_m": 40.95,
+          "route_m": 22.73,
+          "return": 30.01,
+          "override_rate": 0.2793
+        },
+        {
+          "task": "random:labs_waiting",
+          "arrived": true,
+          "collided": false,
+          "time_s": 18.65,
+          "path_m": 17.84,
+          "route_m": 18.24,
+          "return": 25.52,
+          "override_rate": 0.0909
+        },
+        {
+          "task": "static_obstacles",
+          "arrived": false,
+          "collided": false,
+          "time_s": 225.6,
+          "path_m": 92.09,
+          "route_m": 18.17,
+          "return": -33.83,
+          "override_rate": 0.613
+        },
+        {
+          "task": "dynamic_pedestrians",
+          "arrived": true,
+          "collided": false,
+          "time_s": 83.5,
+          "path_m": 53.5,
+          "route_m": 35.58,
+          "return": 25.97,
+          "override_rate": 0.4216
+        },
+        {
+          "task": "random:nurse_station_2",
+          "arrived": true,
+          "collided": false,
+          "time_s": 112.65,
+          "path_m": 83.22,
+          "route_m": 68.84,
+          "return": -1.16,
+          "override_rate": 0.1979
+        },
+        {
+          "task": "random:doctors_rest",
+          "arrived": true,
+          "collided": false,
+          "time_s": 21.25,
+          "path_m": 22.12,
+          "route_m": 22.34,
+          "return": 30.16,
+          "override_rate": 0.0047
+        },
+        {
+          "task": "random:inquiries",
+          "arrived": true,
+          "collided": false,
+          "time_s": 7.5,
+          "path_m": 6.49,
+          "route_m": 6.85,
+          "return": 15.55,
+          "override_rate": 0.1467
+        },
+        {
+          "task": "random:ambulance_entrance",
+          "arrived": true,
+          "collided": false,
+          "time_s": 63.85,
+          "path_m": 13.72,
+          "route_m": 14.02,
+          "return": -26.3,
+          "override_rate": 0.3146
+        },
+        {
+          "task": "dynamic_pedestrians",
+          "arrived": true,
+          "collided": false,
+          "time_s": 100.15,
+          "path_m": 53.3,
+          "route_m": 30.69,
+          "return": 9.73,
+          "override_rate": 0.2864
+        },
+        {
+          "task": "complex",
+          "arrived": false,
+          "collided": false,
+          "time_s": 235.9,
+          "path_m": 45.43,
+          "route_m": 72.33,
+          "return": -172.2,
+          "override_rate": 0.5367
+        },
+        {
+          "task": "random:clinic_3",
+          "arrived": true,
+          "collided": false,
+          "time_s": 26.35,
+          "path_m": 26.81,
+          "route_m": 27.28,
+          "return": 33.94,
+          "override_rate": 0.053
+        },
+        {
+          "task": "complex",
+          "arrived": true,
+          "collided": false,
+          "time_s": 111.55,
+          "path_m": 83.69,
+          "route_m": 30.64,
+          "return": 48.21,
+          "override_rate": 0.2527
+        },
+        {
+          "task": "random:main_reading",
+          "arrived": true,
+          "collided": false,
+          "time_s": 44.65,
+          "path_m": 27.35,
+          "route_m": 22.52,
+          "return": 13.56,
+          "override_rate": 0.4094
+        }
+      ]
+    },
+    "dwa": {
+      "episodes": 40,
+      "success_rate": 0.725,
+      "collision_rate": 0.0,
+      "mean_time_s": 87.09,
+      "path_efficiency": 0.654,
+      "override_rate": 0.1589,
+      "mean_return": 4.62,
+      "rows": [
+        {
+          "task": "static_obstacles",
+          "arrived": false,
+          "collided": false,
+          "time_s": 225.6,
+          "path_m": 16.62,
+          "route_m": 102.22,
+          "return": -156.78,
+          "override_rate": 0.8732
+        },
+        {
+          "task": "random:radiology_waiting",
+          "arrived": true,
+          "collided": false,
+          "time_s": 45.65,
+          "path_m": 25.52,
+          "route_m": 7.55,
+          "return": 23.56,
+          "override_rate": 0.1619
+        },
+        {
+          "task": "dynamic_pedestrians",
+          "arrived": true,
+          "collided": false,
+          "time_s": 89.6,
+          "path_m": 52.76,
+          "route_m": 13.92,
+          "return": 27.27,
+          "override_rate": 0.423
+        },
+        {
+          "task": "static_obstacles",
+          "arrived": false,
+          "collided": false,
+          "time_s": 225.6,
+          "path_m": 19.22,
+          "route_m": 125.9,
+          "return": -171.46,
+          "override_rate": 0.7948
+        },
+        {
+          "task": "static_obstacles",
+          "arrived": false,
+          "collided": false,
+          "time_s": 225.6,
+          "path_m": 97.34,
+          "route_m": 108.29,
+          "return": 8.2,
+          "override_rate": 0.2252
+        },
+        {
+          "task": "static_obstacles",
+          "arrived": false,
+          "collided": false,
+          "time_s": 225.6,
+          "path_m": 101.97,
+          "route_m": 78.02,
+          "return": -56.2,
+          "override_rate": 0.0213
+        },
+        {
+          "task": "random:nurse_station_2",
+          "arrived": true,
+          "collided": false,
+          "time_s": 55.5,
+          "path_m": 43.33,
+          "route_m": 30.85,
+          "return": 44.54,
+          "override_rate": 0.0901
+        },
+        {
+          "task": "random:patient_sorting",
+          "arrived": true,
+          "collided": false,
+          "time_s": 24.3,
+          "path_m": 16.99,
+          "route_m": 18.05,
+          "return": 24.37,
+          "override_rate": 0.1029
+        },
+        {
+          "task": "dynamic_pedestrians",
+          "arrived": true,
+          "collided": false,
+          "time_s": 109.7,
+          "path_m": 52.75,
+          "route_m": 5.97,
+          "return": 9.87,
+          "override_rate": 0.258
+        },
+        {
+          "task": "complex",
+          "arrived": true,
+          "collided": false,
+          "time_s": 177.15,
+          "path_m": 71.51,
+          "route_m": 31.04,
+          "return": 3.96,
+          "override_rate": 0.2833
+        },
+        {
+          "task": "random:ed_waiting",
+          "arrived": true,
+          "collided": false,
+          "time_s": 22.7,
+          "path_m": 16.62,
+          "route_m": 16.72,
+          "return": 24.35,
+          "override_rate": 0.0
+        },
+        {
+          "task": "random:xray_control",
+          "arrived": true,
+          "collided": false,
+          "time_s": 49.3,
+          "path_m": 43.32,
+          "route_m": 44.22,
+          "return": 46.56,
+          "override_rate": 0.1014
+        },
+        {
+          "task": "static_obstacles",
+          "arrived": false,
+          "collided": false,
+          "time_s": 225.6,
+          "path_m": 122.4,
+          "route_m": 70.11,
+          "return": 30.93,
+          "override_rate": 0.0
+        },
+        {
+          "task": "random:shared_space_2",
+          "arrived": true,
+          "collided": false,
+          "time_s": 40.15,
+          "path_m": 36.5,
+          "route_m": 37.29,
+          "return": 43.27,
+          "override_rate": 0.0
+        },
+        {
+          "task": "complex",
+          "arrived": true,
+          "collided": false,
+          "time_s": 233.3,
+          "path_m": 81.29,
+          "route_m": 26.24,
+          "return": -45.86,
+          "override_rate": 0.3648
+        },
+        {
+          "task": "random:ambulance_entrance",
+          "arrived": true,
+          "collided": false,
+          "time_s": 11.45,
+          "path_m": 6.19,
+          "route_m": 6.05,
+          "return": 14.9,
+          "override_rate": 0.0
+        },
+        {
+          "task": "random:space_2",
+          "arrived": true,
+          "collided": false,
+          "time_s": 29.85,
+          "path_m": 25.89,
+          "route_m": 26.67,
+          "return": 33.68,
+          "override_rate": 0.0
+        },
+        {
+          "task": "dynamic_pedestrians",
+          "arrived": true,
+          "collided": false,
+          "time_s": 87.2,
+          "path_m": 52.64,
+          "route_m": 42.7,
+          "return": 38.43,
+          "override_rate": 0.2592
+        },
+        {
+          "task": "complex",
+          "arrived": false,
+          "collided": false,
+          "time_s": 235.9,
+          "path_m": 71.01,
+          "route_m": 3.61,
+          "return": -45.36,
+          "override_rate": 0.1649
+        },
+        {
+          "task": "static_obstacles",
+          "arrived": true,
+          "collided": false,
+          "time_s": 128.9,
+          "path_m": 120.93,
+          "route_m": 88.55,
+          "return": 63.35,
+          "override_rate": 0.0
+        },
+        {
+          "task": "complex",
+          "arrived": false,
+          "collided": false,
+          "time_s": 235.9,
+          "path_m": 141.91,
+          "route_m": 38.89,
+          "return": -33.75,
+          "override_rate": 0.0975
+        },
+        {
+          "task": "static_obstacles",
+          "arrived": true,
+          "collided": false,
+          "time_s": 133.9,
+          "path_m": 122.52,
+          "route_m": 15.04,
+          "return": 62.85,
+          "override_rate": 0.0
+        },
+        {
+          "task": "random:sample_withdrawal",
+          "arrived": true,
+          "collided": false,
+          "time_s": 108.4,
+          "path_m": 22.73,
+          "route_m": 18.73,
+          "return": -35.33,
+          "override_rate": 0.0904
+        },
+        {
+          "task": "static_obstacles",
+          "arrived": false,
+          "collided": false,
+          "time_s": 225.6,
+          "path_m": 118.76,
+          "route_m": 64.36,
+          "return": 16.29,
+          "override_rate": 0.1964
+        },
+        {
+          "task": "complex",
+          "arrived": true,
+          "collided": false,
+          "time_s": 131.6,
+          "path_m": 74.85,
+          "route_m": 26.51,
+          "return": 40.01,
+          "override_rate": 0.1847
+        },
+        {
+          "task": "static_obstacles",
+          "arrived": false,
+          "collided": false,
+          "time_s": 225.6,
+          "path_m": 85.21,
+          "route_m": 96.72,
+          "return": 28.37,
+          "override_rate": 0.0111
+        },
+        {
+          "task": "static_obstacles",
+          "arrived": true,
+          "collided": false,
+          "time_s": 198.85,
+          "path_m": 182.72,
+          "route_m": 15.84,
+          "return": 56.35,
+          "override_rate": 0.0
+        },
+        {
+          "task": "random:retail",
+          "arrived": true,
+          "collided": false,
+          "time_s": 116.6,
+          "path_m": 47.17,
+          "route_m": 38.58,
+          "return": -4.73,
+          "override_rate": 0.0892
+        },
+        {
+          "task": "random:labs_waiting",
+          "arrived": true,
+          "collided": false,
+          "time_s": 25.3,
+          "path_m": 17.65,
+          "route_m": 18.24,
+          "return": 25.41,
+          "override_rate": 0.0
+        },
+        {
+          "task": "static_obstacles",
+          "arrived": false,
+          "collided": false,
+          "time_s": 225.6,
+          "path_m": 91.4,
+          "route_m": 17.8,
+          "return": -5.33,
+          "override_rate": 0.3635
+        },
+        {
+          "task": "dynamic_pedestrians",
+          "arrived": true,
+          "collided": false,
+          "time_s": 87.45,
+          "path_m": 52.84,
+          "route_m": 6.75,
+          "return": 36.43,
+          "override_rate": 0.2766
+        },
+        {
+          "task": "random:nurse_station_2",
+          "arrived": true,
+          "collided": false,
+          "time_s": 53.05,
+          "path_m": 32.49,
+          "route_m": 20.05,
+          "return": 30.57,
+          "override_rate": 0.1149
+        },
+        {
+          "task": "random:doctors_rest",
+          "arrived": true,
+          "collided": false,
+          "time_s": 26.85,
+          "path_m": 21.93,
+          "route_m": 22.34,
+          "return": 29.65,
+          "override_rate": 0.0
+        },
+        {
+          "task": "random:inquiries",
+          "arrived": true,
+          "collided": false,
+          "time_s": 11.35,
+          "path_m": 6.58,
+          "route_m": 6.85,
+          "return": 15.71,
+          "override_rate": 0.0
+        },
+        {
+          "task": "random:ambulance_entrance",
+          "arrived": true,
+          "collided": false,
+          "time_s": 76.2,
+          "path_m": 13.02,
+          "route_m": 9.56,
+          "return": -25.68,
+          "override_rate": 0.0656
+        },
+        {
+          "task": "dynamic_pedestrians",
+          "arrived": true,
+          "collided": false,
+          "time_s": 154.5,
+          "path_m": 54.12,
+          "route_m": 5.93,
+          "return": -20.56,
+          "override_rate": 0.1922
+        },
+        {
+          "task": "complex",
+          "arrived": false,
+          "collided": false,
+          "time_s": 235.9,
+          "path_m": 90.23,
+          "route_m": 60.98,
+          "return": -61.89,
+          "override_rate": 0.2569
+        },
+        {
+          "task": "random:clinic_3",
+          "arrived": true,
+          "collided": false,
+          "time_s": 31.5,
+          "path_m": 26.62,
+          "route_m": 27.28,
+          "return": 34.13,
+          "override_rate": 0.0
+        },
+        {
+          "task": "complex",
+          "arrived": true,
+          "collided": false,
+          "time_s": 223.15,
+          "path_m": 90.47,
+          "route_m": 30.57,
+          "return": 5.1,
+          "override_rate": 0.2222
+        },
+        {
+          "task": "random:main_reading",
+          "arrived": true,
+          "collided": false,
+          "time_s": 42.2,
+          "path_m": 27.13,
+          "route_m": 24.57,
+          "return": 29.67,
+          "override_rate": 0.0711
+        }
+      ]
+    },
+    "orca": {
+      "episodes": 40,
+      "success_rate": 0.75,
+      "collision_rate": 0.0,
+      "mean_time_s": 73.34,
+      "path_efficiency": 0.709,
+      "override_rate": 0.1727,
+      "mean_return": 22.82,
+      "rows": [
+        {
+          "task": "static_obstacles",
+          "arrived": false,
+          "collided": false,
+          "time_s": 225.6,
+          "path_m": 155.17,
+          "route_m": 78.6,
+          "return": 28.7,
+          "override_rate": 0.0075
+        },
+        {
+          "task": "random:radiology_waiting",
+          "arrived": true,
+          "collided": false,
+          "time_s": 40.0,
+          "path_m": 25.35,
+          "route_m": 21.0,
+          "return": 21.1,
+          "override_rate": 0.2275
+        },
+        {
+          "task": "dynamic_pedestrians",
+          "arrived": true,
+          "collided": false,
+          "time_s": 83.7,
+          "path_m": 53.0,
+          "route_m": 32.84,
+          "return": 16.94,
+          "override_rate": 0.8423
+        },
+        {
+          "task": "static_obstacles",
+          "arrived": false,
+          "collided": false,
+          "time_s": 225.6,
+          "path_m": 187.3,
+          "route_m": 13.67,
+          "return": 35.65,
+          "override_rate": 0.008
+        },
+        {
+          "task": "static_obstacles",
+          "arrived": false,
+          "collided": false,
+          "time_s": 225.6,
+          "path_m": 97.01,
+          "route_m": 108.29,
+          "return": 33.65,
+          "override_rate": 0.0022
+        },
+        {
+          "task": "static_obstacles",
+          "arrived": false,
+          "collided": false,
+          "time_s": 225.6,
+          "path_m": 142.43,
+          "route_m": 78.17,
+          "return": 32.58,
+          "override_rate": 0.0199
+        },
+        {
+          "task": "random:nurse_station_2",
+          "arrived": true,
+          "collided": false,
+          "time_s": 89.15,
+          "path_m": 43.71,
+          "route_m": 15.77,
+          "return": -1.94,
+          "override_rate": 0.5516
+        },
+        {
+          "task": "random:patient_sorting",
+          "arrived": true,
+          "collided": false,
+          "time_s": 21.9,
+          "path_m": 18.22,
+          "route_m": 6.72,
+          "return": 22.85,
+          "override_rate": 0.2146
+        },
+        {
+          "task": "dynamic_pedestrians",
+          "arrived": true,
+          "collided": false,
+          "time_s": 86.0,
+          "path_m": 53.04,
+          "route_m": 5.31,
+          "return": 21.57,
+          "override_rate": 0.614
+        },
+        {
+          "task": "complex",
+          "arrived": true,
+          "collided": false,
+          "time_s": 186.8,
+          "path_m": 90.61,
+          "route_m": 52.76,
+          "return": -7.95,
+          "override_rate": 0.2479
+        },
+        {
+          "task": "random:ed_waiting",
+          "arrived": true,
+          "collided": false,
+          "time_s": 17.7,
+          "path_m": 16.3,
+          "route_m": 16.72,
+          "return": 24.35,
+          "override_rate": 0.0678
+        },
+        {
+          "task": "random:xray_control",
+          "arrived": true,
+          "collided": false,
+          "time_s": 43.6,
+          "path_m": 43.18,
+          "route_m": 44.22,
+          "return": 46.78,
+          "override_rate": 0.1307
+        },
+        {
+          "task": "static_obstacles",
+          "arrived": false,
+          "collided": false,
+          "time_s": 225.6,
+          "path_m": 123.89,
+          "route_m": 70.64,
+          "return": 30.24,
+          "override_rate": 0.012
+        },
+        {
+          "task": "random:shared_space_2",
+          "arrived": true,
+          "collided": false,
+          "time_s": 35.5,
+          "path_m": 36.41,
+          "route_m": 37.29,
+          "return": 43.19,
+          "override_rate": 0.031
+        },
+        {
+          "task": "complex",
+          "arrived": true,
+          "collided": false,
+          "time_s": 93.95,
+          "path_m": 70.76,
+          "route_m": 26.41,
+          "return": 55.07,
+          "override_rate": 0.2149
+        },
+        {
+          "task": "random:ambulance_entrance",
+          "arrived": true,
+          "collided": false,
+          "time_s": 7.8,
+          "path_m": 5.85,
+          "route_m": 6.05,
+          "return": 14.57,
+          "override_rate": 0.1795
+        },
+        {
+          "task": "random:space_2",
+          "arrived": true,
+          "collided": false,
+          "time_s": 25.45,
+          "path_m": 25.87,
+          "route_m": 26.67,
+          "return": 33.42,
+          "override_rate": 0.0549
+        },
+        {
+          "task": "dynamic_pedestrians",
+          "arrived": true,
+          "collided": false,
+          "time_s": 95.95,
+          "path_m": 53.19,
+          "route_m": 3.62,
+          "return": 16.47,
+          "override_rate": 0.4437
+        },
+        {
+          "task": "complex",
+          "arrived": true,
+          "collided": false,
+          "time_s": 199.05,
+          "path_m": 71.15,
+          "route_m": 25.98,
+          "return": -36.85,
+          "override_rate": 0.2406
+        },
+        {
+          "task": "static_obstacles",
+          "arrived": true,
+          "collided": false,
+          "time_s": 113.35,
+          "path_m": 119.41,
+          "route_m": 88.58,
+          "return": 64.8,
+          "override_rate": 0.0018
+        },
+        {
+          "task": "complex",
+          "arrived": false,
+          "collided": false,
+          "time_s": 235.9,
+          "path_m": 128.86,
+          "route_m": 31.44,
+          "return": -80.14,
+          "override_rate": 0.1539
+        },
+        {
+          "task": "static_obstacles",
+          "arrived": true,
+          "collided": false,
+          "time_s": 115.0,
+          "path_m": 121.05,
+          "route_m": 15.1,
+          "return": 64.64,
+          "override_rate": 0.0017
+        },
+        {
+          "task": "random:sample_withdrawal",
+          "arrived": true,
+          "collided": false,
+          "time_s": 30.05,
+          "path_m": 21.21,
+          "route_m": 21.44,
+          "return": 23.52,
+          "override_rate": 0.1096
+        },
+        {
+          "task": "static_obstacles",
+          "arrived": false,
+          "collided": false,
+          "time_s": 225.6,
+          "path_m": 119.51,
+          "route_m": 64.54,
+          "return": 39.23,
+          "override_rate": 0.0027
+        },
+        {
+          "task": "complex",
+          "arrived": true,
+          "collided": false,
+          "time_s": 89.5,
+          "path_m": 70.75,
+          "route_m": 26.46,
+          "return": 53.37,
+          "override_rate": 0.2458
+        },
+        {
+          "task": "static_obstacles",
+          "arrived": false,
+          "collided": false,
+          "time_s": 225.6,
+          "path_m": 85.65,
+          "route_m": 96.75,
+          "return": 27.99,
+          "override_rate": 0.0137
+        },
+        {
+          "task": "static_obstacles",
+          "arrived": true,
+          "collided": false,
+          "time_s": 172.4,
+          "path_m": 181.51,
+          "route_m": 78.27,
+          "return": 58.8,
+          "override_rate": 0.0023
+        },
+        {
+          "task": "random:retail",
+          "arrived": true,
+          "collided": false,
+          "time_s": 60.2,
+          "path_m": 41.08,
+          "route_m": 40.4,
+          "return": 31.61,
+          "override_rate": 0.1827
+        },
+        {
+          "task": "random:labs_waiting",
+          "arrived": true,
+          "collided": false,
+          "time_s": 18.05,
+          "path_m": 17.66,
+          "route_m": 18.24,
+          "return": 26.03,
+          "override_rate": 0.0442
+        },
+        {
+          "task": "static_obstacles",
+          "arrived": false,
+          "collided": false,
+          "time_s": 225.6,
+          "path_m": 91.74,
+          "route_m": 18.13,
+          "return": 33.53,
+          "override_rate": 0.0199
+        },
+        {
+          "task": "dynamic_pedestrians",
+          "arrived": true,
+          "collided": false,
+          "time_s": 84.85,
+          "path_m": 52.93,
+          "route_m": 35.88,
+          "return": 28.07,
+          "override_rate": 0.424
+        },
+        {
+          "task": "random:nurse_station_2",
+          "arrived": true,
+          "collided": false,
+          "time_s": 93.5,
+          "path_m": 83.54,
+          "route_m": 69.43,
+          "return": 23.04,
+          "override_rate": 0.107
+        },
+        {
+          "task": "random:doctors_rest",
+          "arrived": true,
+          "collided": false,
+          "time_s": 21.2,
+          "path_m": 21.98,
+          "route_m": 22.34,
+          "return": 30.22,
+          "override_rate": 0.0
+        },
+        {
+          "task": "random:inquiries",
+          "arrived": true,
+          "collided": false,
+          "time_s": 7.05,
+          "path_m": 6.36,
+          "route_m": 6.85,
+          "return": 15.94,
+          "override_rate": 0.0563
+        },
+        {
+          "task": "random:ambulance_entrance",
+          "arrived": true,
+          "collided": false,
+          "time_s": 82.8,
+          "path_m": 13.89,
+          "route_m": 14.33,
+          "return": -44.85,
+          "override_rate": 0.3659
+        },
+        {
+          "task": "dynamic_pedestrians",
+          "arrived": true,
+          "collided": false,
+          "time_s": 110.5,
+          "path_m": 53.29,
+          "route_m": 44.74,
+          "return": -2.88,
+          "override_rate": 0.2597
+        },
+        {
+          "task": "complex",
+          "arrived": false,
+          "collided": false,
+          "time_s": 235.9,
+          "path_m": 168.64,
+          "route_m": 52.85,
+          "return": -17.22,
+          "override_rate": 0.2039
+        },
+        {
+          "task": "random:clinic_3",
+          "arrived": true,
+          "collided": false,
+          "time_s": 26.45,
+          "path_m": 26.55,
+          "route_m": 27.28,
+          "return": 34.38,
+          "override_rate": 0.0189
+        },
+        {
+          "task": "complex",
+          "arrived": true,
+          "collided": false,
+          "time_s": 111.1,
+          "path_m": 84.98,
+          "route_m": 30.59,
+          "return": 47.33,
+          "override_rate": 0.2826
+        },
+        {
+          "task": "random:main_reading",
+          "arrived": true,
+          "collided": false,
+          "time_s": 37.65,
+          "path_m": 27.0,
+          "route_m": 24.09,
+          "return": 24.95,
+          "override_rate": 0.2997
+        }
+      ]
+    }
+  },
+  "unseen": {
+    "ppo": {
+      "episodes": 40,
+      "success_rate": 1.0,
+      "collision_rate": 0.0,
+      "mean_time_s": 38.63,
+      "path_efficiency": 0.718,
+      "override_rate": 0.2525,
+      "mean_return": 14.95,
+      "rows": [
+        {
+          "task": "random:lab_imaging",
+          "arrived": true,
+          "collided": false,
+          "time_s": 34.6,
+          "path_m": 23.92,
+          "route_m": 23.85,
+          "return": 24.02,
+          "override_rate": 0.2312
+        },
+        {
+          "task": "random:pharmacy_main",
+          "arrived": true,
+          "collided": false,
+          "time_s": 27.95,
+          "path_m": 14.42,
+          "route_m": 6.74,
+          "return": 15.57,
+          "override_rate": 0.3
+        },
+        {
+          "task": "random:ward_e",
+          "arrived": true,
+          "collided": false,
+          "time_s": 84.3,
+          "path_m": 14.27,
+          "route_m": 1.25,
+          "return": -43.18,
+          "override_rate": 0.2764
+        },
+        {
+          "task": "random:ward_b",
+          "arrived": true,
+          "collided": false,
+          "time_s": 23.6,
+          "path_m": 19.93,
+          "route_m": 20.43,
+          "return": 23.72,
+          "override_rate": 0.1949
+        },
+        {
+          "task": "random:ward_b",
+          "arrived": true,
+          "collided": false,
+          "time_s": 18.05,
+          "path_m": 17.15,
+          "route_m": 17.1,
+          "return": 24.44,
+          "override_rate": 0.0552
+        },
+        {
+          "task": "random:ward_c",
+          "arrived": true,
+          "collided": false,
+          "time_s": 20.8,
+          "path_m": 21.69,
+          "route_m": 21.72,
+          "return": 29.24,
+          "override_rate": 0.0385
+        },
+        {
+          "task": "random:ward_e",
+          "arrived": true,
+          "collided": false,
+          "time_s": 21.0,
+          "path_m": 21.13,
+          "route_m": 20.1,
+          "return": 27.1,
+          "override_rate": 0.0476
+        },
+        {
+          "task": "random:ed_main",
+          "arrived": true,
+          "collided": false,
+          "time_s": 51.15,
+          "path_m": 40.76,
+          "route_m": 10.41,
+          "return": 33.18,
+          "override_rate": 0.2637
+        },
+        {
+          "task": "random:pharmacy_main",
+          "arrived": true,
+          "collided": false,
+          "time_s": 13.0,
+          "path_m": 11.7,
+          "route_m": 11.74,
+          "return": 19.39,
+          "override_rate": 0.1615
+        },
+        {
+          "task": "random:ward_e",
+          "arrived": true,
+          "collided": false,
+          "time_s": 25.85,
+          "path_m": 14.61,
+          "route_m": 0.89,
+          "return": 11.55,
+          "override_rate": 0.5985
+        },
+        {
+          "task": "random:lab_imaging",
+          "arrived": true,
+          "collided": false,
+          "time_s": 78.15,
+          "path_m": 39.43,
+          "route_m": 18.66,
+          "return": 11.76,
+          "override_rate": 0.3465
+        },
+        {
+          "task": "random:storage_north",
+          "arrived": true,
+          "collided": false,
+          "time_s": 32.8,
+          "path_m": 34.06,
+          "route_m": 33.65,
+          "return": 39.27,
+          "override_rate": 0.0671
+        },
+        {
+          "task": "random:lab_imaging",
+          "arrived": true,
+          "collided": false,
+          "time_s": 48.95,
+          "path_m": 29.03,
+          "route_m": 15.85,
+          "return": 17.79,
+          "override_rate": 0.3551
+        },
+        {
+          "task": "random:reception_main",
+          "arrived": true,
+          "collided": false,
+          "time_s": 40.45,
+          "path_m": 29.39,
+          "route_m": 18.96,
+          "return": 21.47,
+          "override_rate": 0.316
+        },
+        {
+          "task": "random:ward_f",
+          "arrived": true,
+          "collided": false,
+          "time_s": 28.8,
+          "path_m": 27.53,
+          "route_m": 27.65,
+          "return": 31.67,
+          "override_rate": 0.1562
+        },
+        {
+          "task": "random:ed_triage",
+          "arrived": true,
+          "collided": false,
+          "time_s": 25.75,
+          "path_m": 25.47,
+          "route_m": 25.83,
+          "return": 31.65,
+          "override_rate": 0.0891
+        },
+        {
+          "task": "random:storage_north",
+          "arrived": true,
+          "collided": false,
+          "time_s": 26.45,
+          "path_m": 27.87,
+          "route_m": 27.62,
+          "return": 34.57,
+          "override_rate": 0.0302
+        },
+        {
+          "task": "random:ward_e",
+          "arrived": true,
+          "collided": false,
+          "time_s": 19.6,
+          "path_m": 19.27,
+          "route_m": 18.03,
+          "return": 24.97,
+          "override_rate": 0.1122
+        },
+        {
+          "task": "random:storage_north",
+          "arrived": true,
+          "collided": false,
+          "time_s": 39.1,
+          "path_m": 21.98,
+          "route_m": 11.8,
+          "return": 13.27,
+          "override_rate": 0.4271
+        },
+        {
+          "task": "random:ward_c",
+          "arrived": true,
+          "collided": false,
+          "time_s": 48.55,
+          "path_m": 36.27,
+          "route_m": 28.37,
+          "return": 28.92,
+          "override_rate": 0.2428
+        },
+        {
+          "task": "random:storage_blood",
+          "arrived": true,
+          "collided": false,
+          "time_s": 61.6,
+          "path_m": 24.28,
+          "route_m": 10.36,
+          "return": 5.93,
+          "override_rate": 0.2484
+        },
+        {
+          "task": "random:ward_b",
+          "arrived": true,
+          "collided": false,
+          "time_s": 31.95,
+          "path_m": 11.93,
+          "route_m": 3.74,
+          "return": 3.55,
+          "override_rate": 0.2562
+        },
+        {
+          "task": "random:reception_main",
+          "arrived": true,
+          "collided": false,
+          "time_s": 46.4,
+          "path_m": 13.2,
+          "route_m": 4.32,
+          "return": -2.93,
+          "override_rate": 0.3319
+        },
+        {
+          "task": "random:pharmacy_main",
+          "arrived": true,
+          "collided": false,
+          "time_s": 49.8,
+          "path_m": 15.21,
+          "route_m": 12.81,
+          "return": -5.42,
+          "override_rate": 0.2068
+        },
+        {
+          "task": "random:ward_f",
+          "arrived": true,
+          "collided": false,
+          "time_s": 12.0,
+          "path_m": 9.19,
+          "route_m": 9.78,
+          "return": 16.78,
+          "override_rate": 0.175
+        },
+        {
+          "task": "random:ward_b",
+          "arrived": true,
+          "collided": false,
+          "time_s": 14.95,
+          "path_m": 14.95,
+          "route_m": 15.21,
+          "return": 23.46,
+          "override_rate": 0.0333
+        },
+        {
+          "task": "random:ward_f",
+          "arrived": true,
+          "collided": false,
+          "time_s": 37.3,
+          "path_m": 22.61,
+          "route_m": 13.78,
+          "return": 11.44,
+          "override_rate": 0.4853
+        },
+        {
+          "task": "random:ward_f",
+          "arrived": true,
+          "collided": false,
+          "time_s": 39.8,
+          "path_m": 35.17,
+          "route_m": 35.51,
+          "return": 35.53,
+          "override_rate": 0.1533
+        },
+        {
+          "task": "random:ward_c",
+          "arrived": true,
+          "collided": false,
+          "time_s": 55.35,
+          "path_m": 24.83,
+          "route_m": 16.49,
+          "return": 10.15,
+          "override_rate": 0.2347
+        },
+        {
+          "task": "random:ed_triage",
+          "arrived": true,
+          "collided": false,
+          "time_s": 62.75,
+          "path_m": 27.52,
+          "route_m": 9.28,
+          "return": 0.98,
+          "override_rate": 0.3917
+        },
+        {
+          "task": "random:lab_imaging",
+          "arrived": true,
+          "collided": false,
+          "time_s": 80.7,
+          "path_m": 38.11,
+          "route_m": 5.39,
+          "return": 3.2,
+          "override_rate": 0.4002
+        },
+        {
+          "task": "random:ed_triage",
+          "arrived": true,
+          "collided": false,
+          "time_s": 24.55,
+          "path_m": 19.77,
+          "route_m": 19.91,
+          "return": 22.95,
+          "override_rate": 0.3293
+        },
+        {
+          "task": "random:ward_b",
+          "arrived": true,
+          "collided": false,
+          "time_s": 62.9,
+          "path_m": 20.18,
+          "route_m": 6.33,
+          "return": 0.93,
+          "override_rate": 0.3355
+        },
+        {
+          "task": "random:ward_f",
+          "arrived": true,
+          "collided": false,
+          "time_s": 50.7,
+          "path_m": 17.84,
+          "route_m": 6.11,
+          "return": 0.05,
+          "override_rate": 0.4339
+        },
+        {
+          "task": "random:pharmacy_annex",
+          "arrived": true,
+          "collided": false,
+          "time_s": 29.3,
+          "path_m": 10.99,
+          "route_m": 12.32,
+          "return": 3.02,
+          "override_rate": 0.2901
+        },
+        {
+          "task": "random:storage_blood",
+          "arrived": true,
+          "collided": false,
+          "time_s": 67.8,
+          "path_m": 21.36,
+          "route_m": 19.62,
+          "return": -4.5,
+          "override_rate": 0.295
+        },
+        {
+          "task": "random:pharmacy_annex",
+          "arrived": true,
+          "collided": false,
+          "time_s": 19.05,
+          "path_m": 11.03,
+          "route_m": 11.71,
+          "return": 9.24,
+          "override_rate": 0.3927
+        },
+        {
+          "task": "random:ward_d",
+          "arrived": true,
+          "collided": false,
+          "time_s": 18.05,
+          "path_m": 17.0,
+          "route_m": 17.37,
+          "return": 24.71,
+          "override_rate": 0.0939
+        },
+        {
+          "task": "random:lab_main",
+          "arrived": true,
+          "collided": false,
+          "time_s": 13.5,
+          "path_m": 5.94,
+          "route_m": 6.12,
+          "return": 10.59,
+          "override_rate": 0.2074
+        },
+        {
+          "task": "random:ward_c",
+          "arrived": true,
+          "collided": false,
+          "time_s": 57.85,
+          "path_m": 27.15,
+          "route_m": 10.57,
+          "return": 7.85,
+          "override_rate": 0.4974
+        }
+      ]
+    },
+    "pure_pursuit": {
+      "episodes": 40,
+      "success_rate": 0.925,
+      "collision_rate": 0.0,
+      "mean_time_s": 32.51,
+      "path_efficiency": 0.887,
+      "override_rate": 0.1723,
+      "mean_return": 11.68,
+      "rows": [
+        {
+          "task": "random:lab_imaging",
+          "arrived": true,
+          "collided": false,
+          "time_s": 29.45,
+          "path_m": 23.15,
+          "route_m": 23.84,
+          "return": 27.26,
+          "override_rate": 0.1831
+        },
+        {
+          "task": "random:pharmacy_main",
+          "arrived": true,
+          "collided": false,
+          "time_s": 27.2,
+          "path_m": 13.96,
+          "route_m": 14.72,
+          "return": 13.7,
+          "override_rate": 0.364
+        },
+        {
+          "task": "random:ward_e",
+          "arrived": true,
+          "collided": false,
+          "time_s": 43.85,
+          "path_m": 12.92,
+          "route_m": 5.59,
+          "return": -4.05,
+          "override_rate": 0.303
+        },
+        {
+          "task": "random:ward_b",
+          "arrived": true,
+          "collided": false,
+          "time_s": 19.2,
+          "path_m": 19.36,
+          "route_m": 20.43,
+          "return": 28.26,
+          "override_rate": 0.026
+        },
+        {
+          "task": "random:ward_b",
+          "arrived": true,
+          "collided": false,
+          "time_s": 17.35,
+          "path_m": 16.31,
+          "route_m": 17.1,
+          "return": 25.26,
+          "override_rate": 0.0115
+        },
+        {
+          "task": "random:ward_c",
+          "arrived": true,
+          "collided": false,
+          "time_s": 20.3,
+          "path_m": 20.98,
+          "route_m": 21.72,
+          "return": 29.69,
+          "override_rate": 0.0
+        },
+        {
+          "task": "random:ward_e",
+          "arrived": true,
+          "collided": false,
+          "time_s": 19.85,
+          "path_m": 19.51,
+          "route_m": 20.1,
+          "return": 27.96,
+          "override_rate": 0.0151
+        },
+        {
+          "task": "random:ed_main",
+          "arrived": true,
+          "collided": false,
+          "time_s": 37.75,
+          "path_m": 39.24,
+          "route_m": 40.3,
+          "return": 46.07,
+          "override_rate": 0.0238
+        },
+        {
+          "task": "random:pharmacy_main",
+          "arrived": true,
+          "collided": false,
+          "time_s": 11.85,
+          "path_m": 10.9,
+          "route_m": 11.74,
+          "return": 20.25,
+          "override_rate": 0.0504
+        },
+        {
+          "task": "random:ward_e",
+          "arrived": true,
+          "collided": false,
+          "time_s": 20.55,
+          "path_m": 13.67,
+          "route_m": 14.32,
+          "return": 15.72,
+          "override_rate": 0.5146
+        },
+        {
+          "task": "random:lab_imaging",
+          "arrived": true,
+          "collided": false,
+          "time_s": 68.75,
+          "path_m": 36.29,
+          "route_m": 18.48,
+          "return": 15.64,
+          "override_rate": 0.3328
+        },
+        {
+          "task": "random:storage_north",
+          "arrived": true,
+          "collided": false,
+          "time_s": 31.25,
+          "path_m": 33.16,
+          "route_m": 33.65,
+          "return": 40.52,
+          "override_rate": 0.0
+        },
+        {
+          "task": "random:lab_imaging",
+          "arrived": true,
+          "collided": false,
+          "time_s": 32.2,
+          "path_m": 28.2,
+          "route_m": 28.71,
+          "return": 32.27,
+          "override_rate": 0.1491
+        },
+        {
+          "task": "random:reception_main",
+          "arrived": true,
+          "collided": false,
+          "time_s": 27.25,
+          "path_m": 27.57,
+          "route_m": 28.72,
+          "return": 35.79,
+          "override_rate": 0.0147
+        },
+        {
+          "task": "random:ward_f",
+          "arrived": true,
+          "collided": false,
+          "time_s": 26.0,
+          "path_m": 26.54,
+          "route_m": 27.65,
+          "return": 34.7,
+          "override_rate": 0.0269
+        },
+        {
+          "task": "random:ed_triage",
+          "arrived": true,
+          "collided": false,
+          "time_s": 24.25,
+          "path_m": 24.97,
+          "route_m": 25.83,
+          "return": 33.1,
+          "override_rate": 0.0247
+        },
+        {
+          "task": "random:storage_north",
+          "arrived": true,
+          "collided": false,
+          "time_s": 25.8,
+          "path_m": 27.14,
+          "route_m": 27.62,
+          "return": 35.04,
+          "override_rate": 0.0
+        },
+        {
+          "task": "random:ward_e",
+          "arrived": true,
+          "collided": false,
+          "time_s": 18.4,
+          "path_m": 17.41,
+          "route_m": 18.03,
+          "return": 24.45,
+          "override_rate": 0.1848
+        },
+        {
+          "task": "random:storage_north",
+          "arrived": true,
+          "collided": false,
+          "time_s": 70.55,
+          "path_m": 21.4,
+          "route_m": 9.8,
+          "return": -15.54,
+          "override_rate": 0.1756
+        },
+        {
+          "task": "random:ward_c",
+          "arrived": true,
+          "collided": false,
+          "time_s": 33.55,
+          "path_m": 34.12,
+          "route_m": 35.28,
+          "return": 41.77,
+          "override_rate": 0.0089
+        },
+        {
+          "task": "random:storage_blood",
+          "arrived": true,
+          "collided": false,
+          "time_s": 31.55,
+          "path_m": 20.38,
+          "route_m": 15.19,
+          "return": 20.82,
+          "override_rate": 0.2911
+        },
+        {
+          "task": "random:ward_b",
+          "arrived": true,
+          "collided": false,
+          "time_s": 19.45,
+          "path_m": 11.32,
+          "route_m": 3.04,
+          "return": 16.38,
+          "override_rate": 0.3026
+        },
+        {
+          "task": "random:reception_main",
+          "arrived": false,
+          "collided": false,
+          "time_s": 91.9,
+          "path_m": 11.6,
+          "route_m": 1.47,
+          "return": -68.99,
+          "override_rate": 0.2797
+        },
+        {
+          "task": "random:pharmacy_main",
+          "arrived": true,
+          "collided": false,
+          "time_s": 46.05,
+          "path_m": 14.27,
+          "route_m": 13.6,
+          "return": -7.17,
+          "override_rate": 0.1757
+        },
+        {
+          "task": "random:ward_f",
+          "arrived": true,
+          "collided": false,
+          "time_s": 9.65,
+          "path_m": 8.99,
+          "route_m": 9.78,
+          "return": 18.56,
+          "override_rate": 0.0515
+        },
+        {
+          "task": "random:ward_b",
+          "arrived": true,
+          "collided": false,
+          "time_s": 14.5,
+          "path_m": 14.68,
+          "route_m": 15.21,
+          "return": 23.76,
+          "override_rate": 0.0
+        },
+        {
+          "task": "random:ward_f",
+          "arrived": true,
+          "collided": false,
+          "time_s": 21.25,
+          "path_m": 22.12,
+          "route_m": 22.62,
+          "return": 30.44,
+          "override_rate": 0.0047
+        },
+        {
+          "task": "random:ward_f",
+          "arrived": true,
+          "collided": false,
+          "time_s": 32.9,
+          "path_m": 34.4,
+          "route_m": 35.51,
+          "return": 41.87,
+          "override_rate": 0.0213
+        },
+        {
+          "task": "random:ward_c",
+          "arrived": false,
+          "collided": false,
+          "time_s": 121.5,
+          "path_m": 23.41,
+          "route_m": 1.51,
+          "return": -71.15,
+          "override_rate": 0.1144
+        },
+        {
+          "task": "random:ed_triage",
+          "arrived": false,
+          "collided": false,
+          "time_s": 120.5,
+          "path_m": 10.19,
+          "route_m": 13.98,
+          "return": -101.9,
+          "override_rate": 0.1502
+        },
+        {
+          "task": "random:lab_imaging",
+          "arrived": true,
+          "collided": false,
+          "time_s": 59.8,
+          "path_m": 36.97,
+          "route_m": 19.73,
+          "return": 22.75,
+          "override_rate": 0.1605
+        },
+        {
+          "task": "random:ed_triage",
+          "arrived": true,
+          "collided": false,
+          "time_s": 22.9,
+          "path_m": 19.12,
+          "route_m": 19.91,
+          "return": 24.96,
+          "override_rate": 0.2271
+        },
+        {
+          "task": "random:ward_b",
+          "arrived": true,
+          "collided": false,
+          "time_s": 54.95,
+          "path_m": 19.37,
+          "route_m": 2.7,
+          "return": 0.03,
+          "override_rate": 0.3818
+        },
+        {
+          "task": "random:ward_f",
+          "arrived": true,
+          "collided": false,
+          "time_s": 68.5,
+          "path_m": 18.72,
+          "route_m": 0.67,
+          "return": -13.22,
+          "override_rate": 0.4263
+        },
+        {
+          "task": "random:pharmacy_annex",
+          "arrived": true,
+          "collided": false,
+          "time_s": 49.1,
+          "path_m": 9.92,
+          "route_m": 10.46,
+          "return": -21.57,
+          "override_rate": 0.4888
+        },
+        {
+          "task": "random:storage_blood",
+          "arrived": true,
+          "collided": false,
+          "time_s": 87.0,
+          "path_m": 21.69,
+          "route_m": 14.86,
+          "return": -28.98,
+          "override_rate": 0.2713
+        },
+        {
+          "task": "random:pharmacy_annex",
+          "arrived": true,
+          "collided": false,
+          "time_s": 18.6,
+          "path_m": 11.19,
+          "route_m": 10.68,
+          "return": 13.22,
+          "override_rate": 0.3333
+        },
+        {
+          "task": "random:ward_d",
+          "arrived": true,
+          "collided": false,
+          "time_s": 16.5,
+          "path_m": 16.39,
+          "route_m": 17.37,
+          "return": 25.47,
+          "override_rate": 0.0303
+        },
+        {
+          "task": "random:lab_main",
+          "arrived": true,
+          "collided": false,
+          "time_s": 17.6,
+          "path_m": 5.65,
+          "route_m": 6.12,
+          "return": 5.29,
+          "override_rate": 0.4375
+        },
+        {
+          "task": "random:ward_c",
+          "arrived": true,
+          "collided": false,
+          "time_s": 27.15,
+          "path_m": 25.4,
+          "route_m": 26.43,
+          "return": 28.84,
+          "override_rate": 0.3346
+        }
+      ]
+    },
+    "pid": {
+      "episodes": 40,
+      "success_rate": 0.925,
+      "collision_rate": 0.0,
+      "mean_time_s": 32.99,
+      "path_efficiency": 0.824,
+      "override_rate": 0.1722,
+      "mean_return": 11.86,
+      "rows": [
+        {
+          "task": "random:lab_imaging",
+          "arrived": true,
+          "collided": false,
+          "time_s": 29.9,
+          "path_m": 23.67,
+          "route_m": 23.84,
+          "return": 27.05,
+          "override_rate": 0.1873
+        },
+        {
+          "task": "random:pharmacy_main",
+          "arrived": true,
+          "collided": false,
+          "time_s": 27.4,
+          "path_m": 14.41,
+          "route_m": 14.72,
+          "return": 13.53,
+          "override_rate": 0.3723
+        },
+        {
+          "task": "random:ward_e",
+          "arrived": true,
+          "collided": false,
+          "time_s": 74.9,
+          "path_m": 13.39,
+          "route_m": 1.67,
+          "return": -27.16,
+          "override_rate": 0.255
+        },
+        {
+          "task": "random:ward_b",
+          "arrived": true,
+          "collided": false,
+          "time_s": 19.85,
+          "path_m": 20.01,
+          "route_m": 20.43,
+          "return": 28.04,
+          "override_rate": 0.0402
+        },
+        {
+          "task": "random:ward_b",
+          "arrived": true,
+          "collided": false,
+          "time_s": 17.9,
+          "path_m": 16.75,
+          "route_m": 17.1,
+          "return": 24.86,
+          "override_rate": 0.0503
+        },
+        {
+          "task": "random:ward_c",
+          "arrived": true,
+          "collided": false,
+          "time_s": 20.75,
+          "path_m": 21.43,
+          "route_m": 21.72,
+          "return": 29.49,
+          "override_rate": 0.0144
+        },
+        {
+          "task": "random:ward_e",
+          "arrived": true,
+          "collided": false,
+          "time_s": 20.1,
+          "path_m": 19.79,
+          "route_m": 20.1,
+          "return": 27.84,
+          "override_rate": 0.0249
+        },
+        {
+          "task": "random:ed_main",
+          "arrived": true,
+          "collided": false,
+          "time_s": 38.1,
+          "path_m": 39.92,
+          "route_m": 40.3,
+          "return": 45.94,
+          "override_rate": 0.0289
+        },
+        {
+          "task": "random:pharmacy_main",
+          "arrived": true,
+          "collided": false,
+          "time_s": 12.1,
+          "path_m": 11.41,
+          "route_m": 11.74,
+          "return": 20.13,
+          "override_rate": 0.0661
+        },
+        {
+          "task": "random:ward_e",
+          "arrived": true,
+          "collided": false,
+          "time_s": 24.1,
+          "path_m": 13.98,
+          "route_m": 1.55,
+          "return": 13.11,
+          "override_rate": 0.4606
+        },
+        {
+          "task": "random:lab_imaging",
+          "arrived": true,
+          "collided": false,
+          "time_s": 77.35,
+          "path_m": 37.89,
+          "route_m": 23.85,
+          "return": 10.54,
+          "override_rate": 0.3398
+        },
+        {
+          "task": "random:storage_north",
+          "arrived": true,
+          "collided": false,
+          "time_s": 31.5,
+          "path_m": 33.39,
+          "route_m": 33.65,
+          "return": 40.4,
+          "override_rate": 0.0063
+        },
+        {
+          "task": "random:lab_imaging",
+          "arrived": true,
+          "collided": false,
+          "time_s": 32.5,
+          "path_m": 28.47,
+          "route_m": 28.71,
+          "return": 32.04,
+          "override_rate": 0.16
+        },
+        {
+          "task": "random:reception_main",
+          "arrived": true,
+          "collided": false,
+          "time_s": 27.9,
+          "path_m": 28.29,
+          "route_m": 28.72,
+          "return": 35.58,
+          "override_rate": 0.0251
+        },
+        {
+          "task": "random:ward_f",
+          "arrived": true,
+          "collided": false,
+          "time_s": 26.25,
+          "path_m": 27.21,
+          "route_m": 27.65,
+          "return": 34.37,
+          "override_rate": 0.0494
+        },
+        {
+          "task": "random:ed_triage",
+          "arrived": true,
+          "collided": false,
+          "time_s": 24.6,
+          "path_m": 25.52,
+          "route_m": 25.83,
+          "return": 33.07,
+          "override_rate": 0.0244
+        },
+        {
+          "task": "random:storage_north",
+          "arrived": true,
+          "collided": false,
+          "time_s": 26.0,
+          "path_m": 27.35,
+          "route_m": 27.62,
+          "return": 34.92,
+          "override_rate": 0.0077
+        },
+        {
+          "task": "random:ward_e",
+          "arrived": true,
+          "collided": false,
+          "time_s": 18.75,
+          "path_m": 17.72,
+          "route_m": 18.03,
+          "return": 24.66,
+          "override_rate": 0.1543
+        },
+        {
+          "task": "random:storage_north",
+          "arrived": true,
+          "collided": false,
+          "time_s": 33.3,
+          "path_m": 21.53,
+          "route_m": 10.51,
+          "return": 21.43,
+          "override_rate": 0.1592
+        },
+        {
+          "task": "random:ward_c",
+          "arrived": true,
+          "collided": false,
+          "time_s": 34.25,
+          "path_m": 34.86,
+          "route_m": 35.28,
+          "return": 41.55,
+          "override_rate": 0.0175
+        },
+        {
+          "task": "random:storage_blood",
+          "arrived": true,
+          "collided": false,
+          "time_s": 31.95,
+          "path_m": 20.66,
+          "route_m": 15.31,
+          "return": 20.81,
+          "override_rate": 0.2812
+        },
+        {
+          "task": "random:ward_b",
+          "arrived": true,
+          "collided": false,
+          "time_s": 19.55,
+          "path_m": 11.49,
+          "route_m": 3.05,
+          "return": 16.24,
+          "override_rate": 0.3112
+        },
+        {
+          "task": "random:reception_main",
+          "arrived": false,
+          "collided": false,
+          "time_s": 91.9,
+          "path_m": 11.72,
+          "route_m": 1.44,
+          "return": -66.84,
+          "override_rate": 0.3188
+        },
+        {
+          "task": "random:pharmacy_main",
+          "arrived": true,
+          "collided": false,
+          "time_s": 46.45,
+          "path_m": 14.93,
+          "route_m": 13.61,
+          "return": -7.0,
+          "override_rate": 0.1656
+        },
+        {
+          "task": "random:ward_f",
+          "arrived": true,
+          "collided": false,
+          "time_s": 9.9,
+          "path_m": 9.48,
+          "route_m": 9.78,
+          "return": 18.49,
+          "override_rate": 0.0606
+        },
+        {
+          "task": "random:ward_b",
+          "arrived": true,
+          "collided": false,
+          "time_s": 14.8,
+          "path_m": 14.97,
+          "route_m": 15.21,
+          "return": 23.63,
+          "override_rate": 0.0135
+        },
+        {
+          "task": "random:ward_f",
+          "arrived": true,
+          "collided": false,
+          "time_s": 21.45,
+          "path_m": 22.34,
+          "route_m": 22.62,
+          "return": 30.37,
+          "override_rate": 0.0093
+        },
+        {
+          "task": "random:ward_f",
+          "arrived": true,
+          "collided": false,
+          "time_s": 33.35,
+          "path_m": 35.07,
+          "route_m": 35.51,
+          "return": 41.82,
+          "override_rate": 0.021
+        },
+        {
+          "task": "random:ward_c",
+          "arrived": false,
+          "collided": false,
+          "time_s": 121.5,
+          "path_m": 8.86,
+          "route_m": 16.12,
+          "return": -108.36,
+          "override_rate": 0.1498
+        },
+        {
+          "task": "random:ed_triage",
+          "arrived": true,
+          "collided": false,
+          "time_s": 66.1,
+          "path_m": 24.01,
+          "route_m": 7.91,
+          "return": -1.83,
+          "override_rate": 0.4539
+        },
+        {
+          "task": "random:lab_imaging",
+          "arrived": true,
+          "collided": false,
+          "time_s": 52.6,
+          "path_m": 38.0,
+          "route_m": 22.16,
+          "return": 29.03,
+          "override_rate": 0.1806
+        },
+        {
+          "task": "random:ed_triage",
+          "arrived": true,
+          "collided": false,
+          "time_s": 23.2,
+          "path_m": 19.64,
+          "route_m": 19.91,
+          "return": 24.82,
+          "override_rate": 0.2328
+        },
+        {
+          "task": "random:ward_b",
+          "arrived": true,
+          "collided": false,
+          "time_s": 62.9,
+          "path_m": 19.54,
+          "route_m": 0.26,
+          "return": -14.03,
+          "override_rate": 0.3084
+        },
+        {
+          "task": "random:ward_f",
+          "arrived": false,
+          "collided": false,
+          "time_s": 104.3,
+          "path_m": 12.56,
+          "route_m": 6.47,
+          "return": -79.78,
+          "override_rate": 0.1697
+        },
+        {
+          "task": "random:pharmacy_annex",
+          "arrived": true,
+          "collided": false,
+          "time_s": 28.35,
+          "path_m": 11.37,
+          "route_m": 12.36,
+          "return": 4.95,
+          "override_rate": 0.2958
+        },
+        {
+          "task": "random:storage_blood",
+          "arrived": true,
+          "collided": false,
+          "time_s": 78.9,
+          "path_m": 21.94,
+          "route_m": 13.75,
+          "return": -17.43,
+          "override_rate": 0.3333
+        },
+        {
+          "task": "random:pharmacy_annex",
+          "arrived": true,
+          "collided": false,
+          "time_s": 19.05,
+          "path_m": 11.49,
+          "route_m": 11.71,
+          "return": 12.97,
+          "override_rate": 0.3508
+        },
+        {
+          "task": "random:ward_d",
+          "arrived": true,
+          "collided": false,
+          "time_s": 17.15,
+          "path_m": 16.94,
+          "route_m": 17.37,
+          "return": 25.1,
+          "override_rate": 0.064
+        },
+        {
+          "task": "random:lab_main",
+          "arrived": true,
+          "collided": false,
+          "time_s": 17.8,
+          "path_m": 5.79,
+          "route_m": 6.12,
+          "return": 5.26,
+          "override_rate": 0.4382
+        },
+        {
+          "task": "random:ward_c",
+          "arrived": true,
+          "collided": false,
+          "time_s": 59.65,
+          "path_m": 26.28,
+          "route_m": 3.9,
+          "return": 4.85,
+          "override_rate": 0.2864
+        }
+      ]
+    },
+    "dwa": {
+      "episodes": 40,
+      "success_rate": 0.9,
+      "collision_rate": 0.0,
+      "mean_time_s": 49.59,
+      "path_efficiency": 0.748,
+      "override_rate": 0.1181,
+      "mean_return": 5.58,
+      "rows": [
+        {
+          "task": "random:lab_imaging",
+          "arrived": true,
+          "collided": false,
+          "time_s": 47.75,
+          "path_m": 23.19,
+          "route_m": 23.45,
+          "return": 22.05,
+          "override_rate": 0.1569
+        },
+        {
+          "task": "random:pharmacy_main",
+          "arrived": true,
+          "collided": false,
+          "time_s": 31.05,
+          "path_m": 14.15,
+          "route_m": 14.65,
+          "return": 13.92,
+          "override_rate": 0.299
+        },
+        {
+          "task": "random:ward_e",
+          "arrived": false,
+          "collided": false,
+          "time_s": 93.8,
+          "path_m": 6.36,
+          "route_m": 9.05,
+          "return": -101.97,
+          "override_rate": 0.5107
+        },
+        {
+          "task": "random:ward_b",
+          "arrived": true,
+          "collided": false,
+          "time_s": 27.65,
+          "path_m": 19.71,
+          "route_m": 20.43,
+          "return": 27.66,
+          "override_rate": 0.0
+        },
+        {
+          "task": "random:ward_b",
+          "arrived": true,
+          "collided": false,
+          "time_s": 26.7,
+          "path_m": 17.2,
+          "route_m": 2.88,
+          "return": 21.71,
+          "override_rate": 0.1685
+        },
+        {
+          "task": "random:ward_c",
+          "arrived": true,
+          "collided": false,
+          "time_s": 24.75,
+          "path_m": 21.19,
+          "route_m": 21.72,
+          "return": 29.24,
+          "override_rate": 0.0
+        },
+        {
+          "task": "random:ward_e",
+          "arrived": true,
+          "collided": false,
+          "time_s": 27.35,
+          "path_m": 19.78,
+          "route_m": 20.1,
+          "return": 27.36,
+          "override_rate": 0.0
+        },
+        {
+          "task": "random:ed_main",
+          "arrived": true,
+          "collided": false,
+          "time_s": 137.4,
+          "path_m": 39.86,
+          "route_m": 34.29,
+          "return": 5.77,
+          "override_rate": 0.0335
+        },
+        {
+          "task": "random:pharmacy_main",
+          "arrived": true,
+          "collided": false,
+          "time_s": 17.1,
+          "path_m": 11.53,
+          "route_m": 11.74,
+          "return": 20.03,
+          "override_rate": 0.0
+        },
+        {
+          "task": "random:ward_e",
+          "arrived": true,
+          "collided": false,
+          "time_s": 26.8,
+          "path_m": 14.0,
+          "route_m": 1.47,
+          "return": 14.03,
+          "override_rate": 0.3769
+        },
+        {
+          "task": "random:lab_imaging",
+          "arrived": true,
+          "collided": false,
+          "time_s": 87.95,
+          "path_m": 36.49,
+          "route_m": 25.84,
+          "return": 12.68,
+          "override_rate": 0.2557
+        },
+        {
+          "task": "random:storage_north",
+          "arrived": true,
+          "collided": false,
+          "time_s": 119.55,
+          "path_m": 33.24,
+          "route_m": 0.44,
+          "return": -41.32,
+          "override_rate": 0.0084
+        },
+        {
+          "task": "random:lab_imaging",
+          "arrived": true,
+          "collided": false,
+          "time_s": 52.15,
+          "path_m": 28.29,
+          "route_m": 16.38,
+          "return": 29.11,
+          "override_rate": 0.0383
+        },
+        {
+          "task": "random:reception_main",
+          "arrived": true,
+          "collided": false,
+          "time_s": 51.5,
+          "path_m": 27.9,
+          "route_m": 28.72,
+          "return": 27.3,
+          "override_rate": 0.0913
+        },
+        {
+          "task": "random:ward_f",
+          "arrived": true,
+          "collided": false,
+          "time_s": 35.55,
+          "path_m": 26.93,
+          "route_m": 27.65,
+          "return": 32.96,
+          "override_rate": 0.0225
+        },
+        {
+          "task": "random:ed_triage",
+          "arrived": true,
+          "collided": false,
+          "time_s": 38.2,
+          "path_m": 25.07,
+          "route_m": 25.83,
+          "return": 30.41,
+          "override_rate": 0.0
+        },
+        {
+          "task": "random:storage_north",
+          "arrived": true,
+          "collided": false,
+          "time_s": 35.8,
+          "path_m": 27.28,
+          "route_m": 27.62,
+          "return": 34.04,
+          "override_rate": 0.0
+        },
+        {
+          "task": "random:ward_e",
+          "arrived": true,
+          "collided": false,
+          "time_s": 22.7,
+          "path_m": 18.12,
+          "route_m": 18.03,
+          "return": 23.67,
+          "override_rate": 0.1806
+        },
+        {
+          "task": "random:storage_north",
+          "arrived": true,
+          "collided": false,
+          "time_s": 42.95,
+          "path_m": 21.42,
+          "route_m": 11.32,
+          "return": 17.8,
+          "override_rate": 0.1605
+        },
+        {
+          "task": "random:ward_c",
+          "arrived": true,
+          "collided": false,
+          "time_s": 50.45,
+          "path_m": 34.62,
+          "route_m": 35.28,
+          "return": 37.93,
+          "override_rate": 0.0
+        },
+        {
+          "task": "random:storage_blood",
+          "arrived": true,
+          "collided": false,
+          "time_s": 98.7,
+          "path_m": 21.73,
+          "route_m": 11.87,
+          "return": -24.65,
+          "override_rate": 0.1874
+        },
+        {
+          "task": "random:ward_b",
+          "arrived": true,
+          "collided": false,
+          "time_s": 87.95,
+          "path_m": 11.85,
+          "route_m": 0.32,
+          "return": -24.55,
+          "override_rate": 0.1705
+        },
+        {
+          "task": "random:reception_main",
+          "arrived": true,
+          "collided": false,
+          "time_s": 55.0,
+          "path_m": 12.88,
+          "route_m": 3.96,
+          "return": -12.38,
+          "override_rate": 0.2345
+        },
+        {
+          "task": "random:pharmacy_main",
+          "arrived": true,
+          "collided": false,
+          "time_s": 67.4,
+          "path_m": 14.18,
+          "route_m": 12.34,
+          "return": -11.86,
+          "override_rate": 0.092
+        },
+        {
+          "task": "random:ward_f",
+          "arrived": true,
+          "collided": false,
+          "time_s": 15.8,
+          "path_m": 9.16,
+          "route_m": 9.78,
+          "return": 18.2,
+          "override_rate": 0.0
+        },
+        {
+          "task": "random:ward_b",
+          "arrived": true,
+          "collided": false,
+          "time_s": 21.9,
+          "path_m": 14.64,
+          "route_m": 15.21,
+          "return": 23.02,
+          "override_rate": 0.0
+        },
+        {
+          "task": "random:ward_f",
+          "arrived": true,
+          "collided": false,
+          "time_s": 37.85,
+          "path_m": 22.2,
+          "route_m": 22.62,
+          "return": 28.83,
+          "override_rate": 0.0
+        },
+        {
+          "task": "random:ward_f",
+          "arrived": true,
+          "collided": false,
+          "time_s": 49.15,
+          "path_m": 34.52,
+          "route_m": 35.51,
+          "return": 40.59,
+          "override_rate": 0.0
+        },
+        {
+          "task": "random:ward_c",
+          "arrived": true,
+          "collided": false,
+          "time_s": 69.35,
+          "path_m": 25.63,
+          "route_m": 6.86,
+          "return": 12.84,
+          "override_rate": 0.1729
+        },
+        {
+          "task": "random:ed_triage",
+          "arrived": true,
+          "collided": false,
+          "time_s": 97.0,
+          "path_m": 24.05,
+          "route_m": 10.73,
+          "return": -18.64,
+          "override_rate": 0.2361
+        },
+        {
+          "task": "random:lab_imaging",
+          "arrived": true,
+          "collided": false,
+          "time_s": 71.95,
+          "path_m": 37.28,
+          "route_m": 0.6,
+          "return": 22.94,
+          "override_rate": 0.1083
+        },
+        {
+          "task": "random:ed_triage",
+          "arrived": true,
+          "collided": false,
+          "time_s": 32.05,
+          "path_m": 19.7,
+          "route_m": 19.91,
+          "return": 24.0,
+          "override_rate": 0.1682
+        },
+        {
+          "task": "random:ward_b",
+          "arrived": true,
+          "collided": false,
+          "time_s": 63.8,
+          "path_m": 19.6,
+          "route_m": 0.68,
+          "return": 3.6,
+          "override_rate": 0.2116
+        },
+        {
+          "task": "random:ward_f",
+          "arrived": false,
+          "collided": false,
+          "time_s": 104.3,
+          "path_m": 16.73,
+          "route_m": 8.26,
+          "return": -45.52,
+          "override_rate": 0.2205
+        },
+        {
+          "task": "random:pharmacy_annex",
+          "arrived": true,
+          "collided": false,
+          "time_s": 45.25,
+          "path_m": 11.52,
+          "route_m": 10.3,
+          "return": -1.4,
+          "override_rate": 0.1104
+        },
+        {
+          "task": "random:storage_blood",
+          "arrived": false,
+          "collided": false,
+          "time_s": 113.6,
+          "path_m": 10.94,
+          "route_m": 11.27,
+          "return": -77.66,
+          "override_rate": 0.1725
+        },
+        {
+          "task": "random:pharmacy_annex",
+          "arrived": true,
+          "collided": false,
+          "time_s": 21.55,
+          "path_m": 11.23,
+          "route_m": 11.52,
+          "return": 18.12,
+          "override_rate": 0.1296
+        },
+        {
+          "task": "random:ward_d",
+          "arrived": true,
+          "collided": false,
+          "time_s": 26.15,
+          "path_m": 16.65,
+          "route_m": 17.37,
+          "return": 23.54,
+          "override_rate": 0.0458
+        },
+        {
+          "task": "random:lab_main",
+          "arrived": true,
+          "collided": false,
+          "time_s": 21.1,
+          "path_m": 5.81,
+          "route_m": 6.12,
+          "return": 6.45,
+          "override_rate": 0.0616
+        },
+        {
+          "task": "random:ward_c",
+          "arrived": false,
+          "collided": false,
+          "time_s": 126.0,
+          "path_m": 24.3,
+          "route_m": 1.81,
+          "return": -66.54,
+          "override_rate": 0.1008
+        }
+      ]
+    },
+    "orca": {
+      "episodes": 40,
+      "success_rate": 0.95,
+      "collision_rate": 0.0,
+      "mean_time_s": 34.12,
+      "path_efficiency": 0.867,
+      "override_rate": 0.1755,
+      "mean_return": 14.22,
+      "rows": [
+        {
+          "task": "random:lab_imaging",
+          "arrived": true,
+          "collided": false,
+          "time_s": 29.7,
+          "path_m": 23.34,
+          "route_m": 23.82,
+          "return": 27.24,
+          "override_rate": 0.165
+        },
+        {
+          "task": "random:pharmacy_main",
+          "arrived": true,
+          "collided": false,
+          "time_s": 27.6,
+          "path_m": 14.17,
+          "route_m": 14.72,
+          "return": 13.69,
+          "override_rate": 0.3478
+        },
+        {
+          "task": "random:ward_e",
+          "arrived": true,
+          "collided": false,
+          "time_s": 78.7,
+          "path_m": 13.35,
+          "route_m": 4.76,
+          "return": -33.85,
+          "override_rate": 0.3494
+        },
+        {
+          "task": "random:ward_b",
+          "arrived": true,
+          "collided": false,
+          "time_s": 19.45,
+          "path_m": 19.58,
+          "route_m": 20.43,
+          "return": 28.48,
+          "override_rate": 0.0
+        },
+        {
+          "task": "random:ward_b",
+          "arrived": true,
+          "collided": false,
+          "time_s": 17.4,
+          "path_m": 16.46,
+          "route_m": 17.1,
+          "return": 25.36,
+          "override_rate": 0.0
+        },
+        {
+          "task": "random:ward_c",
+          "arrived": true,
+          "collided": false,
+          "time_s": 20.4,
+          "path_m": 21.05,
+          "route_m": 21.72,
+          "return": 29.68,
+          "override_rate": 0.0
+        },
+        {
+          "task": "random:ward_e",
+          "arrived": true,
+          "collided": false,
+          "time_s": 20.0,
+          "path_m": 19.65,
+          "route_m": 20.1,
+          "return": 28.1,
+          "override_rate": 0.0
+        },
+        {
+          "task": "random:ed_main",
+          "arrived": true,
+          "collided": false,
+          "time_s": 38.2,
+          "path_m": 39.46,
+          "route_m": 40.3,
+          "return": 45.98,
+          "override_rate": 0.0262
+        },
+        {
+          "task": "random:pharmacy_main",
+          "arrived": true,
+          "collided": false,
+          "time_s": 12.2,
+          "path_m": 11.16,
+          "route_m": 11.74,
+          "return": 20.12,
+          "override_rate": 0.0656
+        },
+        {
+          "task": "random:ward_e",
+          "arrived": true,
+          "collided": false,
+          "time_s": 20.9,
+          "path_m": 13.77,
+          "route_m": 14.32,
+          "return": 15.96,
+          "override_rate": 0.4785
+        },
+        {
+          "task": "random:lab_imaging",
+          "arrived": true,
+          "collided": false,
+          "time_s": 85.3,
+          "path_m": 37.87,
+          "route_m": 21.42,
+          "return": 6.51,
+          "override_rate": 0.3693
+        },
+        {
+          "task": "random:storage_north",
+          "arrived": true,
+          "collided": false,
+          "time_s": 31.5,
+          "path_m": 33.27,
+          "route_m": 33.65,
+          "return": 40.5,
+          "override_rate": 0.0
+        },
+        {
+          "task": "random:lab_imaging",
+          "arrived": true,
+          "collided": false,
+          "time_s": 32.45,
+          "path_m": 28.26,
+          "route_m": 28.71,
+          "return": 32.31,
+          "override_rate": 0.1415
+        },
+        {
+          "task": "random:reception_main",
+          "arrived": true,
+          "collided": false,
+          "time_s": 27.7,
+          "path_m": 27.89,
+          "route_m": 28.72,
+          "return": 35.95,
+          "override_rate": 0.0
+        },
+        {
+          "task": "random:ward_f",
+          "arrived": true,
+          "collided": false,
+          "time_s": 26.45,
+          "path_m": 26.82,
+          "route_m": 27.65,
+          "return": 34.4,
+          "override_rate": 0.0453
+        },
+        {
+          "task": "random:ed_triage",
+          "arrived": true,
+          "collided": false,
+          "time_s": 24.75,
+          "path_m": 25.15,
+          "route_m": 25.83,
+          "return": 33.05,
+          "override_rate": 0.0242
+        },
+        {
+          "task": "random:storage_north",
+          "arrived": true,
+          "collided": false,
+          "time_s": 26.05,
+          "path_m": 27.23,
+          "route_m": 27.62,
+          "return": 34.91,
+          "override_rate": 0.0077
+        },
+        {
+          "task": "random:ward_e",
+          "arrived": true,
+          "collided": false,
+          "time_s": 18.55,
+          "path_m": 17.55,
+          "route_m": 18.03,
+          "return": 24.88,
+          "override_rate": 0.1344
+        },
+        {
+          "task": "random:storage_north",
+          "arrived": true,
+          "collided": false,
+          "time_s": 42.55,
+          "path_m": 21.85,
+          "route_m": 10.93,
+          "return": 12.62,
+          "override_rate": 0.1831
+        },
+        {
+          "task": "random:ward_c",
+          "arrived": true,
+          "collided": false,
+          "time_s": 33.9,
+          "path_m": 34.37,
+          "route_m": 35.28,
+          "return": 41.89,
+          "override_rate": 0.0
+        },
+        {
+          "task": "random:storage_blood",
+          "arrived": true,
+          "collided": false,
+          "time_s": 59.85,
+          "path_m": 20.94,
+          "route_m": 11.68,
+          "return": 0.2,
+          "override_rate": 0.3289
+        },
+        {
+          "task": "random:ward_b",
+          "arrived": true,
+          "collided": false,
+          "time_s": 19.9,
+          "path_m": 11.35,
+          "route_m": 3.04,
+          "return": 16.14,
+          "override_rate": 0.3166
+        },
+        {
+          "task": "random:reception_main",
+          "arrived": true,
+          "collided": false,
+          "time_s": 54.5,
+          "path_m": 12.3,
+          "route_m": 1.51,
+          "return": -13.52,
+          "override_rate": 0.4275
+        },
+        {
+          "task": "random:pharmacy_main",
+          "arrived": true,
+          "collided": false,
+          "time_s": 35.5,
+          "path_m": 13.57,
+          "route_m": 12.34,
+          "return": 7.84,
+          "override_rate": 0.1775
+        },
+        {
+          "task": "random:ward_f",
+          "arrived": true,
+          "collided": false,
+          "time_s": 10.1,
+          "path_m": 9.21,
+          "route_m": 9.78,
+          "return": 18.37,
+          "override_rate": 0.0792
+        },
+        {
+          "task": "random:ward_b",
+          "arrived": true,
+          "collided": false,
+          "time_s": 14.65,
+          "path_m": 14.74,
+          "route_m": 15.21,
+          "return": 23.74,
+          "override_rate": 0.0
+        },
+        {
+          "task": "random:ward_f",
+          "arrived": true,
+          "collided": false,
+          "time_s": 21.4,
+          "path_m": 22.22,
+          "route_m": 22.62,
+          "return": 30.48,
+          "override_rate": 0.0
+        },
+        {
+          "task": "random:ward_f",
+          "arrived": true,
+          "collided": false,
+          "time_s": 33.55,
+          "path_m": 34.73,
+          "route_m": 35.51,
+          "return": 41.6,
+          "override_rate": 0.0327
+        },
+        {
+          "task": "random:ward_c",
+          "arrived": false,
+          "collided": false,
+          "time_s": 121.5,
+          "path_m": 23.32,
+          "route_m": 1.38,
+          "return": -63.18,
+          "override_rate": 0.0971
+        },
+        {
+          "task": "random:ed_triage",
+          "arrived": false,
+          "collided": false,
+          "time_s": 120.5,
+          "path_m": 18.16,
+          "route_m": 8.41,
+          "return": -74.78,
+          "override_rate": 0.4324
+        },
+        {
+          "task": "random:lab_imaging",
+          "arrived": true,
+          "collided": false,
+          "time_s": 115.7,
+          "path_m": 37.3,
+          "route_m": 11.11,
+          "return": -24.59,
+          "override_rate": 0.3405
+        },
+        {
+          "task": "random:ed_triage",
+          "arrived": true,
+          "collided": false,
+          "time_s": 23.35,
+          "path_m": 19.28,
+          "route_m": 19.91,
+          "return": 24.53,
+          "override_rate": 0.2521
+        },
+        {
+          "task": "random:ward_b",
+          "arrived": true,
+          "collided": false,
+          "time_s": 63.55,
+          "path_m": 19.47,
+          "route_m": 6.85,
+          "return": -6.58,
+          "override_rate": 0.3208
+        },
+        {
+          "task": "random:ward_f",
+          "arrived": true,
+          "collided": false,
+          "time_s": 49.25,
+          "path_m": 17.24,
+          "route_m": 1.1,
+          "return": 1.0,
+          "override_rate": 0.4564
+        },
+        {
+          "task": "random:pharmacy_annex",
+          "arrived": true,
+          "collided": false,
+          "time_s": 28.4,
+          "path_m": 10.83,
+          "route_m": 12.33,
+          "return": 7.03,
+          "override_rate": 0.1373
+        },
+        {
+          "task": "random:storage_blood",
+          "arrived": true,
+          "collided": false,
+          "time_s": 52.45,
+          "path_m": 21.04,
+          "route_m": 20.37,
+          "return": 6.78,
+          "override_rate": 0.2762
+        },
+        {
+          "task": "random:pharmacy_annex",
+          "arrived": true,
+          "collided": false,
+          "time_s": 18.75,
+          "path_m": 11.26,
+          "route_m": 11.71,
+          "return": 14.2,
+          "override_rate": 0.2766
+        },
+        {
+          "task": "random:ward_d",
+          "arrived": true,
+          "collided": false,
+          "time_s": 16.8,
+          "path_m": 16.61,
+          "route_m": 17.37,
+          "return": 25.69,
+          "override_rate": 0.0
+        },
+        {
+          "task": "random:lab_main",
+          "arrived": true,
+          "collided": false,
+          "time_s": 17.75,
+          "path_m": 5.72,
+          "route_m": 6.12,
+          "return": 7.35,
+          "override_rate": 0.3876
+        },
+        {
+          "task": "random:ward_c",
+          "arrived": true,
+          "collided": false,
+          "time_s": 27.4,
+          "path_m": 25.59,
+          "route_m": 26.43,
+          "return": 28.67,
+          "override_rate": 0.3431
+        }
+      ]
+    }
+  }
+}

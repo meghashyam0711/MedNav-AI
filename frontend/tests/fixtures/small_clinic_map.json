@@ -1,0 +1,971 @@
+{
+  "layout_id": "small_clinic",
+  "layout_name": "Small Clinic (20m x 15m)",
+  "description": "Compact single-floor clinic with one main corridor crossing, used for quick simulation runs and unit tests.",
+  "version": "1.0",
+  "grid": {
+    "width": 40,
+    "height": 30,
+    "cell_size_m": 0.5,
+    "width_m": 20.0,
+    "height_m": 15.0,
+    "origin": "top-left",
+    "axes": "x -> right (column), y -> down (row)"
+  },
+  "legend": {
+    "X": {
+      "kind": "void",
+      "walkable": false,
+      "label": "Outside / structural void"
+    },
+    "#": {
+      "kind": "wall",
+      "walkable": false,
+      "label": "Wall"
+    },
+    "R": {
+      "kind": "room",
+      "walkable": true,
+      "label": "Room floor"
+    },
+    "C": {
+      "kind": "corridor",
+      "walkable": true,
+      "label": "Main corridor"
+    },
+    "~": {
+      "kind": "corridor",
+      "walkable": true,
+      "label": "Secondary corridor"
+    },
+    "D": {
+      "kind": "door",
+      "walkable": true,
+      "label": "Door"
+    },
+    "O": {
+      "kind": "obstacle",
+      "walkable": false,
+      "label": "Static obstacle"
+    }
+  },
+  "rows": [
+    "##################CCCC##################",
+    "#RRRRRRR##RRRRRRR#CCCC#RRRRRRR##RRRRRRR#",
+    "#OOORRRR##OOORRRR#CCCC#OOORRRR##OOORRRR#",
+    "#OOORRRR##OOORRRR#CCCC#OOORRRR##OOORRRR#",
+    "#RRRRRRR##RRRRRRR#CCCC#RRRRRRR##RRRRRRR#",
+    "#RRRRRRR##RRRRRRR#CCCC#RRRRRRR##RRRRRRR#",
+    "#OOORRRR##OOORRRR#CCCC#OOORRRR##OOORRRR#",
+    "#OOORRRR##OOORRRR#CCCC#OOORRRR##OOORRRR#",
+    "#RRRRRRR##RRRRRRR#CCCC#RRRRRRR##RRRRRRR#",
+    "#RRRRRRR##RRRRRRR#CCCC#RRRRRRR##RRRRRRR#",
+    "#RRRRRRR##RRRRRRR#CCCC#RRRRRRR##RRRRRRR#",
+    "#RRRRRRR##RRRRRRR#CCCC#RRRRRRR##RRRRRRR#",
+    "###DDD######DDD###CCCC###DDD######DDD###",
+    "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "###DDD######DDD###CCCC###DDD######DDD###",
+    "#RRRRRRR##RRRRRRR#CCCC#RRRRRRR##RRRRRRR#",
+    "#RRRRRRR##RRRRRRR#CCCC#RRRRRRR##RRRRRRR#",
+    "#RRRRRRR##RRRRRRR#CCCC#RRRRRRR##RRRRRRR#",
+    "#RRRRRRR##RRRRRRR#CCCC#RRRRRRR##RRRRRRR#",
+    "#RRRRRRR##RRRRRRR#CCCC#RRRRRRR##RRRRRRR#",
+    "#OOORRRR##OOORRRR#CCCC#OOORRRR##OOORRRR#",
+    "#OOORRRR##OOORRRR#CCCC#OOORRRR##OOORRRR#",
+    "#RRRRRRR##RRRRRRR#CCCC#RRRRRRR##RRRRRRR#",
+    "#RRRRRRR##RRRRRRR#CCCC#RRRRRRR##RRRRRRR#",
+    "#RRRRRRR##RRRRRRR#CCCC#RRRRRRR##RRRRRRR#",
+    "#RRRRRRR##RRRRRRR#CCCC#RRRRRRR##RRRRRRR#",
+    "##################CCCC##################"
+  ],
+  "rooms": [
+    {
+      "id": "ed_main",
+      "name": "Emergency Department",
+      "type": "emergency",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 9,
+        "height": 13
+      },
+      "interior_bounds": {
+        "x": 1,
+        "y": 1,
+        "width": 7,
+        "height": 11
+      },
+      "center": {
+        "x": 4,
+        "y": 6
+      },
+      "access_point": {
+        "x": 3,
+        "y": 11
+      },
+      "doors": [
+        {
+          "id": "ed_main_door",
+          "room_id": "ed_main",
+          "bounds": {
+            "x": 3,
+            "y": 12,
+            "width": 3,
+            "height": 1
+          },
+          "cell_count": 3,
+          "kind": "interior"
+        }
+      ],
+      "area_cells": 117,
+      "walkable_cells": 68,
+      "blocked_cells": 49,
+      "area_m2": 29.25,
+      "department": null,
+      "restricted": false
+    },
+    {
+      "id": "reception_main",
+      "name": "Reception",
+      "type": "reception",
+      "bounds": {
+        "x": 9,
+        "y": 0,
+        "width": 9,
+        "height": 13
+      },
+      "interior_bounds": {
+        "x": 10,
+        "y": 1,
+        "width": 7,
+        "height": 11
+      },
+      "center": {
+        "x": 13,
+        "y": 6
+      },
+      "access_point": {
+        "x": 12,
+        "y": 11
+      },
+      "doors": [
+        {
+          "id": "reception_main_door",
+          "room_id": "reception_main",
+          "bounds": {
+            "x": 12,
+            "y": 12,
+            "width": 3,
+            "height": 1
+          },
+          "cell_count": 3,
+          "kind": "interior"
+        }
+      ],
+      "area_cells": 117,
+      "walkable_cells": 68,
+      "blocked_cells": 49,
+      "area_m2": 29.25,
+      "department": null,
+      "restricted": false
+    },
+    {
+      "id": "pharmacy_main",
+      "name": "Pharmacy",
+      "type": "pharmacy",
+      "bounds": {
+        "x": 22,
+        "y": 0,
+        "width": 9,
+        "height": 13
+      },
+      "interior_bounds": {
+        "x": 23,
+        "y": 1,
+        "width": 7,
+        "height": 11
+      },
+      "center": {
+        "x": 26,
+        "y": 6
+      },
+      "access_point": {
+        "x": 25,
+        "y": 11
+      },
+      "doors": [
+        {
+          "id": "pharmacy_main_door",
+          "room_id": "pharmacy_main",
+          "bounds": {
+            "x": 25,
+            "y": 12,
+            "width": 3,
+            "height": 1
+          },
+          "cell_count": 3,
+          "kind": "interior"
+        }
+      ],
+      "area_cells": 117,
+      "walkable_cells": 68,
+      "blocked_cells": 49,
+      "area_m2": 29.25,
+      "department": null,
+      "restricted": false
+    },
+    {
+      "id": "lab_main",
+      "name": "Diagnostic Laboratory",
+      "type": "laboratory",
+      "bounds": {
+        "x": 31,
+        "y": 0,
+        "width": 9,
+        "height": 13
+      },
+      "interior_bounds": {
+        "x": 32,
+        "y": 1,
+        "width": 7,
+        "height": 11
+      },
+      "center": {
+        "x": 35,
+        "y": 6
+      },
+      "access_point": {
+        "x": 34,
+        "y": 11
+      },
+      "doors": [
+        {
+          "id": "lab_main_door",
+          "room_id": "lab_main",
+          "bounds": {
+            "x": 34,
+            "y": 12,
+            "width": 3,
+            "height": 1
+          },
+          "cell_count": 3,
+          "kind": "interior"
+        }
+      ],
+      "area_cells": 117,
+      "walkable_cells": 68,
+      "blocked_cells": 49,
+      "area_m2": 29.25,
+      "department": null,
+      "restricted": false
+    },
+    {
+      "id": "ward_a",
+      "name": "Patient Ward A",
+      "type": "ward",
+      "bounds": {
+        "x": 0,
+        "y": 17,
+        "width": 9,
+        "height": 13
+      },
+      "interior_bounds": {
+        "x": 1,
+        "y": 18,
+        "width": 7,
+        "height": 11
+      },
+      "center": {
+        "x": 4,
+        "y": 23
+      },
+      "access_point": {
+        "x": 3,
+        "y": 18
+      },
+      "doors": [
+        {
+          "id": "ward_a_door",
+          "room_id": "ward_a",
+          "bounds": {
+            "x": 3,
+            "y": 17,
+            "width": 3,
+            "height": 1
+          },
+          "cell_count": 3,
+          "kind": "interior"
+        }
+      ],
+      "area_cells": 117,
+      "walkable_cells": 74,
+      "blocked_cells": 43,
+      "area_m2": 29.25,
+      "department": null,
+      "restricted": false
+    },
+    {
+      "id": "ward_b",
+      "name": "Patient Ward B",
+      "type": "ward",
+      "bounds": {
+        "x": 9,
+        "y": 17,
+        "width": 9,
+        "height": 13
+      },
+      "interior_bounds": {
+        "x": 10,
+        "y": 18,
+        "width": 7,
+        "height": 11
+      },
+      "center": {
+        "x": 13,
+        "y": 23
+      },
+      "access_point": {
+        "x": 12,
+        "y": 18
+      },
+      "doors": [
+        {
+          "id": "ward_b_door",
+          "room_id": "ward_b",
+          "bounds": {
+            "x": 12,
+            "y": 17,
+            "width": 3,
+            "height": 1
+          },
+          "cell_count": 3,
+          "kind": "interior"
+        }
+      ],
+      "area_cells": 117,
+      "walkable_cells": 74,
+      "blocked_cells": 43,
+      "area_m2": 29.25,
+      "department": null,
+      "restricted": false
+    },
+    {
+      "id": "ward_c",
+      "name": "Patient Ward C",
+      "type": "ward",
+      "bounds": {
+        "x": 22,
+        "y": 17,
+        "width": 9,
+        "height": 13
+      },
+      "interior_bounds": {
+        "x": 23,
+        "y": 18,
+        "width": 7,
+        "height": 11
+      },
+      "center": {
+        "x": 26,
+        "y": 23
+      },
+      "access_point": {
+        "x": 25,
+        "y": 18
+      },
+      "doors": [
+        {
+          "id": "ward_c_door",
+          "room_id": "ward_c",
+          "bounds": {
+            "x": 25,
+            "y": 17,
+            "width": 3,
+            "height": 1
+          },
+          "cell_count": 3,
+          "kind": "interior"
+        }
+      ],
+      "area_cells": 117,
+      "walkable_cells": 74,
+      "blocked_cells": 43,
+      "area_m2": 29.25,
+      "department": null,
+      "restricted": false
+    },
+    {
+      "id": "storage_main",
+      "name": "Storage Room",
+      "type": "storage",
+      "bounds": {
+        "x": 31,
+        "y": 17,
+        "width": 9,
+        "height": 13
+      },
+      "interior_bounds": {
+        "x": 32,
+        "y": 18,
+        "width": 7,
+        "height": 11
+      },
+      "center": {
+        "x": 35,
+        "y": 23
+      },
+      "access_point": {
+        "x": 34,
+        "y": 18
+      },
+      "doors": [
+        {
+          "id": "storage_main_door",
+          "room_id": "storage_main",
+          "bounds": {
+            "x": 34,
+            "y": 17,
+            "width": 3,
+            "height": 1
+          },
+          "cell_count": 3,
+          "kind": "interior"
+        }
+      ],
+      "area_cells": 117,
+      "walkable_cells": 74,
+      "blocked_cells": 43,
+      "area_m2": 29.25,
+      "department": null,
+      "restricted": false
+    }
+  ],
+  "corridors": [
+    {
+      "id": "corr_main_h",
+      "name": "Main Corridor",
+      "kind": "main",
+      "bounds": {
+        "x": 0,
+        "y": 13,
+        "width": 40,
+        "height": 4
+      },
+      "cell_count": 160,
+      "walkable_cells": 160
+    },
+    {
+      "id": "corr_main_v",
+      "name": "Central Corridor",
+      "kind": "main",
+      "bounds": {
+        "x": 18,
+        "y": 0,
+        "width": 4,
+        "height": 30
+      },
+      "cell_count": 120,
+      "walkable_cells": 120
+    }
+  ],
+  "obstacles": [
+    {
+      "id": "ed_main_obs_1",
+      "name": "Resuscitation Trolley 1",
+      "type": "medical_equipment",
+      "bounds": {
+        "x": 1,
+        "y": 2,
+        "width": 3,
+        "height": 2
+      },
+      "cell_count": 6,
+      "blocking": true,
+      "room_id": "ed_main",
+      "source": "config",
+      "asset": null,
+      "facing": null
+    },
+    {
+      "id": "ed_main_obs_2",
+      "name": "Resuscitation Trolley 2",
+      "type": "medical_equipment",
+      "bounds": {
+        "x": 1,
+        "y": 6,
+        "width": 3,
+        "height": 2
+      },
+      "cell_count": 6,
+      "blocking": true,
+      "room_id": "ed_main",
+      "source": "config",
+      "asset": null,
+      "facing": null
+    },
+    {
+      "id": "reception_main_obs_1",
+      "name": "Waiting Bench 1",
+      "type": "furniture",
+      "bounds": {
+        "x": 10,
+        "y": 2,
+        "width": 3,
+        "height": 2
+      },
+      "cell_count": 6,
+      "blocking": true,
+      "room_id": "reception_main",
+      "source": "config",
+      "asset": null,
+      "facing": null
+    },
+    {
+      "id": "reception_main_obs_2",
+      "name": "Waiting Bench 2",
+      "type": "furniture",
+      "bounds": {
+        "x": 10,
+        "y": 6,
+        "width": 3,
+        "height": 2
+      },
+      "cell_count": 6,
+      "blocking": true,
+      "room_id": "reception_main",
+      "source": "config",
+      "asset": null,
+      "facing": null
+    },
+    {
+      "id": "pharmacy_main_obs_1",
+      "name": "Medicine Cabinet 1",
+      "type": "storage",
+      "bounds": {
+        "x": 23,
+        "y": 2,
+        "width": 3,
+        "height": 2
+      },
+      "cell_count": 6,
+      "blocking": true,
+      "room_id": "pharmacy_main",
+      "source": "config",
+      "asset": null,
+      "facing": null
+    },
+    {
+      "id": "pharmacy_main_obs_2",
+      "name": "Medicine Cabinet 2",
+      "type": "storage",
+      "bounds": {
+        "x": 23,
+        "y": 6,
+        "width": 3,
+        "height": 2
+      },
+      "cell_count": 6,
+      "blocking": true,
+      "room_id": "pharmacy_main",
+      "source": "config",
+      "asset": null,
+      "facing": null
+    },
+    {
+      "id": "lab_main_obs_1",
+      "name": "Laboratory Bench 1",
+      "type": "medical_equipment",
+      "bounds": {
+        "x": 32,
+        "y": 2,
+        "width": 3,
+        "height": 2
+      },
+      "cell_count": 6,
+      "blocking": true,
+      "room_id": "lab_main",
+      "source": "config",
+      "asset": null,
+      "facing": null
+    },
+    {
+      "id": "lab_main_obs_2",
+      "name": "Laboratory Bench 2",
+      "type": "medical_equipment",
+      "bounds": {
+        "x": 32,
+        "y": 6,
+        "width": 3,
+        "height": 2
+      },
+      "cell_count": 6,
+      "blocking": true,
+      "room_id": "lab_main",
+      "source": "config",
+      "asset": null,
+      "facing": null
+    },
+    {
+      "id": "ward_a_obs_1",
+      "name": "Patient Bed 1",
+      "type": "furniture",
+      "bounds": {
+        "x": 1,
+        "y": 23,
+        "width": 3,
+        "height": 2
+      },
+      "cell_count": 6,
+      "blocking": true,
+      "room_id": "ward_a",
+      "source": "config",
+      "asset": null,
+      "facing": null
+    },
+    {
+      "id": "ward_b_obs_1",
+      "name": "Patient Bed 1",
+      "type": "furniture",
+      "bounds": {
+        "x": 10,
+        "y": 23,
+        "width": 3,
+        "height": 2
+      },
+      "cell_count": 6,
+      "blocking": true,
+      "room_id": "ward_b",
+      "source": "config",
+      "asset": null,
+      "facing": null
+    },
+    {
+      "id": "ward_c_obs_1",
+      "name": "Patient Bed 1",
+      "type": "furniture",
+      "bounds": {
+        "x": 23,
+        "y": 23,
+        "width": 3,
+        "height": 2
+      },
+      "cell_count": 6,
+      "blocking": true,
+      "room_id": "ward_c",
+      "source": "config",
+      "asset": null,
+      "facing": null
+    },
+    {
+      "id": "storage_main_obs_1",
+      "name": "Supply Rack 1",
+      "type": "storage",
+      "bounds": {
+        "x": 32,
+        "y": 23,
+        "width": 3,
+        "height": 2
+      },
+      "cell_count": 6,
+      "blocking": true,
+      "room_id": "storage_main",
+      "source": "config",
+      "asset": null,
+      "facing": null
+    },
+    {
+      "id": "ed_main__walls",
+      "name": "Emergency Department walls",
+      "type": "wall",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 9,
+        "height": 13
+      },
+      "cell_count": 37,
+      "blocking": true,
+      "room_id": "ed_main",
+      "source": "derived",
+      "asset": null,
+      "facing": null
+    },
+    {
+      "id": "ed_main_door",
+      "name": "Emergency Department door",
+      "type": "door",
+      "bounds": {
+        "x": 3,
+        "y": 12,
+        "width": 3,
+        "height": 1
+      },
+      "cell_count": 3,
+      "blocking": false,
+      "room_id": "ed_main",
+      "source": "derived",
+      "asset": null,
+      "facing": null
+    },
+    {
+      "id": "reception_main__walls",
+      "name": "Reception walls",
+      "type": "wall",
+      "bounds": {
+        "x": 9,
+        "y": 0,
+        "width": 9,
+        "height": 13
+      },
+      "cell_count": 37,
+      "blocking": true,
+      "room_id": "reception_main",
+      "source": "derived",
+      "asset": null,
+      "facing": null
+    },
+    {
+      "id": "reception_main_door",
+      "name": "Reception door",
+      "type": "door",
+      "bounds": {
+        "x": 12,
+        "y": 12,
+        "width": 3,
+        "height": 1
+      },
+      "cell_count": 3,
+      "blocking": false,
+      "room_id": "reception_main",
+      "source": "derived",
+      "asset": null,
+      "facing": null
+    },
+    {
+      "id": "pharmacy_main__walls",
+      "name": "Pharmacy walls",
+      "type": "wall",
+      "bounds": {
+        "x": 22,
+        "y": 0,
+        "width": 9,
+        "height": 13
+      },
+      "cell_count": 37,
+      "blocking": true,
+      "room_id": "pharmacy_main",
+      "source": "derived",
+      "asset": null,
+      "facing": null
+    },
+    {
+      "id": "pharmacy_main_door",
+      "name": "Pharmacy door",
+      "type": "door",
+      "bounds": {
+        "x": 25,
+        "y": 12,
+        "width": 3,
+        "height": 1
+      },
+      "cell_count": 3,
+      "blocking": false,
+      "room_id": "pharmacy_main",
+      "source": "derived",
+      "asset": null,
+      "facing": null
+    },
+    {
+      "id": "lab_main__walls",
+      "name": "Diagnostic Laboratory walls",
+      "type": "wall",
+      "bounds": {
+        "x": 31,
+        "y": 0,
+        "width": 9,
+        "height": 13
+      },
+      "cell_count": 37,
+      "blocking": true,
+      "room_id": "lab_main",
+      "source": "derived",
+      "asset": null,
+      "facing": null
+    },
+    {
+      "id": "lab_main_door",
+      "name": "Diagnostic Laboratory door",
+      "type": "door",
+      "bounds": {
+        "x": 34,
+        "y": 12,
+        "width": 3,
+        "height": 1
+      },
+      "cell_count": 3,
+      "blocking": false,
+      "room_id": "lab_main",
+      "source": "derived",
+      "asset": null,
+      "facing": null
+    },
+    {
+      "id": "ward_a__walls",
+      "name": "Patient Ward A walls",
+      "type": "wall",
+      "bounds": {
+        "x": 0,
+        "y": 17,
+        "width": 9,
+        "height": 13
+      },
+      "cell_count": 37,
+      "blocking": true,
+      "room_id": "ward_a",
+      "source": "derived",
+      "asset": null,
+      "facing": null
+    },
+    {
+      "id": "ward_a_door",
+      "name": "Patient Ward A door",
+      "type": "door",
+      "bounds": {
+        "x": 3,
+        "y": 17,
+        "width": 3,
+        "height": 1
+      },
+      "cell_count": 3,
+      "blocking": false,
+      "room_id": "ward_a",
+      "source": "derived",
+      "asset": null,
+      "facing": null
+    },
+    {
+      "id": "ward_b__walls",
+      "name": "Patient Ward B walls",
+      "type": "wall",
+      "bounds": {
+        "x": 9,
+        "y": 17,
+        "width": 9,
+        "height": 13
+      },
+      "cell_count": 37,
+      "blocking": true,
+      "room_id": "ward_b",
+      "source": "derived",
+      "asset": null,
+      "facing": null
+    },
+    {
+      "id": "ward_b_door",
+      "name": "Patient Ward B door",
+      "type": "door",
+      "bounds": {
+        "x": 12,
+        "y": 17,
+        "width": 3,
+        "height": 1
+      },
+      "cell_count": 3,
+      "blocking": false,
+      "room_id": "ward_b",
+      "source": "derived",
+      "asset": null,
+      "facing": null
+    },
+    {
+      "id": "ward_c__walls",
+      "name": "Patient Ward C walls",
+      "type": "wall",
+      "bounds": {
+        "x": 22,
+        "y": 17,
+        "width": 9,
+        "height": 13
+      },
+      "cell_count": 37,
+      "blocking": true,
+      "room_id": "ward_c",
+      "source": "derived",
+      "asset": null,
+      "facing": null
+    },
+    {
+      "id": "ward_c_door",
+      "name": "Patient Ward C door",
+      "type": "door",
+      "bounds": {
+        "x": 25,
+        "y": 17,
+        "width": 3,
+        "height": 1
+      },
+      "cell_count": 3,
+      "blocking": false,
+      "room_id": "ward_c",
+      "source": "derived",
+      "asset": null,
+      "facing": null
+    },
+    {
+      "id": "storage_main__walls",
+      "name": "Storage Room walls",
+      "type": "wall",
+      "bounds": {
+        "x": 31,
+        "y": 17,
+        "width": 9,
+        "height": 13
+      },
+      "cell_count": 37,
+      "blocking": true,
+      "room_id": "storage_main",
+      "source": "derived",
+      "asset": null,
+      "facing": null
+    },
+    {
+      "id": "storage_main_door",
+      "name": "Storage Room door",
+      "type": "door",
+      "bounds": {
+        "x": 34,
+        "y": 17,
+        "width": 3,
+        "height": 1
+      },
+      "cell_count": 3,
+      "blocking": false,
+      "room_id": "storage_main",
+      "source": "derived",
+      "asset": null,
+      "facing": null
+    }
+  ],
+  "stats": {
+    "total_cells": 1200,
+    "walkable_cells": 832,
+    "blocked_cells": 368,
+    "walkable_ratio": 0.6933,
+    "reachable_cells": 832,
+    "room_count": 8,
+    "corridor_count": 2,
+    "obstacle_count": 28,
+    "door_count": 8
+  },
+  "outdoor_areas": [],
+  "architecture": {
+    "wall_height_m": 3.0,
+    "door_height_m": 2.2,
+    "window_sill_m": 0.9,
+    "window_head_m": 2.4,
+    "wall_thickness_m": 0.2
+  }
+}

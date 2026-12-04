@@ -1,0 +1,26 @@
+# Python / backend
+backend/.venv/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node / frontend
+node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env.local
+*.tsbuildinfo
+next-env.d.ts.bak
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated data and model artefacts
+backend/data/*.db
+backend/data/trajectories.npz
+backend/models/yolov8n.pt
+backend/models/ppo/checkpoints/
+

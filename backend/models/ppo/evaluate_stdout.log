@@ -1,0 +1,10 @@
+﻿test ppo {'episodes': 40, 'success_rate': 0.675, 'collision_rate': 0.0, 'mean_time_s': 78.61, 'path_efficiency': 0.608, 'override_rate': 0.3176, 'mean_return': -8.08}
+test pure_pursuit {'episodes': 40, 'success_rate': 0.775, 'collision_rate': 0.0, 'mean_time_s': 76.21, 'path_efficiency': 0.607, 'override_rate': 0.2784, 'mean_return': 11.23}
+test pid {'episodes': 40, 'success_rate': 0.75, 'collision_rate': 0.025, 'mean_time_s': 75.37, 'path_efficiency': 0.651, 'override_rate': 0.2756, 'mean_return': 5.14}
+test dwa {'episodes': 40, 'success_rate': 0.725, 'collision_rate': 0.0, 'mean_time_s': 87.09, 'path_efficiency': 0.654, 'override_rate': 0.1589, 'mean_return': 4.62}
+test orca {'episodes': 40, 'success_rate': 0.75, 'collision_rate': 0.0, 'mean_time_s': 73.34, 'path_efficiency': 0.709, 'override_rate': 0.1727, 'mean_return': 22.82}
+unseen ppo {'episodes': 40, 'success_rate': 0.825, 'collision_rate': 0.0, 'mean_time_s': 47.22, 'path_efficiency': 0.695, 'override_rate': 0.354, 'mean_return': -10.61}
+unseen pure_pursuit {'episodes': 40, 'success_rate': 0.925, 'collision_rate': 0.0, 'mean_time_s': 32.51, 'path_efficiency': 0.887, 'override_rate': 0.1723, 'mean_return': 11.68}
+unseen pid {'episodes': 40, 'success_rate': 0.925, 'collision_rate': 0.0, 'mean_time_s': 32.99, 'path_efficiency': 0.824, 'override_rate': 0.1722, 'mean_return': 11.86}
+unseen dwa {'episodes': 40, 'success_rate': 0.9, 'collision_rate': 0.0, 'mean_time_s': 49.59, 'path_efficiency': 0.748, 'override_rate': 0.1181, 'mean_return': 5.58}
+unseen orca {'episodes': 40, 'success_rate': 0.95, 'collision_rate': 0.0, 'mean_time_s': 34.12, 'path_efficiency': 0.867, 'override_rate': 0.1755, 'mean_return': 14.22}

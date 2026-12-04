@@ -1,0 +1,29 @@
+{
+  "checkpoints/ppo_00716800.pt": {
+    "episodes": 30,
+    "success_rate": 0.7,
+    "collision_rate": 0.033,
+    "mean_time_s": 95.3,
+    "path_efficiency": 0.58,
+    "override_rate": 0.3187,
+    "mean_return": -15.62
+  },
+  "checkpoints/ppo_01331200.pt": {
+    "episodes": 30,
+    "success_rate": 0.667,
+    "collision_rate": 0.033,
+    "mean_time_s": 76.79,
+    "path_efficiency": 0.597,
+    "override_rate": 0.3516,
+    "mean_return": -3.85
+  },
+  "ppo_last.pt": {
+    "episodes": 30,
+    "success_rate": 0.567,
+    "collision_rate": 0.033,
+    "mean_time_s": 82.13,
+    "path_efficiency": 0.583,
+    "override_rate": 0.3697,
+    "mean_return": -18.42
+  }
+}

@@ -1,0 +1,7268 @@
+{
+ "id": "general_hospital",
+ "name": "MedNav General Hospital",
+ "description": "Reconstruction of the reference architectural plan: Clinics and Labs departments (west wing, straightened), Main Entrance with waiting hall and pharmacy, Radiology (X-ray, MRI, CT) around two courtyards, and the Emergency Department with observation wards and an ambulance entrance.",
+ "version": "3.0",
+ "grid": {
+  "width": 208,
+  "height": 112,
+  "cell_size_m": 0.4
+ },
+ "architecture": {
+  "wall_height_m": 3.0,
+  "door_height_m": 2.2,
+  "window_sill_m": 0.9,
+  "window_head_m": 2.4,
+  "wall_thickness_m": 0.2
+ },
+ "corridors": [
+  {
+   "id": "main_street",
+   "name": "Main Hospital Street",
+   "kind": "main",
+   "bounds": {
+    "x": 6,
+    "y": 39,
+    "width": 184,
+    "height": 7
+   }
+  },
+  {
+   "id": "clinic_corridor",
+   "name": "Clinics Corridor",
+   "kind": "secondary",
+   "bounds": {
+    "x": 27,
+    "y": 18,
+    "width": 61,
+    "height": 6
+   }
+  },
+  {
+   "id": "central_spine",
+   "name": "Central Spine",
+   "kind": "main",
+   "bounds": {
+    "x": 96,
+    "y": 46,
+    "width": 6,
+    "height": 42
+   }
+  },
+  {
+   "id": "labs_corridor",
+   "name": "Labs Corridor",
+   "kind": "secondary",
+   "bounds": {
+    "x": 6,
+    "y": 61,
+    "width": 45,
+    "height": 5
+   }
+  },
+  {
+   "id": "labs_link",
+   "name": "Labs Link Corridor",
+   "kind": "secondary",
+   "bounds": {
+    "x": 51,
+    "y": 46,
+    "width": 6,
+    "height": 42
+   }
+  },
+  {
+   "id": "ed_corridor",
+   "name": "ED Corridor",
+   "kind": "main",
+   "bounds": {
+    "x": 157,
+    "y": 46,
+    "width": 6,
+    "height": 42
+   }
+  },
+  {
+   "id": "ops_link",
+   "name": "Operations Link",
+   "kind": "secondary",
+   "bounds": {
+    "x": 163,
+    "y": 56,
+    "width": 21,
+    "height": 5
+   }
+  },
+  {
+   "id": "ed_east_corridor",
+   "name": "ED East Corridor",
+   "kind": "secondary",
+   "bounds": {
+    "x": 184,
+    "y": 46,
+    "width": 7,
+    "height": 42
+   }
+  },
+  {
+   "id": "south_corridor",
+   "name": "South Corridor",
+   "kind": "main",
+   "bounds": {
+    "x": 6,
+    "y": 88,
+    "width": 185,
+    "height": 6
+   }
+  }
+ ],
+ "rooms": [
+  {
+   "id": "clinics_waiting",
+   "name": "Clinics Waiting",
+   "type": "waiting",
+   "department": "Clinics Department",
+   "restricted": false,
+   "bounds": {
+    "x": 6,
+    "y": 4,
+    "width": 21,
+    "height": 35
+   },
+   "doors": [
+    {
+     "id": "clinics_waiting_door_1",
+     "bounds": {
+      "x": 6,
+      "y": 20,
+      "width": 1,
+      "height": 4
+     },
+     "kind": "exterior"
+    },
+    {
+     "id": "clinics_waiting_door_2",
+     "bounds": {
+      "x": 26,
+      "y": 19,
+      "width": 1,
+      "height": 4
+     },
+     "kind": "interior"
+    },
+    {
+     "id": "clinics_waiting_door_3",
+     "bounds": {
+      "x": 13,
+      "y": 38,
+      "width": 6,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "clinic_4",
+   "name": "Clinic 4",
+   "type": "clinic",
+   "department": "Clinics Department",
+   "restricted": false,
+   "bounds": {
+    "x": 26,
+    "y": 4,
+    "width": 12,
+    "height": 14
+   },
+   "doors": [
+    {
+     "id": "clinic_4_door_1",
+     "bounds": {
+      "x": 30,
+      "y": 17,
+      "width": 3,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "clinic_5",
+   "name": "Clinic 5",
+   "type": "clinic",
+   "department": "Clinics Department",
+   "restricted": false,
+   "bounds": {
+    "x": 37,
+    "y": 4,
+    "width": 12,
+    "height": 14
+   },
+   "doors": [
+    {
+     "id": "clinic_5_door_1",
+     "bounds": {
+      "x": 41,
+      "y": 17,
+      "width": 3,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "clinic_6",
+   "name": "Clinic 6",
+   "type": "clinic",
+   "department": "Clinics Department",
+   "restricted": false,
+   "bounds": {
+    "x": 48,
+    "y": 4,
+    "width": 12,
+    "height": 14
+   },
+   "doors": [
+    {
+     "id": "clinic_6_door_1",
+     "bounds": {
+      "x": 52,
+      "y": 17,
+      "width": 3,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "clinic_7",
+   "name": "Clinic 7",
+   "type": "clinic",
+   "department": "Clinics Department",
+   "restricted": false,
+   "bounds": {
+    "x": 59,
+    "y": 4,
+    "width": 12,
+    "height": 14
+   },
+   "doors": [
+    {
+     "id": "clinic_7_door_1",
+     "bounds": {
+      "x": 63,
+      "y": 17,
+      "width": 3,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "clinics_manager",
+   "name": "Clinics Manager",
+   "type": "office",
+   "department": "Clinics Department",
+   "restricted": false,
+   "bounds": {
+    "x": 70,
+    "y": 4,
+    "width": 10,
+    "height": 14
+   },
+   "doors": [
+    {
+     "id": "clinics_manager_door_1",
+     "bounds": {
+      "x": 73,
+      "y": 17,
+      "width": 3,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "clinics_doctors",
+   "name": "Doctors' Room",
+   "type": "office",
+   "department": "Clinics Department",
+   "restricted": false,
+   "bounds": {
+    "x": 79,
+    "y": 4,
+    "width": 10,
+    "height": 14
+   },
+   "doors": [
+    {
+     "id": "clinics_doctors_door_1",
+     "bounds": {
+      "x": 82,
+      "y": 17,
+      "width": 3,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "clinics_reception",
+   "name": "Reception & Inquiries",
+   "type": "reception",
+   "department": "Clinics Department",
+   "restricted": false,
+   "bounds": {
+    "x": 26,
+    "y": 24,
+    "width": 13,
+    "height": 15
+   },
+   "doors": [
+    {
+     "id": "clinics_reception_door_1",
+     "bounds": {
+      "x": 30,
+      "y": 24,
+      "width": 4,
+      "height": 1
+     },
+     "kind": "interior"
+    },
+    {
+     "id": "clinics_reception_door_2",
+     "bounds": {
+      "x": 30,
+      "y": 38,
+      "width": 4,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "clinics_secretary",
+   "name": "Clinics Secretary",
+   "type": "office",
+   "department": "Clinics Department",
+   "restricted": false,
+   "bounds": {
+    "x": 38,
+    "y": 24,
+    "width": 8,
+    "height": 15
+   },
+   "doors": [
+    {
+     "id": "clinics_secretary_door_1",
+     "bounds": {
+      "x": 40,
+      "y": 24,
+      "width": 3,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "sample_withdrawal",
+   "name": "Sample Withdrawal",
+   "type": "clinic",
+   "department": "Clinics Department",
+   "restricted": false,
+   "bounds": {
+    "x": 45,
+    "y": 24,
+    "width": 11,
+    "height": 15
+   },
+   "doors": [
+    {
+     "id": "sample_withdrawal_door_1",
+     "bounds": {
+      "x": 48,
+      "y": 24,
+      "width": 4,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "clinic_3",
+   "name": "Clinic 3",
+   "type": "clinic",
+   "department": "Clinics Department",
+   "restricted": false,
+   "bounds": {
+    "x": 55,
+    "y": 24,
+    "width": 12,
+    "height": 15
+   },
+   "doors": [
+    {
+     "id": "clinic_3_door_1",
+     "bounds": {
+      "x": 59,
+      "y": 24,
+      "width": 3,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "clinic_2",
+   "name": "Clinic 2",
+   "type": "clinic",
+   "department": "Clinics Department",
+   "restricted": false,
+   "bounds": {
+    "x": 66,
+    "y": 24,
+    "width": 12,
+    "height": 15
+   },
+   "doors": [
+    {
+     "id": "clinic_2_door_1",
+     "bounds": {
+      "x": 70,
+      "y": 24,
+      "width": 3,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "clinic_1",
+   "name": "Clinic 1",
+   "type": "clinic",
+   "department": "Clinics Department",
+   "restricted": false,
+   "bounds": {
+    "x": 77,
+    "y": 24,
+    "width": 12,
+    "height": 15
+   },
+   "doors": [
+    {
+     "id": "clinic_1_door_1",
+     "bounds": {
+      "x": 81,
+      "y": 24,
+      "width": 3,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "waiting_hall",
+   "name": "Main Waiting",
+   "type": "waiting",
+   "department": "Main Entrance",
+   "restricted": false,
+   "bounds": {
+    "x": 88,
+    "y": 15,
+    "width": 15,
+    "height": 24
+   },
+   "doors": [
+    {
+     "id": "waiting_hall_door_1",
+     "bounds": {
+      "x": 88,
+      "y": 19,
+      "width": 1,
+      "height": 4
+     },
+     "kind": "interior"
+    },
+    {
+     "id": "waiting_hall_door_2",
+     "bounds": {
+      "x": 91,
+      "y": 38,
+      "width": 9,
+      "height": 1
+     },
+     "kind": "interior"
+    },
+    {
+     "id": "waiting_hall_door_3",
+     "bounds": {
+      "x": 102,
+      "y": 18,
+      "width": 1,
+      "height": 18
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "entrance_hall",
+   "name": "Main Entrance Hall",
+   "type": "entrance",
+   "department": "Main Entrance",
+   "restricted": false,
+   "bounds": {
+    "x": 102,
+    "y": 15,
+    "width": 35,
+    "height": 24
+   },
+   "doors": [
+    {
+     "id": "entrance_hall_door_1",
+     "bounds": {
+      "x": 112,
+      "y": 15,
+      "width": 15,
+      "height": 1
+     },
+     "kind": "exterior"
+    },
+    {
+     "id": "entrance_hall_door_2",
+     "bounds": {
+      "x": 110,
+      "y": 38,
+      "width": 19,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "retail",
+   "name": "Retail",
+   "type": "retail",
+   "department": "Main Entrance",
+   "restricted": false,
+   "bounds": {
+    "x": 136,
+    "y": 15,
+    "width": 8,
+    "height": 9
+   },
+   "doors": [
+    {
+     "id": "retail_door_1",
+     "bounds": {
+      "x": 136,
+      "y": 18,
+      "width": 1,
+      "height": 3
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "pharmacy",
+   "name": "Pharmacy",
+   "type": "pharmacy",
+   "department": "Pharmacy",
+   "restricted": false,
+   "bounds": {
+    "x": 136,
+    "y": 23,
+    "width": 8,
+    "height": 16
+   },
+   "doors": [
+    {
+     "id": "pharmacy_door_1",
+     "bounds": {
+      "x": 136,
+      "y": 29,
+      "width": 1,
+      "height": 4
+     },
+     "kind": "interior"
+    },
+    {
+     "id": "pharmacy_door_2",
+     "bounds": {
+      "x": 138,
+      "y": 38,
+      "width": 4,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "ed_waiting",
+   "name": "Emergency Waiting",
+   "type": "waiting",
+   "department": "Emergency Department",
+   "restricted": false,
+   "bounds": {
+    "x": 143,
+    "y": 22,
+    "width": 15,
+    "height": 17
+   },
+   "doors": [
+    {
+     "id": "ed_waiting_door_1",
+     "bounds": {
+      "x": 147,
+      "y": 22,
+      "width": 6,
+      "height": 1
+     },
+     "kind": "exterior"
+    },
+    {
+     "id": "ed_waiting_door_2",
+     "bounds": {
+      "x": 147,
+      "y": 38,
+      "width": 7,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "ed_core",
+   "name": "Public Elevators & Stairs",
+   "type": "circulation",
+   "department": "Emergency Department",
+   "restricted": false,
+   "bounds": {
+    "x": 157,
+    "y": 29,
+    "width": 18,
+    "height": 10
+   },
+   "doors": [
+    {
+     "id": "ed_core_door_1",
+     "bounds": {
+      "x": 163,
+      "y": 38,
+      "width": 6,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "ed_admin",
+   "name": "Administration",
+   "type": "office",
+   "department": "Emergency Department",
+   "restricted": false,
+   "bounds": {
+    "x": 174,
+    "y": 22,
+    "width": 24,
+    "height": 9
+   },
+   "doors": [
+    {
+     "id": "ed_admin_door_1",
+     "bounds": {
+      "x": 184,
+      "y": 30,
+      "width": 3,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "ed_information",
+   "name": "ED Information",
+   "type": "reception",
+   "department": "Emergency Department",
+   "restricted": false,
+   "bounds": {
+    "x": 174,
+    "y": 30,
+    "width": 24,
+    "height": 9
+   },
+   "doors": [
+    {
+     "id": "ed_information_door_1",
+     "bounds": {
+      "x": 180,
+      "y": 38,
+      "width": 7,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "ambulance_entrance",
+   "name": "Ambulance Entrance",
+   "type": "entrance",
+   "department": "Emergency Department",
+   "restricted": false,
+   "bounds": {
+    "x": 190,
+    "y": 38,
+    "width": 9,
+    "height": 8
+   },
+   "doors": [
+    {
+     "id": "ambulance_entrance_door_1",
+     "bounds": {
+      "x": 198,
+      "y": 40,
+      "width": 1,
+      "height": 4
+     },
+     "kind": "exterior"
+    },
+    {
+     "id": "ambulance_entrance_door_2",
+     "bounds": {
+      "x": 190,
+      "y": 40,
+      "width": 1,
+      "height": 5
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "central_storage",
+   "name": "Central Storage",
+   "type": "storage",
+   "department": "Main Entrance",
+   "restricted": false,
+   "bounds": {
+    "x": 57,
+    "y": 46,
+    "width": 14,
+    "height": 11
+   },
+   "doors": [
+    {
+     "id": "central_storage_door_1",
+     "bounds": {
+      "x": 61,
+      "y": 46,
+      "width": 3,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "public_wc_west",
+   "name": "Public WC",
+   "type": "utility",
+   "department": "Main Entrance",
+   "restricted": false,
+   "bounds": {
+    "x": 70,
+    "y": 46,
+    "width": 19,
+    "height": 11
+   },
+   "doors": [
+    {
+     "id": "public_wc_west_door_1",
+     "bounds": {
+      "x": 77,
+      "y": 46,
+      "width": 4,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "inquiries",
+   "name": "Inquiries",
+   "type": "reception",
+   "department": "Main Entrance",
+   "restricted": false,
+   "bounds": {
+    "x": 88,
+    "y": 46,
+    "width": 8,
+    "height": 11
+   },
+   "doors": [
+    {
+     "id": "inquiries_door_1",
+     "bounds": {
+      "x": 90,
+      "y": 46,
+      "width": 3,
+      "height": 1
+     },
+     "kind": "interior"
+    },
+    {
+     "id": "inquiries_door_2",
+     "bounds": {
+      "x": 95,
+      "y": 49,
+      "width": 1,
+      "height": 4
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "service_core",
+   "name": "Service Elevators & Stairs",
+   "type": "circulation",
+   "department": "Main Entrance",
+   "restricted": false,
+   "bounds": {
+    "x": 102,
+    "y": 46,
+    "width": 28,
+    "height": 11
+   },
+   "doors": [
+    {
+     "id": "service_core_door_1",
+     "bounds": {
+      "x": 112,
+      "y": 46,
+      "width": 5,
+      "height": 1
+     },
+     "kind": "interior"
+    },
+    {
+     "id": "service_core_door_2",
+     "bounds": {
+      "x": 102,
+      "y": 49,
+      "width": 1,
+      "height": 4
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "public_wc_central",
+   "name": "Public WC (Central)",
+   "type": "utility",
+   "department": "Main Entrance",
+   "restricted": false,
+   "bounds": {
+    "x": 129,
+    "y": 46,
+    "width": 15,
+    "height": 11
+   },
+   "doors": [
+    {
+     "id": "public_wc_central_door_1",
+     "bounds": {
+      "x": 134,
+      "y": 46,
+      "width": 4,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "labs_waiting",
+   "name": "Labs Waiting",
+   "type": "waiting",
+   "department": "Labs Department",
+   "restricted": false,
+   "bounds": {
+    "x": 6,
+    "y": 46,
+    "width": 19,
+    "height": 15
+   },
+   "doors": [
+    {
+     "id": "labs_waiting_door_1",
+     "bounds": {
+      "x": 6,
+      "y": 50,
+      "width": 1,
+      "height": 5
+     },
+     "kind": "exterior"
+    },
+    {
+     "id": "labs_waiting_door_2",
+     "bounds": {
+      "x": 12,
+      "y": 46,
+      "width": 5,
+      "height": 1
+     },
+     "kind": "interior"
+    },
+    {
+     "id": "labs_waiting_door_3",
+     "bounds": {
+      "x": 12,
+      "y": 60,
+      "width": 4,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "labs_reception",
+   "name": "Labs Reception",
+   "type": "reception",
+   "department": "Labs Department",
+   "restricted": false,
+   "bounds": {
+    "x": 24,
+    "y": 46,
+    "width": 15,
+    "height": 15
+   },
+   "doors": [
+    {
+     "id": "labs_reception_door_1",
+     "bounds": {
+      "x": 29,
+      "y": 46,
+      "width": 4,
+      "height": 1
+     },
+     "kind": "interior"
+    },
+    {
+     "id": "labs_reception_door_2",
+     "bounds": {
+      "x": 29,
+      "y": 60,
+      "width": 4,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "labs_sample",
+   "name": "Sample Collection",
+   "type": "laboratory",
+   "department": "Labs Department",
+   "restricted": false,
+   "bounds": {
+    "x": 38,
+    "y": 46,
+    "width": 13,
+    "height": 15
+   },
+   "doors": [
+    {
+     "id": "labs_sample_door_1",
+     "bounds": {
+      "x": 42,
+      "y": 46,
+      "width": 3,
+      "height": 1
+     },
+     "kind": "interior"
+    },
+    {
+     "id": "labs_sample_door_2",
+     "bounds": {
+      "x": 42,
+      "y": 60,
+      "width": 3,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "pathology_lab",
+   "name": "Pathology Lab",
+   "type": "laboratory",
+   "department": "Labs Department",
+   "restricted": false,
+   "bounds": {
+    "x": 6,
+    "y": 66,
+    "width": 15,
+    "height": 12
+   },
+   "doors": [
+    {
+     "id": "pathology_lab_door_1",
+     "bounds": {
+      "x": 11,
+      "y": 66,
+      "width": 3,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "blood_lab",
+   "name": "Blood Analysis Lab",
+   "type": "laboratory",
+   "department": "Labs Department",
+   "restricted": false,
+   "bounds": {
+    "x": 20,
+    "y": 66,
+    "width": 16,
+    "height": 12
+   },
+   "doors": [
+    {
+     "id": "blood_lab_door_1",
+     "bounds": {
+      "x": 26,
+      "y": 66,
+      "width": 3,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "chemistry_lab",
+   "name": "Clinical Chemistry Lab",
+   "type": "laboratory",
+   "department": "Labs Department",
+   "restricted": false,
+   "bounds": {
+    "x": 35,
+    "y": 66,
+    "width": 16,
+    "height": 12
+   },
+   "doors": [
+    {
+     "id": "chemistry_lab_door_1",
+     "bounds": {
+      "x": 41,
+      "y": 66,
+      "width": 3,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "microbiology_lab",
+   "name": "Microbiology Lab",
+   "type": "laboratory",
+   "department": "Labs Department",
+   "restricted": false,
+   "bounds": {
+    "x": 6,
+    "y": 77,
+    "width": 15,
+    "height": 11
+   },
+   "doors": [
+    {
+     "id": "microbiology_lab_door_1",
+     "bounds": {
+      "x": 11,
+      "y": 87,
+      "width": 3,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "chemical_stores",
+   "name": "Chemical Stores",
+   "type": "storage",
+   "department": "Labs Department",
+   "restricted": true,
+   "bounds": {
+    "x": 20,
+    "y": 77,
+    "width": 11,
+    "height": 11
+   },
+   "doors": [
+    {
+     "id": "chemical_stores_door_1",
+     "bounds": {
+      "x": 24,
+      "y": 87,
+      "width": 3,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "ordinary_stores",
+   "name": "Ordinary Stores",
+   "type": "storage",
+   "department": "Labs Department",
+   "restricted": false,
+   "bounds": {
+    "x": 30,
+    "y": 77,
+    "width": 11,
+    "height": 11
+   },
+   "doors": [
+    {
+     "id": "ordinary_stores_door_1",
+     "bounds": {
+      "x": 34,
+      "y": 87,
+      "width": 3,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "labs_staff",
+   "name": "Labs Staff Room",
+   "type": "staff",
+   "department": "Labs Department",
+   "restricted": false,
+   "bounds": {
+    "x": 40,
+    "y": 77,
+    "width": 11,
+    "height": 11
+   },
+   "doors": [
+    {
+     "id": "labs_staff_door_1",
+     "bounds": {
+      "x": 44,
+      "y": 87,
+      "width": 3,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "radiology_nurse",
+   "name": "Radiology Nurse Station",
+   "type": "nurse_station",
+   "department": "Radiology Department",
+   "restricted": false,
+   "bounds": {
+    "x": 75,
+    "y": 56,
+    "width": 10,
+    "height": 11
+   },
+   "doors": [
+    {
+     "id": "radiology_nurse_door_1",
+     "bounds": {
+      "x": 84,
+      "y": 60,
+      "width": 1,
+      "height": 3
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "radiology_waiting",
+   "name": "Radiology Waiting",
+   "type": "waiting",
+   "department": "Radiology Department",
+   "restricted": false,
+   "bounds": {
+    "x": 84,
+    "y": 56,
+    "width": 12,
+    "height": 11
+   },
+   "doors": [
+    {
+     "id": "radiology_waiting_door_1",
+     "bounds": {
+      "x": 95,
+      "y": 58,
+      "width": 1,
+      "height": 7
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "xray",
+   "name": "X-Ray Room",
+   "type": "radiology",
+   "department": "Radiology Department",
+   "restricted": true,
+   "bounds": {
+    "x": 75,
+    "y": 66,
+    "width": 21,
+    "height": 13
+   },
+   "doors": [
+    {
+     "id": "xray_door_1",
+     "bounds": {
+      "x": 95,
+      "y": 70,
+      "width": 1,
+      "height": 4
+     },
+     "kind": "interior"
+    },
+    {
+     "id": "xray_door_2",
+     "bounds": {
+      "x": 90,
+      "y": 78,
+      "width": 3,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "rad_shared",
+   "name": "Radiology Shared Space",
+   "type": "staff",
+   "department": "Radiology Department",
+   "restricted": false,
+   "bounds": {
+    "x": 57,
+    "y": 78,
+    "width": 10,
+    "height": 10
+   },
+   "doors": [
+    {
+     "id": "rad_shared_door_1",
+     "bounds": {
+      "x": 60,
+      "y": 87,
+      "width": 3,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "technicians",
+   "name": "Technicians",
+   "type": "staff",
+   "department": "Radiology Department",
+   "restricted": false,
+   "bounds": {
+    "x": 66,
+    "y": 78,
+    "width": 10,
+    "height": 10
+   },
+   "doors": [
+    {
+     "id": "technicians_door_1",
+     "bounds": {
+      "x": 69,
+      "y": 87,
+      "width": 3,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "rad_changing",
+   "name": "Radiology Changing",
+   "type": "staff",
+   "department": "Radiology Department",
+   "restricted": false,
+   "bounds": {
+    "x": 75,
+    "y": 78,
+    "width": 8,
+    "height": 10
+   },
+   "doors": [
+    {
+     "id": "rad_changing_door_1",
+     "bounds": {
+      "x": 77,
+      "y": 87,
+      "width": 3,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "rad_storage",
+   "name": "Radiology Storage",
+   "type": "storage",
+   "department": "Radiology Department",
+   "restricted": false,
+   "bounds": {
+    "x": 82,
+    "y": 78,
+    "width": 7,
+    "height": 10
+   },
+   "doors": [
+    {
+     "id": "rad_storage_door_1",
+     "bounds": {
+      "x": 84,
+      "y": 87,
+      "width": 3,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "xray_control",
+   "name": "X-Ray Control",
+   "type": "radiology",
+   "department": "Radiology Department",
+   "restricted": false,
+   "bounds": {
+    "x": 88,
+    "y": 78,
+    "width": 8,
+    "height": 10
+   },
+   "doors": [
+    {
+     "id": "xray_control_door_1",
+     "bounds": {
+      "x": 90,
+      "y": 87,
+      "width": 3,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "patient_changing",
+   "name": "Patient Changing",
+   "type": "staff",
+   "department": "Radiology Department",
+   "restricted": false,
+   "bounds": {
+    "x": 102,
+    "y": 56,
+    "width": 15,
+    "height": 11
+   },
+   "doors": [
+    {
+     "id": "patient_changing_door_1",
+     "bounds": {
+      "x": 102,
+      "y": 59,
+      "width": 1,
+      "height": 4
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "mri",
+   "name": "MRI Suite",
+   "type": "radiology",
+   "department": "Radiology Department",
+   "restricted": true,
+   "bounds": {
+    "x": 102,
+    "y": 66,
+    "width": 15,
+    "height": 15
+   },
+   "doors": [
+    {
+     "id": "mri_door_1",
+     "bounds": {
+      "x": 102,
+      "y": 70,
+      "width": 1,
+      "height": 5
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "mri_control",
+   "name": "MRI Control",
+   "type": "radiology",
+   "department": "Radiology Department",
+   "restricted": false,
+   "bounds": {
+    "x": 102,
+    "y": 80,
+    "width": 8,
+    "height": 8
+   },
+   "doors": [
+    {
+     "id": "mri_control_door_1",
+     "bounds": {
+      "x": 104,
+      "y": 87,
+      "width": 3,
+      "height": 1
+     },
+     "kind": "interior"
+    },
+    {
+     "id": "mri_control_door_2",
+     "bounds": {
+      "x": 104,
+      "y": 80,
+      "width": 3,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "mri_changing",
+   "name": "MRI Changing",
+   "type": "staff",
+   "department": "Radiology Department",
+   "restricted": false,
+   "bounds": {
+    "x": 109,
+    "y": 80,
+    "width": 8,
+    "height": 8
+   },
+   "doors": [
+    {
+     "id": "mri_changing_door_1",
+     "bounds": {
+      "x": 111,
+      "y": 87,
+      "width": 3,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "ct_control",
+   "name": "CT Control",
+   "type": "radiology",
+   "department": "Radiology Department",
+   "restricted": false,
+   "bounds": {
+    "x": 116,
+    "y": 77,
+    "width": 8,
+    "height": 11
+   },
+   "doors": [
+    {
+     "id": "ct_control_door_1",
+     "bounds": {
+      "x": 118,
+      "y": 87,
+      "width": 3,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "ct_scan",
+   "name": "CT Scan",
+   "type": "radiology",
+   "department": "Radiology Department",
+   "restricted": true,
+   "bounds": {
+    "x": 123,
+    "y": 77,
+    "width": 21,
+    "height": 11
+   },
+   "doors": [
+    {
+     "id": "ct_scan_door_1",
+     "bounds": {
+      "x": 130,
+      "y": 87,
+      "width": 5,
+      "height": 1
+     },
+     "kind": "interior"
+    },
+    {
+     "id": "ct_scan_door_2",
+     "bounds": {
+      "x": 123,
+      "y": 80,
+      "width": 1,
+      "height": 4
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "ed_storage",
+   "name": "ED Storage",
+   "type": "storage",
+   "department": "Emergency Department",
+   "restricted": false,
+   "bounds": {
+    "x": 143,
+    "y": 46,
+    "width": 14,
+    "height": 7
+   },
+   "doors": [
+    {
+     "id": "ed_storage_door_1",
+     "bounds": {
+      "x": 156,
+      "y": 48,
+      "width": 1,
+      "height": 3
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "plaster_cast",
+   "name": "Plaster Cast Room",
+   "type": "emergency",
+   "department": "Emergency Department",
+   "restricted": false,
+   "bounds": {
+    "x": 143,
+    "y": 52,
+    "width": 14,
+    "height": 7
+   },
+   "doors": [
+    {
+     "id": "plaster_cast_door_1",
+     "bounds": {
+      "x": 156,
+      "y": 54,
+      "width": 1,
+      "height": 3
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "space_2",
+   "name": "Observation Ward 2",
+   "type": "ward",
+   "department": "Emergency Department",
+   "restricted": false,
+   "bounds": {
+    "x": 143,
+    "y": 58,
+    "width": 14,
+    "height": 13
+   },
+   "doors": [
+    {
+     "id": "space_2_door_1",
+     "bounds": {
+      "x": 156,
+      "y": 62,
+      "width": 1,
+      "height": 4
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "nurse_station_2",
+   "name": "Nurse Station 2",
+   "type": "nurse_station",
+   "department": "Emergency Department",
+   "restricted": false,
+   "bounds": {
+    "x": 143,
+    "y": 70,
+    "width": 14,
+    "height": 8
+   },
+   "doors": [
+    {
+     "id": "nurse_station_2_door_1",
+     "bounds": {
+      "x": 156,
+      "y": 72,
+      "width": 1,
+      "height": 4
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "ed_manager",
+   "name": "ED Manager",
+   "type": "office",
+   "department": "Emergency Department",
+   "restricted": false,
+   "bounds": {
+    "x": 143,
+    "y": 77,
+    "width": 8,
+    "height": 11
+   },
+   "doors": [
+    {
+     "id": "ed_manager_door_1",
+     "bounds": {
+      "x": 145,
+      "y": 87,
+      "width": 3,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "ed_secretary",
+   "name": "ED Secretary",
+   "type": "office",
+   "department": "Emergency Department",
+   "restricted": false,
+   "bounds": {
+    "x": 150,
+    "y": 77,
+    "width": 7,
+    "height": 11
+   },
+   "doors": [
+    {
+     "id": "ed_secretary_door_1",
+     "bounds": {
+      "x": 152,
+      "y": 87,
+      "width": 3,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "patient_sorting",
+   "name": "Patient Sorting (Triage)",
+   "type": "emergency",
+   "department": "Emergency Department",
+   "restricted": false,
+   "bounds": {
+    "x": 163,
+    "y": 46,
+    "width": 14,
+    "height": 10
+   },
+   "doors": [
+    {
+     "id": "patient_sorting_door_1",
+     "bounds": {
+      "x": 163,
+      "y": 49,
+      "width": 1,
+      "height": 4
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "ed_elevators",
+   "name": "Bed Elevators",
+   "type": "circulation",
+   "department": "Emergency Department",
+   "restricted": false,
+   "bounds": {
+    "x": 176,
+    "y": 46,
+    "width": 8,
+    "height": 10
+   },
+   "doors": [
+    {
+     "id": "ed_elevators_door_1",
+     "bounds": {
+      "x": 183,
+      "y": 49,
+      "width": 1,
+      "height": 4
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "space_1",
+   "name": "Observation Ward 1",
+   "type": "ward",
+   "department": "Emergency Department",
+   "restricted": false,
+   "bounds": {
+    "x": 163,
+    "y": 61,
+    "width": 14,
+    "height": 12
+   },
+   "doors": [
+    {
+     "id": "space_1_door_1",
+     "bounds": {
+      "x": 168,
+      "y": 61,
+      "width": 4,
+      "height": 1
+     },
+     "kind": "interior"
+    },
+    {
+     "id": "space_1_door_2",
+     "bounds": {
+      "x": 163,
+      "y": 65,
+      "width": 1,
+      "height": 4
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "nurse_station_1",
+   "name": "Nurse Station 1",
+   "type": "nurse_station",
+   "department": "Emergency Department",
+   "restricted": false,
+   "bounds": {
+    "x": 176,
+    "y": 61,
+    "width": 8,
+    "height": 12
+   },
+   "doors": [
+    {
+     "id": "nurse_station_1_door_1",
+     "bounds": {
+      "x": 178,
+      "y": 61,
+      "width": 3,
+      "height": 1
+     },
+     "kind": "interior"
+    },
+    {
+     "id": "nurse_station_1_door_2",
+     "bounds": {
+      "x": 183,
+      "y": 65,
+      "width": 1,
+      "height": 3
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "mission_stores",
+   "name": "Mission Stores",
+   "type": "storage",
+   "department": "Emergency Department",
+   "restricted": false,
+   "bounds": {
+    "x": 163,
+    "y": 72,
+    "width": 8,
+    "height": 9
+   },
+   "doors": [
+    {
+     "id": "mission_stores_door_1",
+     "bounds": {
+      "x": 163,
+      "y": 75,
+      "width": 1,
+      "height": 3
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "ed_nurses_1",
+   "name": "Nurses' Room",
+   "type": "staff",
+   "department": "Emergency Department",
+   "restricted": false,
+   "bounds": {
+    "x": 170,
+    "y": 72,
+    "width": 7,
+    "height": 9
+   },
+   "doors": [
+    {
+     "id": "ed_nurses_1_door_1",
+     "bounds": {
+      "x": 172,
+      "y": 72,
+      "width": 3,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "ed_nurses_2",
+   "name": "Nurses' Room 2",
+   "type": "staff",
+   "department": "Emergency Department",
+   "restricted": false,
+   "bounds": {
+    "x": 176,
+    "y": 72,
+    "width": 8,
+    "height": 9
+   },
+   "doors": [
+    {
+     "id": "ed_nurses_2_door_1",
+     "bounds": {
+      "x": 183,
+      "y": 75,
+      "width": 1,
+      "height": 3
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "ed_workers_1",
+   "name": "ED Workers",
+   "type": "staff",
+   "department": "Emergency Department",
+   "restricted": false,
+   "bounds": {
+    "x": 163,
+    "y": 80,
+    "width": 10,
+    "height": 8
+   },
+   "doors": [
+    {
+     "id": "ed_workers_1_door_1",
+     "bounds": {
+      "x": 166,
+      "y": 87,
+      "width": 3,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "ed_workers_2",
+   "name": "ED Workers 2",
+   "type": "staff",
+   "department": "Emergency Department",
+   "restricted": false,
+   "bounds": {
+    "x": 172,
+    "y": 80,
+    "width": 12,
+    "height": 8
+   },
+   "doors": [
+    {
+     "id": "ed_workers_2_door_1",
+     "bounds": {
+      "x": 176,
+      "y": 87,
+      "width": 3,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "stay_room_1",
+   "name": "Room for Stay 1",
+   "type": "ward",
+   "department": "Inpatient Rooms",
+   "restricted": false,
+   "bounds": {
+    "x": 6,
+    "y": 94,
+    "width": 15,
+    "height": 11
+   },
+   "doors": [
+    {
+     "id": "stay_room_1_door_1",
+     "bounds": {
+      "x": 11,
+      "y": 94,
+      "width": 4,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "stay_room_2",
+   "name": "Room for Stay 2",
+   "type": "ward",
+   "department": "Inpatient Rooms",
+   "restricted": false,
+   "bounds": {
+    "x": 20,
+    "y": 94,
+    "width": 15,
+    "height": 11
+   },
+   "doors": [
+    {
+     "id": "stay_room_2_door_1",
+     "bounds": {
+      "x": 25,
+      "y": 94,
+      "width": 4,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "labs_nurses",
+   "name": "Labs Nurse Station",
+   "type": "nurse_station",
+   "department": "Labs Department",
+   "restricted": false,
+   "bounds": {
+    "x": 34,
+    "y": 94,
+    "width": 11,
+    "height": 11
+   },
+   "doors": [
+    {
+     "id": "labs_nurses_door_1",
+     "bounds": {
+      "x": 37,
+      "y": 94,
+      "width": 3,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "shared_space_1",
+   "name": "Shared Space",
+   "type": "staff",
+   "department": "Labs Department",
+   "restricted": false,
+   "bounds": {
+    "x": 44,
+    "y": 94,
+    "width": 13,
+    "height": 11
+   },
+   "doors": [
+    {
+     "id": "shared_space_1_door_1",
+     "bounds": {
+      "x": 48,
+      "y": 94,
+      "width": 3,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "rad_nurses",
+   "name": "Radiology Nurses",
+   "type": "staff",
+   "department": "Radiology Department",
+   "restricted": false,
+   "bounds": {
+    "x": 56,
+    "y": 94,
+    "width": 9,
+    "height": 11
+   },
+   "doors": [
+    {
+     "id": "rad_nurses_door_1",
+     "bounds": {
+      "x": 58,
+      "y": 94,
+      "width": 3,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "shared_space_2",
+   "name": "Staff Lounge",
+   "type": "staff",
+   "department": "Radiology Department",
+   "restricted": false,
+   "bounds": {
+    "x": 64,
+    "y": 94,
+    "width": 13,
+    "height": 11
+   },
+   "doors": [
+    {
+     "id": "shared_space_2_door_1",
+     "bounds": {
+      "x": 68,
+      "y": 94,
+      "width": 3,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "rad_manager",
+   "name": "Radiology Manager",
+   "type": "office",
+   "department": "Radiology Department",
+   "restricted": false,
+   "bounds": {
+    "x": 76,
+    "y": 94,
+    "width": 11,
+    "height": 11
+   },
+   "doors": [
+    {
+     "id": "rad_manager_door_1",
+     "bounds": {
+      "x": 79,
+      "y": 94,
+      "width": 3,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "rad_secretary",
+   "name": "Radiology Secretary",
+   "type": "office",
+   "department": "Radiology Department",
+   "restricted": false,
+   "bounds": {
+    "x": 86,
+    "y": 94,
+    "width": 10,
+    "height": 11
+   },
+   "doors": [
+    {
+     "id": "rad_secretary_door_1",
+     "bounds": {
+      "x": 89,
+      "y": 94,
+      "width": 3,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "south_entrance",
+   "name": "South Entrance",
+   "type": "entrance",
+   "department": "Main Entrance",
+   "restricted": false,
+   "bounds": {
+    "x": 95,
+    "y": 94,
+    "width": 8,
+    "height": 11
+   },
+   "doors": [
+    {
+     "id": "south_entrance_door_1",
+     "bounds": {
+      "x": 97,
+      "y": 94,
+      "width": 4,
+      "height": 1
+     },
+     "kind": "interior"
+    },
+    {
+     "id": "south_entrance_door_2",
+     "bounds": {
+      "x": 97,
+      "y": 104,
+      "width": 4,
+      "height": 1
+     },
+     "kind": "exterior"
+    }
+   ]
+  },
+  {
+   "id": "central_control",
+   "name": "Central Control",
+   "type": "radiology",
+   "department": "Radiology Department",
+   "restricted": true,
+   "bounds": {
+    "x": 102,
+    "y": 94,
+    "width": 15,
+    "height": 11
+   },
+   "doors": [
+    {
+     "id": "central_control_door_1",
+     "bounds": {
+      "x": 107,
+      "y": 94,
+      "width": 4,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "main_reading",
+   "name": "Main Reading Room",
+   "type": "office",
+   "department": "Radiology Department",
+   "restricted": false,
+   "bounds": {
+    "x": 116,
+    "y": 94,
+    "width": 14,
+    "height": 11
+   },
+   "doors": [
+    {
+     "id": "main_reading_door_1",
+     "bounds": {
+      "x": 121,
+      "y": 94,
+      "width": 3,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "stairs_south",
+   "name": "Staff Stairs",
+   "type": "circulation",
+   "department": "Emergency Department",
+   "restricted": false,
+   "bounds": {
+    "x": 129,
+    "y": 94,
+    "width": 8,
+    "height": 11
+   },
+   "doors": [
+    {
+     "id": "stairs_south_door_1",
+     "bounds": {
+      "x": 131,
+      "y": 94,
+      "width": 3,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "doctor_room_1",
+   "name": "Doctor Room 1",
+   "type": "office",
+   "department": "Emergency Department",
+   "restricted": false,
+   "bounds": {
+    "x": 136,
+    "y": 94,
+    "width": 10,
+    "height": 11
+   },
+   "doors": [
+    {
+     "id": "doctor_room_1_door_1",
+     "bounds": {
+      "x": 139,
+      "y": 94,
+      "width": 3,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "doctor_room_2",
+   "name": "Doctor Room 2",
+   "type": "office",
+   "department": "Emergency Department",
+   "restricted": false,
+   "bounds": {
+    "x": 145,
+    "y": 94,
+    "width": 10,
+    "height": 11
+   },
+   "doors": [
+    {
+     "id": "doctor_room_2_door_1",
+     "bounds": {
+      "x": 148,
+      "y": 94,
+      "width": 3,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "doctor_room_3",
+   "name": "Doctor Room 3",
+   "type": "office",
+   "department": "Emergency Department",
+   "restricted": false,
+   "bounds": {
+    "x": 154,
+    "y": 94,
+    "width": 10,
+    "height": 11
+   },
+   "doors": [
+    {
+     "id": "doctor_room_3_door_1",
+     "bounds": {
+      "x": 157,
+      "y": 94,
+      "width": 3,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "doctors_rest",
+   "name": "Doctors' Rest",
+   "type": "staff",
+   "department": "Emergency Department",
+   "restricted": false,
+   "bounds": {
+    "x": 163,
+    "y": 94,
+    "width": 15,
+    "height": 11
+   },
+   "doors": [
+    {
+     "id": "doctors_rest_door_1",
+     "bounds": {
+      "x": 168,
+      "y": 94,
+      "width": 4,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "ed_changing",
+   "name": "ED Changing",
+   "type": "staff",
+   "department": "Emergency Department",
+   "restricted": false,
+   "bounds": {
+    "x": 177,
+    "y": 94,
+    "width": 8,
+    "height": 11
+   },
+   "doors": [
+    {
+     "id": "ed_changing_door_1",
+     "bounds": {
+      "x": 179,
+      "y": 94,
+      "width": 3,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  },
+  {
+   "id": "ed_staff_wc",
+   "name": "Staff WC",
+   "type": "utility",
+   "department": "Emergency Department",
+   "restricted": false,
+   "bounds": {
+    "x": 184,
+    "y": 94,
+    "width": 7,
+    "height": 11
+   },
+   "doors": [
+    {
+     "id": "ed_staff_wc_door_1",
+     "bounds": {
+      "x": 186,
+      "y": 94,
+      "width": 3,
+      "height": 1
+     },
+     "kind": "interior"
+    }
+   ]
+  }
+ ],
+ "obstacles": [
+  {
+   "id": "clinics_waiting_waiting_bench_1",
+   "name": "Waiting Bench",
+   "type": "furniture",
+   "bounds": {
+    "x": 24,
+    "y": 5,
+    "width": 2,
+    "height": 6
+   },
+   "room_id": "clinics_waiting",
+   "asset": "waiting_bench",
+   "facing": "west"
+  },
+  {
+   "id": "clinics_waiting_waiting_bench_2",
+   "name": "Waiting Bench",
+   "type": "furniture",
+   "bounds": {
+    "x": 24,
+    "y": 12,
+    "width": 2,
+    "height": 6
+   },
+   "room_id": "clinics_waiting",
+   "asset": "waiting_bench",
+   "facing": "west"
+  },
+  {
+   "id": "clinics_waiting_waiting_bench_3",
+   "name": "Waiting Bench",
+   "type": "furniture",
+   "bounds": {
+    "x": 24,
+    "y": 24,
+    "width": 2,
+    "height": 6
+   },
+   "room_id": "clinics_waiting",
+   "asset": "waiting_bench",
+   "facing": "west"
+  },
+  {
+   "id": "clinics_waiting_waiting_bench_4",
+   "name": "Waiting Bench",
+   "type": "furniture",
+   "bounds": {
+    "x": 24,
+    "y": 31,
+    "width": 2,
+    "height": 6
+   },
+   "room_id": "clinics_waiting",
+   "asset": "waiting_bench",
+   "facing": "west"
+  },
+  {
+   "id": "clinics_waiting_waiting_bench_5",
+   "name": "Waiting Bench",
+   "type": "furniture",
+   "bounds": {
+    "x": 7,
+    "y": 5,
+    "width": 6,
+    "height": 2
+   },
+   "room_id": "clinics_waiting",
+   "asset": "waiting_bench",
+   "facing": "south"
+  },
+  {
+   "id": "clinics_waiting_waiting_bench_6",
+   "name": "Waiting Bench",
+   "type": "furniture",
+   "bounds": {
+    "x": 14,
+    "y": 5,
+    "width": 6,
+    "height": 2
+   },
+   "room_id": "clinics_waiting",
+   "asset": "waiting_bench",
+   "facing": "south"
+  },
+  {
+   "id": "clinics_waiting_waiting_bench_7",
+   "name": "Waiting Bench",
+   "type": "furniture",
+   "bounds": {
+    "x": 7,
+    "y": 8,
+    "width": 2,
+    "height": 6
+   },
+   "room_id": "clinics_waiting",
+   "asset": "waiting_bench",
+   "facing": "east"
+  },
+  {
+   "id": "clinics_waiting_waiting_bench_8",
+   "name": "Waiting Bench",
+   "type": "furniture",
+   "bounds": {
+    "x": 7,
+    "y": 25,
+    "width": 2,
+    "height": 6
+   },
+   "room_id": "clinics_waiting",
+   "asset": "waiting_bench",
+   "facing": "east"
+  },
+  {
+   "id": "clinics_waiting_waiting_bench_9",
+   "name": "Waiting Bench",
+   "type": "furniture",
+   "bounds": {
+    "x": 7,
+    "y": 32,
+    "width": 2,
+    "height": 6
+   },
+   "room_id": "clinics_waiting",
+   "asset": "waiting_bench",
+   "facing": "east"
+  },
+  {
+   "id": "clinics_waiting_plant_10",
+   "name": "Plant",
+   "type": "furniture",
+   "bounds": {
+    "x": 21,
+    "y": 5,
+    "width": 1,
+    "height": 1
+   },
+   "room_id": "clinics_waiting",
+   "asset": "plant",
+   "facing": "south"
+  },
+  {
+   "id": "clinics_waiting_plant_11",
+   "name": "Plant",
+   "type": "furniture",
+   "bounds": {
+    "x": 10,
+    "y": 37,
+    "width": 1,
+    "height": 1
+   },
+   "room_id": "clinics_waiting",
+   "asset": "plant",
+   "facing": "north"
+  },
+  {
+   "id": "clinics_waiting_plant_12",
+   "name": "Plant",
+   "type": "furniture",
+   "bounds": {
+    "x": 20,
+    "y": 37,
+    "width": 1,
+    "height": 1
+   },
+   "room_id": "clinics_waiting",
+   "asset": "plant",
+   "facing": "north"
+  },
+  {
+   "id": "clinics_waiting_plant_13",
+   "name": "Plant",
+   "type": "furniture",
+   "bounds": {
+    "x": 22,
+    "y": 37,
+    "width": 1,
+    "height": 1
+   },
+   "room_id": "clinics_waiting",
+   "asset": "plant",
+   "facing": "north"
+  },
+  {
+   "id": "clinic_4_desk_1",
+   "name": "Desk",
+   "type": "furniture",
+   "bounds": {
+    "x": 27,
+    "y": 5,
+    "width": 4,
+    "height": 2
+   },
+   "room_id": "clinic_4",
+   "asset": "desk",
+   "facing": "south"
+  },
+  {
+   "id": "clinic_4_exam_bed_2",
+   "name": "Exam Bed",
+   "type": "furniture",
+   "bounds": {
+    "x": 32,
+    "y": 5,
+    "width": 5,
+    "height": 2
+   },
+   "room_id": "clinic_4",
+   "asset": "exam_bed",
+   "facing": "south"
+  },
+  {
+   "id": "clinic_4_cabinet_3",
+   "name": "Cabinet",
+   "type": "storage",
+   "bounds": {
+    "x": 27,
+    "y": 8,
+    "width": 1,
+    "height": 3
+   },
+   "room_id": "clinic_4",
+   "asset": "cabinet",
+   "facing": "east"
+  },
+  {
+   "id": "clinic_5_desk_1",
+   "name": "Desk",
+   "type": "furniture",
+   "bounds": {
+    "x": 38,
+    "y": 5,
+    "width": 4,
+    "height": 2
+   },
+   "room_id": "clinic_5",
+   "asset": "desk",
+   "facing": "south"
+  },
+  {
+   "id": "clinic_5_exam_bed_2",
+   "name": "Exam Bed",
+   "type": "furniture",
+   "bounds": {
+    "x": 43,
+    "y": 5,
+    "width": 5,
+    "height": 2
+   },
+   "room_id": "clinic_5",
+   "asset": "exam_bed",
+   "facing": "south"
+  },
+  {
+   "id": "clinic_5_cabinet_3",
+   "name": "Cabinet",
+   "type": "storage",
+   "bounds": {
+    "x": 38,
+    "y": 8,
+    "width": 1,
+    "height": 3
+   },
+   "room_id": "clinic_5",
+   "asset": "cabinet",
+   "facing": "east"
+  },
+  {
+   "id": "clinic_6_desk_1",
+   "name": "Desk",
+   "type": "furniture",
+   "bounds": {
+    "x": 49,
+    "y": 5,
+    "width": 4,
+    "height": 2
+   },
+   "room_id": "clinic_6",
+   "asset": "desk",
+   "facing": "south"
+  },
+  {
+   "id": "clinic_6_exam_bed_2",
+   "name": "Exam Bed",
+   "type": "furniture",
+   "bounds": {
+    "x": 54,
+    "y": 5,
+    "width": 5,
+    "height": 2
+   },
+   "room_id": "clinic_6",
+   "asset": "exam_bed",
+   "facing": "south"
+  },
+  {
+   "id": "clinic_6_cabinet_3",
+   "name": "Cabinet",
+   "type": "storage",
+   "bounds": {
+    "x": 49,
+    "y": 8,
+    "width": 1,
+    "height": 3
+   },
+   "room_id": "clinic_6",
+   "asset": "cabinet",
+   "facing": "east"
+  },
+  {
+   "id": "clinic_7_desk_1",
+   "name": "Desk",
+   "type": "furniture",
+   "bounds": {
+    "x": 60,
+    "y": 5,
+    "width": 4,
+    "height": 2
+   },
+   "room_id": "clinic_7",
+   "asset": "desk",
+   "facing": "south"
+  },
+  {
+   "id": "clinic_7_exam_bed_2",
+   "name": "Exam Bed",
+   "type": "furniture",
+   "bounds": {
+    "x": 65,
+    "y": 5,
+    "width": 5,
+    "height": 2
+   },
+   "room_id": "clinic_7",
+   "asset": "exam_bed",
+   "facing": "south"
+  },
+  {
+   "id": "clinic_7_cabinet_3",
+   "name": "Cabinet",
+   "type": "storage",
+   "bounds": {
+    "x": 60,
+    "y": 8,
+    "width": 1,
+    "height": 3
+   },
+   "room_id": "clinic_7",
+   "asset": "cabinet",
+   "facing": "east"
+  },
+  {
+   "id": "clinics_manager_desk_1",
+   "name": "Desk",
+   "type": "furniture",
+   "bounds": {
+    "x": 71,
+    "y": 5,
+    "width": 4,
+    "height": 2
+   },
+   "room_id": "clinics_manager",
+   "asset": "desk",
+   "facing": "south"
+  },
+  {
+   "id": "clinics_manager_desk_2",
+   "name": "Desk",
+   "type": "furniture",
+   "bounds": {
+    "x": 71,
+    "y": 8,
+    "width": 2,
+    "height": 4
+   },
+   "room_id": "clinics_manager",
+   "asset": "desk",
+   "facing": "east"
+  },
+  {
+   "id": "clinics_manager_cabinet_3",
+   "name": "Cabinet",
+   "type": "storage",
+   "bounds": {
+    "x": 76,
+    "y": 5,
+    "width": 3,
+    "height": 1
+   },
+   "room_id": "clinics_manager",
+   "asset": "cabinet",
+   "facing": "south"
+  },
+  {
+   "id": "clinics_manager_cabinet_4",
+   "name": "Cabinet",
+   "type": "storage",
+   "bounds": {
+    "x": 71,
+    "y": 13,
+    "width": 1,
+    "height": 3
+   },
+   "room_id": "clinics_manager",
+   "asset": "cabinet",
+   "facing": "east"
+  },
+  {
+   "id": "clinics_doctors_desk_1",
+   "name": "Desk",
+   "type": "furniture",
+   "bounds": {
+    "x": 80,
+    "y": 5,
+    "width": 4,
+    "height": 2
+   },
+   "room_id": "clinics_doctors",
+   "asset": "desk",
+   "facing": "south"
+  },
+  {
+   "id": "clinics_doctors_desk_2",
+   "name": "Desk",
+   "type": "furniture",
+   "bounds": {
+    "x": 80,
+    "y": 8,
+    "width": 2,
+    "height": 4
+   },
+   "room_id": "clinics_doctors",
+   "asset": "desk",
+   "facing": "east"
+  },
+  {
+   "id": "clinics_doctors_cabinet_3",
+   "name": "Cabinet",
+   "type": "storage",
+   "bounds": {
+    "x": 85,
+    "y": 5,
+    "width": 3,
+    "height": 1
+   },
+   "room_id": "clinics_doctors",
+   "asset": "cabinet",
+   "facing": "south"
+  },
+  {
+   "id": "clinics_doctors_cabinet_4",
+   "name": "Cabinet",
+   "type": "storage",
+   "bounds": {
+    "x": 80,
+    "y": 13,
+    "width": 1,
+    "height": 3
+   },
+   "room_id": "clinics_doctors",
+   "asset": "cabinet",
+   "facing": "east"
+  },
+  {
+   "id": "clinics_reception_reception_desk_1",
+   "name": "Reception Desk",
+   "type": "furniture",
+   "bounds": {
+    "x": 27,
+    "y": 25,
+    "width": 2,
+    "height": 7
+   },
+   "room_id": "clinics_reception",
+   "asset": "reception_desk",
+   "facing": "east"
+  },
+  {
+   "id": "clinics_reception_cabinet_2",
+   "name": "Cabinet",
+   "type": "storage",
+   "bounds": {
+    "x": 35,
+    "y": 37,
+    "width": 3,
+    "height": 1
+   },
+   "room_id": "clinics_reception",
+   "asset": "cabinet",
+   "facing": "north"
+  },
+  {
+   "id": "clinics_reception_cabinet_3",
+   "name": "Cabinet",
+   "type": "storage",
+   "bounds": {
+    "x": 27,
+    "y": 33,
+    "width": 1,
+    "height": 3
+   },
+   "room_id": "clinics_reception",
+   "asset": "cabinet",
+   "facing": "east"
+  },
+  {
+   "id": "clinics_reception_plant_4",
+   "name": "Plant",
+   "type": "furniture",
+   "bounds": {
+    "x": 27,
+    "y": 37,
+    "width": 1,
+    "height": 1
+   },
+   "room_id": "clinics_reception",
+   "asset": "plant",
+   "facing": "north"
+  },
+  {
+   "id": "clinics_secretary_desk_1",
+   "name": "Desk",
+   "type": "furniture",
+   "bounds": {
+    "x": 39,
+    "y": 36,
+    "width": 4,
+    "height": 2
+   },
+   "room_id": "clinics_secretary",
+   "asset": "desk",
+   "facing": "north"
+  },
+  {
+   "id": "clinics_secretary_desk_2",
+   "name": "Desk",
+   "type": "furniture",
+   "bounds": {
+    "x": 39,
+    "y": 28,
+    "width": 2,
+    "height": 4
+   },
+   "room_id": "clinics_secretary",
+   "asset": "desk",
+   "facing": "east"
+  },
+  {
+   "id": "clinics_secretary_cabinet_3",
+   "name": "Cabinet",
+   "type": "storage",
+   "bounds": {
+    "x": 44,
+    "y": 25,
+    "width": 1,
+    "height": 3
+   },
+   "room_id": "clinics_secretary",
+   "asset": "cabinet",
+   "facing": "west"
+  },
+  {
+   "id": "clinics_secretary_cabinet_4",
+   "name": "Cabinet",
+   "type": "storage",
+   "bounds": {
+    "x": 44,
+    "y": 29,
+    "width": 1,
+    "height": 3
+   },
+   "room_id": "clinics_secretary",
+   "asset": "cabinet",
+   "facing": "west"
+  },
+  {
+   "id": "sample_withdrawal_desk_1",
+   "name": "Desk",
+   "type": "furniture",
+   "bounds": {
+    "x": 46,
+    "y": 36,
+    "width": 4,
+    "height": 2
+   },
+   "room_id": "sample_withdrawal",
+   "asset": "desk",
+   "facing": "north"
+  },
+  {
+   "id": "sample_withdrawal_exam_bed_2",
+   "name": "Exam Bed",
+   "type": "furniture",
+   "bounds": {
+    "x": 46,
+    "y": 28,
+    "width": 2,
+    "height": 5
+   },
+   "room_id": "sample_withdrawal",
+   "asset": "exam_bed",
+   "facing": "east"
+  },
+  {
+   "id": "sample_withdrawal_cabinet_3",
+   "name": "Cabinet",
+   "type": "storage",
+   "bounds": {
+    "x": 51,
+    "y": 37,
+    "width": 3,
+    "height": 1
+   },
+   "room_id": "sample_withdrawal",
+   "asset": "cabinet",
+   "facing": "north"
+  },
+  {
+   "id": "clinic_3_desk_1",
+   "name": "Desk",
+   "type": "furniture",
+   "bounds": {
+    "x": 56,
+    "y": 36,
+    "width": 4,
+    "height": 2
+   },
+   "room_id": "clinic_3",
+   "asset": "desk",
+   "facing": "north"
+  },
+  {
+   "id": "clinic_3_exam_bed_2",
+   "name": "Exam Bed",
+   "type": "furniture",
+   "bounds": {
+    "x": 61,
+    "y": 36,
+    "width": 5,
+    "height": 2
+   },
+   "room_id": "clinic_3",
+   "asset": "exam_bed",
+   "facing": "north"
+  },
+  {
+   "id": "clinic_3_cabinet_3",
+   "name": "Cabinet",
+   "type": "storage",
+   "bounds": {
+    "x": 56,
+    "y": 25,
+    "width": 1,
+    "height": 3
+   },
+   "room_id": "clinic_3",
+   "asset": "cabinet",
+   "facing": "east"
+  },
+  {
+   "id": "clinic_2_desk_1",
+   "name": "Desk",
+   "type": "furniture",
+   "bounds": {
+    "x": 67,
+    "y": 36,
+    "width": 4,
+    "height": 2
+   },
+   "room_id": "clinic_2",
+   "asset": "desk",
+   "facing": "north"
+  },
+  {
+   "id": "clinic_2_exam_bed_2",
+   "name": "Exam Bed",
+   "type": "furniture",
+   "bounds": {
+    "x": 72,
+    "y": 36,
+    "width": 5,
+    "height": 2
+   },
+   "room_id": "clinic_2",
+   "asset": "exam_bed",
+   "facing": "north"
+  },
+  {
+   "id": "clinic_2_cabinet_3",
+   "name": "Cabinet",
+   "type": "storage",
+   "bounds": {
+    "x": 67,
+    "y": 25,
+    "width": 1,
+    "height": 3
+   },
+   "room_id": "clinic_2",
+   "asset": "cabinet",
+   "facing": "east"
+  },
+  {
+   "id": "clinic_1_desk_1",
+   "name": "Desk",
+   "type": "furniture",
+   "bounds": {
+    "x": 78,
+    "y": 36,
+    "width": 4,
+    "height": 2
+   },
+   "room_id": "clinic_1",
+   "asset": "desk",
+   "facing": "north"
+  },
+  {
+   "id": "clinic_1_exam_bed_2",
+   "name": "Exam Bed",
+   "type": "furniture",
+   "bounds": {
+    "x": 83,
+    "y": 36,
+    "width": 5,
+    "height": 2
+   },
+   "room_id": "clinic_1",
+   "asset": "exam_bed",
+   "facing": "north"
+  },
+  {
+   "id": "clinic_1_cabinet_3",
+   "name": "Cabinet",
+   "type": "storage",
+   "bounds": {
+    "x": 78,
+    "y": 25,
+    "width": 1,
+    "height": 3
+   },
+   "room_id": "clinic_1",
+   "asset": "cabinet",
+   "facing": "east"
+  },
+  {
+   "id": "waiting_hall_waiting_bench_1",
+   "name": "Waiting Bench",
+   "type": "furniture",
+   "bounds": {
+    "x": 89,
+    "y": 16,
+    "width": 6,
+    "height": 2
+   },
+   "room_id": "waiting_hall",
+   "asset": "waiting_bench",
+   "facing": "south"
+  },
+  {
+   "id": "waiting_hall_waiting_bench_2",
+   "name": "Waiting Bench",
+   "type": "furniture",
+   "bounds": {
+    "x": 89,
+    "y": 24,
+    "width": 2,
+    "height": 6
+   },
+   "room_id": "waiting_hall",
+   "asset": "waiting_bench",
+   "facing": "east"
+  },
+  {
+   "id": "waiting_hall_plant_3",
+   "name": "Plant",
+   "type": "furniture",
+   "bounds": {
+    "x": 101,
+    "y": 16,
+    "width": 1,
+    "height": 1
+   },
+   "room_id": "waiting_hall",
+   "asset": "plant",
+   "facing": "west"
+  },
+  {
+   "id": "waiting_hall_plant_4",
+   "name": "Plant",
+   "type": "furniture",
+   "bounds": {
+    "x": 101,
+    "y": 37,
+    "width": 1,
+    "height": 1
+   },
+   "room_id": "waiting_hall",
+   "asset": "plant",
+   "facing": "west"
+  },
+  {
+   "id": "waiting_hall_plant_5",
+   "name": "Plant",
+   "type": "furniture",
+   "bounds": {
+    "x": 96,
+    "y": 16,
+    "width": 1,
+    "height": 1
+   },
+   "room_id": "waiting_hall",
+   "asset": "plant",
+   "facing": "south"
+  },
+  {
+   "id": "waiting_hall_plant_6",
+   "name": "Plant",
+   "type": "furniture",
+   "bounds": {
+    "x": 98,
+    "y": 16,
+    "width": 1,
+    "height": 1
+   },
+   "room_id": "waiting_hall",
+   "asset": "plant",
+   "facing": "south"
+  },
+  {
+   "id": "entrance_hall_information_desk_1",
+   "name": "Information Desk",
+   "type": "furniture",
+   "bounds": {
+    "x": 115,
+    "y": 31,
+    "width": 9,
+    "height": 2
+   },
+   "room_id": "entrance_hall",
+   "asset": "information_desk",
+   "facing": "north"
+  },
+  {
+   "id": "entrance_hall_column_2",
+   "name": "Column",
+   "type": "furniture",
+   "bounds": {
+    "x": 107,
+    "y": 19,
+    "width": 1,
+    "height": 1
+   },
+   "room_id": "entrance_hall",
+   "asset": "column",
+   "facing": "north"
+  },
+  {
+   "id": "entrance_hall_column_3",
+   "name": "Column",
+   "type": "furniture",
+   "bounds": {
+    "x": 131,
+    "y": 19,
+    "width": 1,
+    "height": 1
+   },
+   "room_id": "entrance_hall",
+   "asset": "column",
+   "facing": "north"
+  },
+  {
+   "id": "entrance_hall_column_4",
+   "name": "Column",
+   "type": "furniture",
+   "bounds": {
+    "x": 107,
+    "y": 33,
+    "width": 1,
+    "height": 1
+   },
+   "room_id": "entrance_hall",
+   "asset": "column",
+   "facing": "north"
+  },
+  {
+   "id": "entrance_hall_column_5",
+   "name": "Column",
+   "type": "furniture",
+   "bounds": {
+    "x": 131,
+    "y": 33,
+    "width": 1,
+    "height": 1
+   },
+   "room_id": "entrance_hall",
+   "asset": "column",
+   "facing": "north"
+  },
+  {
+   "id": "entrance_hall_waiting_bench_6",
+   "name": "Waiting Bench",
+   "type": "furniture",
+   "bounds": {
+    "x": 104,
+    "y": 24,
+    "width": 2,
+    "height": 6
+   },
+   "room_id": "entrance_hall",
+   "asset": "waiting_bench",
+   "facing": "east"
+  },
+  {
+   "id": "entrance_hall_waiting_bench_7",
+   "name": "Waiting Bench",
+   "type": "furniture",
+   "bounds": {
+    "x": 133,
+    "y": 24,
+    "width": 2,
+    "height": 6
+   },
+   "room_id": "entrance_hall",
+   "asset": "waiting_bench",
+   "facing": "west"
+  },
+  {
+   "id": "entrance_hall_plant_8",
+   "name": "Plant",
+   "type": "furniture",
+   "bounds": {
+    "x": 103,
+    "y": 16,
+    "width": 1,
+    "height": 1
+   },
+   "room_id": "entrance_hall",
+   "asset": "plant",
+   "facing": "south"
+  },
+  {
+   "id": "entrance_hall_plant_9",
+   "name": "Plant",
+   "type": "furniture",
+   "bounds": {
+    "x": 134,
+    "y": 16,
+    "width": 1,
+    "height": 1
+   },
+   "room_id": "entrance_hall",
+   "asset": "plant",
+   "facing": "south"
+  },
+  {
+   "id": "retail_shop_counter_1",
+   "name": "Shop Counter",
+   "type": "furniture",
+   "bounds": {
+    "x": 141,
+    "y": 16,
+    "width": 2,
+    "height": 4
+   },
+   "room_id": "retail",
+   "asset": "shop_counter",
+   "facing": "west"
+  },
+  {
+   "id": "retail_shop_shelf_2",
+   "name": "Shop Shelf",
+   "type": "storage",
+   "bounds": {
+    "x": 137,
+    "y": 22,
+    "width": 4,
+    "height": 1
+   },
+   "room_id": "retail",
+   "asset": "shop_shelf",
+   "facing": "north"
+  },
+  {
+   "id": "pharmacy_pharmacy_shelf_1",
+   "name": "Pharmacy Shelf",
+   "type": "storage",
+   "bounds": {
+    "x": 142,
+    "y": 24,
+    "width": 1,
+    "height": 5
+   },
+   "room_id": "pharmacy",
+   "asset": "pharmacy_shelf",
+   "facing": "west"
+  },
+  {
+   "id": "pharmacy_pharmacy_shelf_2",
+   "name": "Pharmacy Shelf",
+   "type": "storage",
+   "bounds": {
+    "x": 142,
+    "y": 29,
+    "width": 1,
+    "height": 5
+   },
+   "room_id": "pharmacy",
+   "asset": "pharmacy_shelf",
+   "facing": "west"
+  },
+  {
+   "id": "pharmacy_pharmacy_shelf_3",
+   "name": "Pharmacy Shelf",
+   "type": "storage",
+   "bounds": {
+    "x": 137,
+    "y": 24,
+    "width": 5,
+    "height": 1
+   },
+   "room_id": "pharmacy",
+   "asset": "pharmacy_shelf",
+   "facing": "south"
+  },
+  {
+   "id": "ed_waiting_waiting_bench_1",
+   "name": "Waiting Bench",
+   "type": "furniture",
+   "bounds": {
+    "x": 144,
+    "y": 23,
+    "width": 2,
+    "height": 6
+   },
+   "room_id": "ed_waiting",
+   "asset": "waiting_bench",
+   "facing": "east"
+  },
+  {
+   "id": "ed_waiting_waiting_bench_2",
+   "name": "Waiting Bench",
+   "type": "furniture",
+   "bounds": {
+    "x": 144,
+    "y": 30,
+    "width": 2,
+    "height": 6
+   },
+   "room_id": "ed_waiting",
+   "asset": "waiting_bench",
+   "facing": "east"
+  },
+  {
+   "id": "ed_waiting_waiting_bench_3",
+   "name": "Waiting Bench",
+   "type": "furniture",
+   "bounds": {
+    "x": 155,
+    "y": 23,
+    "width": 2,
+    "height": 6
+   },
+   "room_id": "ed_waiting",
+   "asset": "waiting_bench",
+   "facing": "west"
+  },
+  {
+   "id": "ed_waiting_waiting_bench_4",
+   "name": "Waiting Bench",
+   "type": "furniture",
+   "bounds": {
+    "x": 155,
+    "y": 30,
+    "width": 2,
+    "height": 6
+   },
+   "room_id": "ed_waiting",
+   "asset": "waiting_bench",
+   "facing": "west"
+  },
+  {
+   "id": "ed_waiting_plant_5",
+   "name": "Plant",
+   "type": "furniture",
+   "bounds": {
+    "x": 144,
+    "y": 37,
+    "width": 1,
+    "height": 1
+   },
+   "room_id": "ed_waiting",
+   "asset": "plant",
+   "facing": "north"
+  },
+  {
+   "id": "ed_waiting_plant_6",
+   "name": "Plant",
+   "type": "furniture",
+   "bounds": {
+    "x": 155,
+    "y": 37,
+    "width": 1,
+    "height": 1
+   },
+   "room_id": "ed_waiting",
+   "asset": "plant",
+   "facing": "north"
+  },
+  {
+   "id": "ed_core_elevator_1",
+   "name": "Elevator",
+   "type": "furniture",
+   "bounds": {
+    "x": 158,
+    "y": 30,
+    "width": 4,
+    "height": 4
+   },
+   "room_id": "ed_core",
+   "asset": "elevator",
+   "facing": "south"
+  },
+  {
+   "id": "ed_core_elevator_2",
+   "name": "Elevator",
+   "type": "furniture",
+   "bounds": {
+    "x": 163,
+    "y": 30,
+    "width": 4,
+    "height": 4
+   },
+   "room_id": "ed_core",
+   "asset": "elevator",
+   "facing": "south"
+  },
+  {
+   "id": "ed_core_elevator_3",
+   "name": "Elevator",
+   "type": "furniture",
+   "bounds": {
+    "x": 168,
+    "y": 30,
+    "width": 4,
+    "height": 4
+   },
+   "room_id": "ed_core",
+   "asset": "elevator",
+   "facing": "south"
+  },
+  {
+   "id": "ed_admin_desk_1",
+   "name": "Desk",
+   "type": "furniture",
+   "bounds": {
+    "x": 175,
+    "y": 23,
+    "width": 4,
+    "height": 2
+   },
+   "room_id": "ed_admin",
+   "asset": "desk",
+   "facing": "south"
+  },
+  {
+   "id": "ed_admin_desk_2",
+   "name": "Desk",
+   "type": "furniture",
+   "bounds": {
+    "x": 180,
+    "y": 23,
+    "width": 4,
+    "height": 2
+   },
+   "room_id": "ed_admin",
+   "asset": "desk",
+   "facing": "south"
+  },
+  {
+   "id": "ed_admin_cabinet_3",
+   "name": "Cabinet",
+   "type": "storage",
+   "bounds": {
+    "x": 185,
+    "y": 23,
+    "width": 3,
+    "height": 1
+   },
+   "room_id": "ed_admin",
+   "asset": "cabinet",
+   "facing": "south"
+  },
+  {
+   "id": "ed_admin_cabinet_4",
+   "name": "Cabinet",
+   "type": "storage",
+   "bounds": {
+    "x": 189,
+    "y": 23,
+    "width": 3,
+    "height": 1
+   },
+   "room_id": "ed_admin",
+   "asset": "cabinet",
+   "facing": "south"
+  },
+  {
+   "id": "ed_information_reception_desk_1",
+   "name": "Reception Desk",
+   "type": "furniture",
+   "bounds": {
+    "x": 175,
+    "y": 31,
+    "width": 7,
+    "height": 2
+   },
+   "room_id": "ed_information",
+   "asset": "reception_desk",
+   "facing": "south"
+  },
+  {
+   "id": "ed_information_cabinet_2",
+   "name": "Cabinet",
+   "type": "storage",
+   "bounds": {
+    "x": 188,
+    "y": 31,
+    "width": 3,
+    "height": 1
+   },
+   "room_id": "ed_information",
+   "asset": "cabinet",
+   "facing": "south"
+  },
+  {
+   "id": "ed_information_cabinet_3",
+   "name": "Cabinet",
+   "type": "storage",
+   "bounds": {
+    "x": 192,
+    "y": 31,
+    "width": 3,
+    "height": 1
+   },
+   "room_id": "ed_information",
+   "asset": "cabinet",
+   "facing": "south"
+  },
+  {
+   "id": "ed_information_plant_4",
+   "name": "Plant",
+   "type": "furniture",
+   "bounds": {
+    "x": 196,
+    "y": 31,
+    "width": 1,
+    "height": 1
+   },
+   "room_id": "ed_information",
+   "asset": "plant",
+   "facing": "south"
+  },
+  {
+   "id": "ambulance_entrance_stretcher_1",
+   "name": "Stretcher",
+   "type": "medical_equipment",
+   "bounds": {
+    "x": 192,
+    "y": 39,
+    "width": 4,
+    "height": 1
+   },
+   "room_id": "ambulance_entrance",
+   "asset": "stretcher",
+   "facing": "south"
+  },
+  {
+   "id": "central_storage_storage_shelf_1",
+   "name": "Storage Shelf",
+   "type": "storage",
+   "bounds": {
+    "x": 58,
+    "y": 54,
+    "width": 5,
+    "height": 2
+   },
+   "room_id": "central_storage",
+   "asset": "storage_shelf",
+   "facing": "north"
+  },
+  {
+   "id": "central_storage_storage_shelf_2",
+   "name": "Storage Shelf",
+   "type": "storage",
+   "bounds": {
+    "x": 64,
+    "y": 54,
+    "width": 5,
+    "height": 2
+   },
+   "room_id": "central_storage",
+   "asset": "storage_shelf",
+   "facing": "north"
+  },
+  {
+   "id": "central_storage_storage_shelf_3",
+   "name": "Storage Shelf",
+   "type": "storage",
+   "bounds": {
+    "x": 58,
+    "y": 47,
+    "width": 2,
+    "height": 5
+   },
+   "room_id": "central_storage",
+   "asset": "storage_shelf",
+   "facing": "east"
+  },
+  {
+   "id": "central_storage_storage_shelf_4",
+   "name": "Storage Shelf",
+   "type": "storage",
+   "bounds": {
+    "x": 68,
+    "y": 47,
+    "width": 2,
+    "height": 5
+   },
+   "room_id": "central_storage",
+   "asset": "storage_shelf",
+   "facing": "west"
+  },
+  {
+   "id": "public_wc_west_wc_cubicles_1",
+   "name": "Wc Cubicles",
+   "type": "furniture",
+   "bounds": {
+    "x": 71,
+    "y": 53,
+    "width": 6,
+    "height": 3
+   },
+   "room_id": "public_wc_west",
+   "asset": "wc_cubicles",
+   "facing": "north"
+  },
+  {
+   "id": "public_wc_west_wc_cubicles_2",
+   "name": "Wc Cubicles",
+   "type": "furniture",
+   "bounds": {
+    "x": 78,
+    "y": 53,
+    "width": 6,
+    "height": 3
+   },
+   "room_id": "public_wc_west",
+   "asset": "wc_cubicles",
+   "facing": "north"
+  },
+  {
+   "id": "public_wc_west_sink_counter_3",
+   "name": "Sink Counter",
+   "type": "furniture",
+   "bounds": {
+    "x": 71,
+    "y": 47,
+    "width": 1,
+    "height": 4
+   },
+   "room_id": "public_wc_west",
+   "asset": "sink_counter",
+   "facing": "east"
+  },
+  {
+   "id": "inquiries_cabinet_1",
+   "name": "Cabinet",
+   "type": "storage",
+   "bounds": {
+    "x": 89,
+    "y": 55,
+    "width": 3,
+    "height": 1
+   },
+   "room_id": "inquiries",
+   "asset": "cabinet",
+   "facing": "north"
+  },
+  {
+   "id": "inquiries_cabinet_2",
+   "name": "Cabinet",
+   "type": "storage",
+   "bounds": {
+    "x": 89,
+    "y": 50,
+    "width": 1,
+    "height": 3
+   },
+   "room_id": "inquiries",
+   "asset": "cabinet",
+   "facing": "east"
+  },
+  {
+   "id": "inquiries_plant_3",
+   "name": "Plant",
+   "type": "furniture",
+   "bounds": {
+    "x": 93,
+    "y": 55,
+    "width": 1,
+    "height": 1
+   },
+   "room_id": "inquiries",
+   "asset": "plant",
+   "facing": "north"
+  },
+  {
+   "id": "service_core_elevator_1",
+   "name": "Elevator",
+   "type": "furniture",
+   "bounds": {
+    "x": 106,
+    "y": 52,
+    "width": 4,
+    "height": 4
+   },
+   "room_id": "service_core",
+   "asset": "elevator",
+   "facing": "north"
+  },
+  {
+   "id": "service_core_elevator_2",
+   "name": "Elevator",
+   "type": "furniture",
+   "bounds": {
+    "x": 111,
+    "y": 52,
+    "width": 4,
+    "height": 4
+   },
+   "room_id": "service_core",
+   "asset": "elevator",
+   "facing": "north"
+  },
+  {
+   "id": "service_core_elevator_3",
+   "name": "Elevator",
+   "type": "furniture",
+   "bounds": {
+    "x": 116,
+    "y": 52,
+    "width": 4,
+    "height": 4
+   },
+   "room_id": "service_core",
+   "asset": "elevator",
+   "facing": "north"
+  },
+  {
+   "id": "service_core_stairs_4",
+   "name": "Stairs",
+   "type": "furniture",
+   "bounds": {
+    "x": 121,
+    "y": 49,
+    "width": 4,
+    "height": 7
+   },
+   "room_id": "service_core",
+   "asset": "stairs",
+   "facing": "north"
+  },
+  {
+   "id": "public_wc_central_wc_cubicles_1",
+   "name": "Wc Cubicles",
+   "type": "furniture",
+   "bounds": {
+    "x": 130,
+    "y": 53,
+    "width": 6,
+    "height": 3
+   },
+   "room_id": "public_wc_central",
+   "asset": "wc_cubicles",
+   "facing": "north"
+  },
+  {
+   "id": "public_wc_central_wc_cubicles_2",
+   "name": "Wc Cubicles",
+   "type": "furniture",
+   "bounds": {
+    "x": 137,
+    "y": 53,
+    "width": 6,
+    "height": 3
+   },
+   "room_id": "public_wc_central",
+   "asset": "wc_cubicles",
+   "facing": "north"
+  },
+  {
+   "id": "public_wc_central_sink_counter_3",
+   "name": "Sink Counter",
+   "type": "furniture",
+   "bounds": {
+    "x": 130,
+    "y": 47,
+    "width": 1,
+    "height": 4
+   },
+   "room_id": "public_wc_central",
+   "asset": "sink_counter",
+   "facing": "east"
+  },
+  {
+   "id": "labs_waiting_waiting_bench_1",
+   "name": "Waiting Bench",
+   "type": "furniture",
+   "bounds": {
+    "x": 22,
+    "y": 47,
+    "width": 2,
+    "height": 6
+   },
+   "room_id": "labs_waiting",
+   "asset": "waiting_bench",
+   "facing": "west"
+  },
+  {
+   "id": "labs_waiting_waiting_bench_2",
+   "name": "Waiting Bench",
+   "type": "furniture",
+   "bounds": {
+    "x": 22,
+    "y": 54,
+    "width": 2,
+    "height": 6
+   },
+   "room_id": "labs_waiting",
+   "asset": "waiting_bench",
+   "facing": "west"
+  },
+  {
+   "id": "labs_waiting_plant_3",
+   "name": "Plant",
+   "type": "furniture",
+   "bounds": {
+    "x": 7,
+    "y": 47,
+    "width": 1,
+    "height": 1
+   },
+   "room_id": "labs_waiting",
+   "asset": "plant",
+   "facing": "south"
+  },
+  {
+   "id": "labs_waiting_plant_4",
+   "name": "Plant",
+   "type": "furniture",
+   "bounds": {
+    "x": 9,
+    "y": 47,
+    "width": 1,
+    "height": 1
+   },
+   "room_id": "labs_waiting",
+   "asset": "plant",
+   "facing": "south"
+  },
+  {
+   "id": "labs_waiting_plant_5",
+   "name": "Plant",
+   "type": "furniture",
+   "bounds": {
+    "x": 18,
+    "y": 47,
+    "width": 1,
+    "height": 1
+   },
+   "room_id": "labs_waiting",
+   "asset": "plant",
+   "facing": "south"
+  },
+  {
+   "id": "labs_waiting_plant_6",
+   "name": "Plant",
+   "type": "furniture",
+   "bounds": {
+    "x": 20,
+    "y": 47,
+    "width": 1,
+    "height": 1
+   },
+   "room_id": "labs_waiting",
+   "asset": "plant",
+   "facing": "south"
+  },
+  {
+   "id": "labs_reception_reception_desk_1",
+   "name": "Reception Desk",
+   "type": "furniture",
+   "bounds": {
+    "x": 25,
+    "y": 47,
+    "width": 2,
+    "height": 7
+   },
+   "room_id": "labs_reception",
+   "asset": "reception_desk",
+   "facing": "east"
+  },
+  {
+   "id": "labs_reception_cabinet_2",
+   "name": "Cabinet",
+   "type": "storage",
+   "bounds": {
+    "x": 25,
+    "y": 59,
+    "width": 3,
+    "height": 1
+   },
+   "room_id": "labs_reception",
+   "asset": "cabinet",
+   "facing": "north"
+  },
+  {
+   "id": "labs_reception_cabinet_3",
+   "name": "Cabinet",
+   "type": "storage",
+   "bounds": {
+    "x": 34,
+    "y": 59,
+    "width": 3,
+    "height": 1
+   },
+   "room_id": "labs_reception",
+   "asset": "cabinet",
+   "facing": "north"
+  },
+  {
+   "id": "labs_reception_plant_4",
+   "name": "Plant",
+   "type": "furniture",
+   "bounds": {
+    "x": 25,
+    "y": 55,
+    "width": 1,
+    "height": 1
+   },
+   "room_id": "labs_reception",
+   "asset": "plant",
+   "facing": "east"
+  },
+  {
+   "id": "labs_sample_lab_bench_1",
+   "name": "Lab Bench",
+   "type": "medical_equipment",
+   "bounds": {
+    "x": 39,
+    "y": 47,
+    "width": 2,
+    "height": 6
+   },
+   "room_id": "labs_sample",
+   "asset": "lab_bench",
+   "facing": "east"
+  },
+  {
+   "id": "labs_sample_lab_bench_2",
+   "name": "Lab Bench",
+   "type": "medical_equipment",
+   "bounds": {
+    "x": 39,
+    "y": 54,
+    "width": 2,
+    "height": 6
+   },
+   "room_id": "labs_sample",
+   "asset": "lab_bench",
+   "facing": "east"
+  },
+  {
+   "id": "labs_sample_lab_bench_3",
+   "name": "Lab Bench",
+   "type": "medical_equipment",
+   "bounds": {
+    "x": 48,
+    "y": 47,
+    "width": 2,
+    "height": 6
+   },
+   "room_id": "labs_sample",
+   "asset": "lab_bench",
+   "facing": "west"
+  },
+  {
+   "id": "labs_sample_lab_bench_4",
+   "name": "Lab Bench",
+   "type": "medical_equipment",
+   "bounds": {
+    "x": 48,
+    "y": 54,
+    "width": 2,
+    "height": 6
+   },
+   "room_id": "labs_sample",
+   "asset": "lab_bench",
+   "facing": "west"
+  },
+  {
+   "id": "pathology_lab_lab_bench_1",
+   "name": "Lab Bench",
+   "type": "medical_equipment",
+   "bounds": {
+    "x": 7,
+    "y": 75,
+    "width": 6,
+    "height": 2
+   },
+   "room_id": "pathology_lab",
+   "asset": "lab_bench",
+   "facing": "north"
+  },
+  {
+   "id": "pathology_lab_lab_bench_2",
+   "name": "Lab Bench",
+   "type": "medical_equipment",
+   "bounds": {
+    "x": 14,
+    "y": 75,
+    "width": 6,
+    "height": 2
+   },
+   "room_id": "pathology_lab",
+   "asset": "lab_bench",
+   "facing": "north"
+  },
+  {
+   "id": "pathology_lab_lab_bench_3",
+   "name": "Lab Bench",
+   "type": "medical_equipment",
+   "bounds": {
+    "x": 7,
+    "y": 67,
+    "width": 2,
+    "height": 6
+   },
+   "room_id": "pathology_lab",
+   "asset": "lab_bench",
+   "facing": "east"
+  },
+  {
+   "id": "pathology_lab_lab_bench_4",
+   "name": "Lab Bench",
+   "type": "medical_equipment",
+   "bounds": {
+    "x": 18,
+    "y": 67,
+    "width": 2,
+    "height": 6
+   },
+   "room_id": "pathology_lab",
+   "asset": "lab_bench",
+   "facing": "west"
+  },
+  {
+   "id": "blood_lab_lab_bench_1",
+   "name": "Lab Bench",
+   "type": "medical_equipment",
+   "bounds": {
+    "x": 21,
+    "y": 75,
+    "width": 6,
+    "height": 2
+   },
+   "room_id": "blood_lab",
+   "asset": "lab_bench",
+   "facing": "north"
+  },
+  {
+   "id": "blood_lab_lab_bench_2",
+   "name": "Lab Bench",
+   "type": "medical_equipment",
+   "bounds": {
+    "x": 28,
+    "y": 75,
+    "width": 6,
+    "height": 2
+   },
+   "room_id": "blood_lab",
+   "asset": "lab_bench",
+   "facing": "north"
+  },
+  {
+   "id": "blood_lab_lab_bench_3",
+   "name": "Lab Bench",
+   "type": "medical_equipment",
+   "bounds": {
+    "x": 21,
+    "y": 67,
+    "width": 2,
+    "height": 6
+   },
+   "room_id": "blood_lab",
+   "asset": "lab_bench",
+   "facing": "east"
+  },
+  {
+   "id": "blood_lab_lab_bench_4",
+   "name": "Lab Bench",
+   "type": "medical_equipment",
+   "bounds": {
+    "x": 33,
+    "y": 67,
+    "width": 2,
+    "height": 6
+   },
+   "room_id": "blood_lab",
+   "asset": "lab_bench",
+   "facing": "west"
+  },
+  {
+   "id": "chemistry_lab_lab_bench_1",
+   "name": "Lab Bench",
+   "type": "medical_equipment",
+   "bounds": {
+    "x": 36,
+    "y": 75,
+    "width": 6,
+    "height": 2
+   },
+   "room_id": "chemistry_lab",
+   "asset": "lab_bench",
+   "facing": "north"
+  },
+  {
+   "id": "chemistry_lab_lab_bench_2",
+   "name": "Lab Bench",
+   "type": "medical_equipment",
+   "bounds": {
+    "x": 43,
+    "y": 75,
+    "width": 6,
+    "height": 2
+   },
+   "room_id": "chemistry_lab",
+   "asset": "lab_bench",
+   "facing": "north"
+  },
+  {
+   "id": "chemistry_lab_lab_bench_3",
+   "name": "Lab Bench",
+   "type": "medical_equipment",
+   "bounds": {
+    "x": 36,
+    "y": 67,
+    "width": 2,
+    "height": 6
+   },
+   "room_id": "chemistry_lab",
+   "asset": "lab_bench",
+   "facing": "east"
+  },
+  {
+   "id": "chemistry_lab_lab_bench_4",
+   "name": "Lab Bench",
+   "type": "medical_equipment",
+   "bounds": {
+    "x": 48,
+    "y": 67,
+    "width": 2,
+    "height": 6
+   },
+   "room_id": "chemistry_lab",
+   "asset": "lab_bench",
+   "facing": "west"
+  },
+  {
+   "id": "microbiology_lab_lab_bench_1",
+   "name": "Lab Bench",
+   "type": "medical_equipment",
+   "bounds": {
+    "x": 7,
+    "y": 78,
+    "width": 6,
+    "height": 2
+   },
+   "room_id": "microbiology_lab",
+   "asset": "lab_bench",
+   "facing": "south"
+  },
+  {
+   "id": "microbiology_lab_lab_bench_2",
+   "name": "Lab Bench",
+   "type": "medical_equipment",
+   "bounds": {
+    "x": 14,
+    "y": 78,
+    "width": 6,
+    "height": 2
+   },
+   "room_id": "microbiology_lab",
+   "asset": "lab_bench",
+   "facing": "south"
+  },
+  {
+   "id": "microbiology_lab_lab_bench_3",
+   "name": "Lab Bench",
+   "type": "medical_equipment",
+   "bounds": {
+    "x": 7,
+    "y": 81,
+    "width": 2,
+    "height": 6
+   },
+   "room_id": "microbiology_lab",
+   "asset": "lab_bench",
+   "facing": "east"
+  },
+  {
+   "id": "microbiology_lab_lab_bench_4",
+   "name": "Lab Bench",
+   "type": "medical_equipment",
+   "bounds": {
+    "x": 18,
+    "y": 81,
+    "width": 2,
+    "height": 6
+   },
+   "room_id": "microbiology_lab",
+   "asset": "lab_bench",
+   "facing": "west"
+  },
+  {
+   "id": "chemical_stores_storage_shelf_1",
+   "name": "Storage Shelf",
+   "type": "storage",
+   "bounds": {
+    "x": 21,
+    "y": 78,
+    "width": 5,
+    "height": 2
+   },
+   "room_id": "chemical_stores",
+   "asset": "storage_shelf",
+   "facing": "south"
+  },
+  {
+   "id": "chemical_stores_storage_shelf_2",
+   "name": "Storage Shelf",
+   "type": "storage",
+   "bounds": {
+    "x": 21,
+    "y": 81,
+    "width": 2,
+    "height": 5
+   },
+   "room_id": "chemical_stores",
+   "asset": "storage_shelf",
+   "facing": "east"
+  },
+  {
+   "id": "chemical_stores_storage_shelf_3",
+   "name": "Storage Shelf",
+   "type": "storage",
+   "bounds": {
+    "x": 28,
+    "y": 78,
+    "width": 2,
+    "height": 5
+   },
+   "room_id": "chemical_stores",
+   "asset": "storage_shelf",
+   "facing": "west"
+  },
+  {
+   "id": "ordinary_stores_storage_shelf_1",
+   "name": "Storage Shelf",
+   "type": "storage",
+   "bounds": {
+    "x": 31,
+    "y": 78,
+    "width": 5,
+    "height": 2
+   },
+   "room_id": "ordinary_stores",
+   "asset": "storage_shelf",
+   "facing": "south"
+  },
+  {
+   "id": "ordinary_stores_storage_shelf_2",
+   "name": "Storage Shelf",
+   "type": "storage",
+   "bounds": {
+    "x": 31,
+    "y": 81,
+    "width": 2,
+    "height": 5
+   },
+   "room_id": "ordinary_stores",
+   "asset": "storage_shelf",
+   "facing": "east"
+  },
+  {
+   "id": "ordinary_stores_storage_shelf_3",
+   "name": "Storage Shelf",
+   "type": "storage",
+   "bounds": {
+    "x": 38,
+    "y": 78,
+    "width": 2,
+    "height": 5
+   },
+   "room_id": "ordinary_stores",
+   "asset": "storage_shelf",
+   "facing": "west"
+  },
+  {
+   "id": "labs_staff_lockers_1",
+   "name": "Lockers",
+   "type": "storage",
+   "bounds": {
+    "x": 41,
+    "y": 78,
+    "width": 5,
+    "height": 1
+   },
+   "room_id": "labs_staff",
+   "asset": "lockers",
+   "facing": "south"
+  },
+  {
+   "id": "labs_staff_lockers_2",
+   "name": "Lockers",
+   "type": "storage",
+   "bounds": {
+    "x": 41,
+    "y": 80,
+    "width": 1,
+    "height": 5
+   },
+   "room_id": "labs_staff",
+   "asset": "lockers",
+   "facing": "east"
+  },
+  {
+   "id": "labs_staff_sofa_3",
+   "name": "Sofa",
+   "type": "furniture",
+   "bounds": {
+    "x": 48,
+    "y": 78,
+    "width": 2,
+    "height": 5
+   },
+   "room_id": "labs_staff",
+   "asset": "sofa",
+   "facing": "west"
+  },
+  {
+   "id": "labs_staff_table_4",
+   "name": "Table",
+   "type": "furniture",
+   "bounds": {
+    "x": 48,
+    "y": 84,
+    "width": 2,
+    "height": 3
+   },
+   "room_id": "labs_staff",
+   "asset": "table",
+   "facing": "west"
+  },
+  {
+   "id": "radiology_nurse_nurse_counter_1",
+   "name": "Nurse Counter",
+   "type": "furniture",
+   "bounds": {
+    "x": 76,
+    "y": 57,
+    "width": 2,
+    "height": 6
+   },
+   "room_id": "radiology_nurse",
+   "asset": "nurse_counter",
+   "facing": "east"
+  },
+  {
+   "id": "radiology_nurse_shelf_2",
+   "name": "Shelf",
+   "type": "storage",
+   "bounds": {
+    "x": 79,
+    "y": 57,
+    "width": 4,
+    "height": 1
+   },
+   "room_id": "radiology_nurse",
+   "asset": "shelf",
+   "facing": "south"
+  },
+  {
+   "id": "radiology_nurse_shelf_3",
+   "name": "Shelf",
+   "type": "storage",
+   "bounds": {
+    "x": 76,
+    "y": 65,
+    "width": 4,
+    "height": 1
+   },
+   "room_id": "radiology_nurse",
+   "asset": "shelf",
+   "facing": "north"
+  },
+  {
+   "id": "radiology_waiting_waiting_bench_1",
+   "name": "Waiting Bench",
+   "type": "furniture",
+   "bounds": {
+    "x": 85,
+    "y": 57,
+    "width": 6,
+    "height": 2
+   },
+   "room_id": "radiology_waiting",
+   "asset": "waiting_bench",
+   "facing": "south"
+  },
+  {
+   "id": "radiology_waiting_waiting_bench_2",
+   "name": "Waiting Bench",
+   "type": "furniture",
+   "bounds": {
+    "x": 85,
+    "y": 64,
+    "width": 6,
+    "height": 2
+   },
+   "room_id": "radiology_waiting",
+   "asset": "waiting_bench",
+   "facing": "north"
+  },
+  {
+   "id": "xray_xray_table_1",
+   "name": "Xray Table",
+   "type": "medical_equipment",
+   "bounds": {
+    "x": 81,
+    "y": 70,
+    "width": 7,
+    "height": 3
+   },
+   "room_id": "xray",
+   "asset": "xray_table",
+   "facing": "east"
+  },
+  {
+   "id": "xray_xray_unit_2",
+   "name": "Xray Unit",
+   "type": "medical_equipment",
+   "bounds": {
+    "x": 83,
+    "y": 74,
+    "width": 3,
+    "height": 2
+   },
+   "room_id": "xray",
+   "asset": "xray_unit",
+   "facing": "north"
+  },
+  {
+   "id": "xray_control_desk_3",
+   "name": "Control Desk",
+   "type": "furniture",
+   "bounds": {
+    "x": 76,
+    "y": 67,
+    "width": 2,
+    "height": 5
+   },
+   "room_id": "xray",
+   "asset": "control_desk",
+   "facing": "east"
+  },
+  {
+   "id": "rad_shared_lockers_1",
+   "name": "Lockers",
+   "type": "storage",
+   "bounds": {
+    "x": 58,
+    "y": 79,
+    "width": 5,
+    "height": 1
+   },
+   "room_id": "rad_shared",
+   "asset": "lockers",
+   "facing": "south"
+  },
+  {
+   "id": "rad_shared_lockers_2",
+   "name": "Lockers",
+   "type": "storage",
+   "bounds": {
+    "x": 58,
+    "y": 81,
+    "width": 1,
+    "height": 5
+   },
+   "room_id": "rad_shared",
+   "asset": "lockers",
+   "facing": "east"
+  },
+  {
+   "id": "rad_shared_sofa_3",
+   "name": "Sofa",
+   "type": "furniture",
+   "bounds": {
+    "x": 64,
+    "y": 79,
+    "width": 2,
+    "height": 5
+   },
+   "room_id": "rad_shared",
+   "asset": "sofa",
+   "facing": "west"
+  },
+  {
+   "id": "technicians_lockers_1",
+   "name": "Lockers",
+   "type": "storage",
+   "bounds": {
+    "x": 67,
+    "y": 79,
+    "width": 5,
+    "height": 1
+   },
+   "room_id": "technicians",
+   "asset": "lockers",
+   "facing": "south"
+  },
+  {
+   "id": "technicians_lockers_2",
+   "name": "Lockers",
+   "type": "storage",
+   "bounds": {
+    "x": 67,
+    "y": 81,
+    "width": 1,
+    "height": 5
+   },
+   "room_id": "technicians",
+   "asset": "lockers",
+   "facing": "east"
+  },
+  {
+   "id": "technicians_sofa_3",
+   "name": "Sofa",
+   "type": "furniture",
+   "bounds": {
+    "x": 73,
+    "y": 79,
+    "width": 2,
+    "height": 5
+   },
+   "room_id": "technicians",
+   "asset": "sofa",
+   "facing": "west"
+  },
+  {
+   "id": "rad_changing_lockers_1",
+   "name": "Lockers",
+   "type": "storage",
+   "bounds": {
+    "x": 76,
+    "y": 79,
+    "width": 5,
+    "height": 1
+   },
+   "room_id": "rad_changing",
+   "asset": "lockers",
+   "facing": "south"
+  },
+  {
+   "id": "rad_changing_lockers_2",
+   "name": "Lockers",
+   "type": "storage",
+   "bounds": {
+    "x": 81,
+    "y": 81,
+    "width": 1,
+    "height": 5
+   },
+   "room_id": "rad_changing",
+   "asset": "lockers",
+   "facing": "west"
+  },
+  {
+   "id": "rad_changing_table_3",
+   "name": "Table",
+   "type": "furniture",
+   "bounds": {
+    "x": 76,
+    "y": 81,
+    "width": 2,
+    "height": 3
+   },
+   "room_id": "rad_changing",
+   "asset": "table",
+   "facing": "east"
+  },
+  {
+   "id": "rad_storage_storage_shelf_1",
+   "name": "Storage Shelf",
+   "type": "storage",
+   "bounds": {
+    "x": 83,
+    "y": 79,
+    "width": 5,
+    "height": 2
+   },
+   "room_id": "rad_storage",
+   "asset": "storage_shelf",
+   "facing": "south"
+  },
+  {
+   "id": "patient_changing_lockers_1",
+   "name": "Lockers",
+   "type": "storage",
+   "bounds": {
+    "x": 115,
+    "y": 57,
+    "width": 1,
+    "height": 5
+   },
+   "room_id": "patient_changing",
+   "asset": "lockers",
+   "facing": "west"
+  },
+  {
+   "id": "patient_changing_lockers_2",
+   "name": "Lockers",
+   "type": "storage",
+   "bounds": {
+    "x": 103,
+    "y": 57,
+    "width": 5,
+    "height": 1
+   },
+   "room_id": "patient_changing",
+   "asset": "lockers",
+   "facing": "south"
+  },
+  {
+   "id": "patient_changing_sofa_3",
+   "name": "Sofa",
+   "type": "furniture",
+   "bounds": {
+    "x": 109,
+    "y": 57,
+    "width": 5,
+    "height": 2
+   },
+   "room_id": "patient_changing",
+   "asset": "sofa",
+   "facing": "south"
+  },
+  {
+   "id": "patient_changing_table_4",
+   "name": "Table",
+   "type": "furniture",
+   "bounds": {
+    "x": 114,
+    "y": 63,
+    "width": 2,
+    "height": 3
+   },
+   "room_id": "patient_changing",
+   "asset": "table",
+   "facing": "west"
+  },
+  {
+   "id": "mri_mri_scanner_1",
+   "name": "Mri Scanner",
+   "type": "medical_equipment",
+   "bounds": {
+    "x": 106,
+    "y": 68,
+    "width": 6,
+    "height": 10
+   },
+   "room_id": "mri",
+   "asset": "mri_scanner",
+   "facing": "south"
+  },
+  {
+   "id": "mri_control_desk_2",
+   "name": "Control Desk",
+   "type": "furniture",
+   "bounds": {
+    "x": 114,
+    "y": 67,
+    "width": 2,
+    "height": 5
+   },
+   "room_id": "mri",
+   "asset": "control_desk",
+   "facing": "west"
+  },
+  {
+   "id": "mri_changing_lockers_1",
+   "name": "Lockers",
+   "type": "storage",
+   "bounds": {
+    "x": 110,
+    "y": 81,
+    "width": 5,
+    "height": 1
+   },
+   "room_id": "mri_changing",
+   "asset": "lockers",
+   "facing": "south"
+  },
+  {
+   "id": "ct_control_control_desk_1",
+   "name": "Control Desk",
+   "type": "furniture",
+   "bounds": {
+    "x": 117,
+    "y": 78,
+    "width": 2,
+    "height": 5
+   },
+   "room_id": "ct_control",
+   "asset": "control_desk",
+   "facing": "east"
+  },
+  {
+   "id": "ct_scan_ct_scanner_1",
+   "name": "Ct Scanner",
+   "type": "medical_equipment",
+   "bounds": {
+    "x": 129,
+    "y": 79,
+    "width": 10,
+    "height": 4
+   },
+   "room_id": "ct_scan",
+   "asset": "ct_scanner",
+   "facing": "east"
+  },
+  {
+   "id": "ct_scan_control_desk_2",
+   "name": "Control Desk",
+   "type": "furniture",
+   "bounds": {
+    "x": 141,
+    "y": 78,
+    "width": 2,
+    "height": 5
+   },
+   "room_id": "ct_scan",
+   "asset": "control_desk",
+   "facing": "west"
+  },
+  {
+   "id": "ed_storage_storage_shelf_1",
+   "name": "Storage Shelf",
+   "type": "storage",
+   "bounds": {
+    "x": 144,
+    "y": 47,
+    "width": 2,
+    "height": 5
+   },
+   "room_id": "ed_storage",
+   "asset": "storage_shelf",
+   "facing": "east"
+  },
+  {
+   "id": "ed_storage_storage_shelf_2",
+   "name": "Storage Shelf",
+   "type": "storage",
+   "bounds": {
+    "x": 147,
+    "y": 47,
+    "width": 5,
+    "height": 2
+   },
+   "room_id": "ed_storage",
+   "asset": "storage_shelf",
+   "facing": "south"
+  },
+  {
+   "id": "ed_storage_storage_shelf_3",
+   "name": "Storage Shelf",
+   "type": "storage",
+   "bounds": {
+    "x": 147,
+    "y": 50,
+    "width": 5,
+    "height": 2
+   },
+   "room_id": "ed_storage",
+   "asset": "storage_shelf",
+   "facing": "north"
+  },
+  {
+   "id": "plaster_cast_treatment_bed_1",
+   "name": "Treatment Bed",
+   "type": "furniture",
+   "bounds": {
+    "x": 144,
+    "y": 53,
+    "width": 5,
+    "height": 3
+   },
+   "room_id": "plaster_cast",
+   "asset": "treatment_bed",
+   "facing": "east"
+  },
+  {
+   "id": "plaster_cast_medical_cart_2",
+   "name": "Medical Cart",
+   "type": "medical_equipment",
+   "bounds": {
+    "x": 150,
+    "y": 53,
+    "width": 2,
+    "height": 1
+   },
+   "room_id": "plaster_cast",
+   "asset": "medical_cart",
+   "facing": "south"
+  },
+  {
+   "id": "plaster_cast_medical_cart_3",
+   "name": "Medical Cart",
+   "type": "medical_equipment",
+   "bounds": {
+    "x": 144,
+    "y": 57,
+    "width": 2,
+    "height": 1
+   },
+   "room_id": "plaster_cast",
+   "asset": "medical_cart",
+   "facing": "north"
+  },
+  {
+   "id": "space_2_hospital_bed_1",
+   "name": "Hospital Bed",
+   "type": "furniture",
+   "bounds": {
+    "x": 144,
+    "y": 59,
+    "width": 5,
+    "height": 3
+   },
+   "room_id": "space_2",
+   "asset": "hospital_bed",
+   "facing": "east"
+  },
+  {
+   "id": "space_2_hospital_bed_2",
+   "name": "Hospital Bed",
+   "type": "furniture",
+   "bounds": {
+    "x": 144,
+    "y": 63,
+    "width": 5,
+    "height": 3
+   },
+   "room_id": "space_2",
+   "asset": "hospital_bed",
+   "facing": "east"
+  },
+  {
+   "id": "space_2_hospital_bed_3",
+   "name": "Hospital Bed",
+   "type": "furniture",
+   "bounds": {
+    "x": 144,
+    "y": 67,
+    "width": 5,
+    "height": 3
+   },
+   "room_id": "space_2",
+   "asset": "hospital_bed",
+   "facing": "east"
+  },
+  {
+   "id": "space_2_hospital_bed_4",
+   "name": "Hospital Bed",
+   "type": "furniture",
+   "bounds": {
+    "x": 150,
+    "y": 59,
+    "width": 3,
+    "height": 5
+   },
+   "room_id": "space_2",
+   "asset": "hospital_bed",
+   "facing": "south"
+  },
+  {
+   "id": "space_2_hospital_bed_5",
+   "name": "Hospital Bed",
+   "type": "furniture",
+   "bounds": {
+    "x": 150,
+    "y": 65,
+    "width": 3,
+    "height": 5
+   },
+   "room_id": "space_2",
+   "asset": "hospital_bed",
+   "facing": "north"
+  },
+  {
+   "id": "nurse_station_2_nurse_counter_1",
+   "name": "Nurse Counter",
+   "type": "furniture",
+   "bounds": {
+    "x": 144,
+    "y": 71,
+    "width": 2,
+    "height": 6
+   },
+   "room_id": "nurse_station_2",
+   "asset": "nurse_counter",
+   "facing": "east"
+  },
+  {
+   "id": "nurse_station_2_shelf_2",
+   "name": "Shelf",
+   "type": "storage",
+   "bounds": {
+    "x": 147,
+    "y": 71,
+    "width": 4,
+    "height": 1
+   },
+   "room_id": "nurse_station_2",
+   "asset": "shelf",
+   "facing": "south"
+  },
+  {
+   "id": "nurse_station_2_shelf_3",
+   "name": "Shelf",
+   "type": "storage",
+   "bounds": {
+    "x": 147,
+    "y": 76,
+    "width": 4,
+    "height": 1
+   },
+   "room_id": "nurse_station_2",
+   "asset": "shelf",
+   "facing": "north"
+  },
+  {
+   "id": "ed_manager_desk_1",
+   "name": "Desk",
+   "type": "furniture",
+   "bounds": {
+    "x": 144,
+    "y": 78,
+    "width": 4,
+    "height": 2
+   },
+   "room_id": "ed_manager",
+   "asset": "desk",
+   "facing": "south"
+  },
+  {
+   "id": "ed_manager_cabinet_2",
+   "name": "Cabinet",
+   "type": "storage",
+   "bounds": {
+    "x": 144,
+    "y": 81,
+    "width": 1,
+    "height": 3
+   },
+   "room_id": "ed_manager",
+   "asset": "cabinet",
+   "facing": "east"
+  },
+  {
+   "id": "ed_manager_cabinet_3",
+   "name": "Cabinet",
+   "type": "storage",
+   "bounds": {
+    "x": 149,
+    "y": 78,
+    "width": 1,
+    "height": 3
+   },
+   "room_id": "ed_manager",
+   "asset": "cabinet",
+   "facing": "west"
+  },
+  {
+   "id": "ed_secretary_desk_1",
+   "name": "Desk",
+   "type": "furniture",
+   "bounds": {
+    "x": 151,
+    "y": 78,
+    "width": 4,
+    "height": 2
+   },
+   "room_id": "ed_secretary",
+   "asset": "desk",
+   "facing": "south"
+  },
+  {
+   "id": "ed_secretary_cabinet_2",
+   "name": "Cabinet",
+   "type": "storage",
+   "bounds": {
+    "x": 151,
+    "y": 81,
+    "width": 1,
+    "height": 3
+   },
+   "room_id": "ed_secretary",
+   "asset": "cabinet",
+   "facing": "east"
+  },
+  {
+   "id": "ed_secretary_cabinet_3",
+   "name": "Cabinet",
+   "type": "storage",
+   "bounds": {
+    "x": 155,
+    "y": 81,
+    "width": 1,
+    "height": 3
+   },
+   "room_id": "ed_secretary",
+   "asset": "cabinet",
+   "facing": "west"
+  },
+  {
+   "id": "patient_sorting_treatment_bed_1",
+   "name": "Treatment Bed",
+   "type": "furniture",
+   "bounds": {
+    "x": 171,
+    "y": 47,
+    "width": 5,
+    "height": 3
+   },
+   "room_id": "patient_sorting",
+   "asset": "treatment_bed",
+   "facing": "west"
+  },
+  {
+   "id": "patient_sorting_treatment_bed_2",
+   "name": "Treatment Bed",
+   "type": "furniture",
+   "bounds": {
+    "x": 171,
+    "y": 51,
+    "width": 5,
+    "height": 3
+   },
+   "room_id": "patient_sorting",
+   "asset": "treatment_bed",
+   "facing": "west"
+  },
+  {
+   "id": "patient_sorting_treatment_bed_3",
+   "name": "Treatment Bed",
+   "type": "furniture",
+   "bounds": {
+    "x": 167,
+    "y": 47,
+    "width": 3,
+    "height": 5
+   },
+   "room_id": "patient_sorting",
+   "asset": "treatment_bed",
+   "facing": "south"
+  },
+  {
+   "id": "patient_sorting_medical_cart_4",
+   "name": "Medical Cart",
+   "type": "medical_equipment",
+   "bounds": {
+    "x": 164,
+    "y": 47,
+    "width": 2,
+    "height": 1
+   },
+   "room_id": "patient_sorting",
+   "asset": "medical_cart",
+   "facing": "south"
+  },
+  {
+   "id": "patient_sorting_medical_cart_5",
+   "name": "Medical Cart",
+   "type": "medical_equipment",
+   "bounds": {
+    "x": 164,
+    "y": 54,
+    "width": 2,
+    "height": 1
+   },
+   "room_id": "patient_sorting",
+   "asset": "medical_cart",
+   "facing": "north"
+  },
+  {
+   "id": "space_1_hospital_bed_1",
+   "name": "Hospital Bed",
+   "type": "furniture",
+   "bounds": {
+    "x": 167,
+    "y": 67,
+    "width": 3,
+    "height": 5
+   },
+   "room_id": "space_1",
+   "asset": "hospital_bed",
+   "facing": "north"
+  },
+  {
+   "id": "space_1_hospital_bed_2",
+   "name": "Hospital Bed",
+   "type": "furniture",
+   "bounds": {
+    "x": 171,
+    "y": 65,
+    "width": 5,
+    "height": 3
+   },
+   "room_id": "space_1",
+   "asset": "hospital_bed",
+   "facing": "west"
+  },
+  {
+   "id": "nurse_station_1_nurse_counter_1",
+   "name": "Nurse Counter",
+   "type": "furniture",
+   "bounds": {
+    "x": 177,
+    "y": 70,
+    "width": 6,
+    "height": 2
+   },
+   "room_id": "nurse_station_1",
+   "asset": "nurse_counter",
+   "facing": "north"
+  },
+  {
+   "id": "nurse_station_1_shelf_2",
+   "name": "Shelf",
+   "type": "storage",
+   "bounds": {
+    "x": 177,
+    "y": 65,
+    "width": 1,
+    "height": 4
+   },
+   "room_id": "nurse_station_1",
+   "asset": "shelf",
+   "facing": "east"
+  },
+  {
+   "id": "mission_stores_storage_shelf_1",
+   "name": "Storage Shelf",
+   "type": "storage",
+   "bounds": {
+    "x": 168,
+    "y": 73,
+    "width": 2,
+    "height": 5
+   },
+   "room_id": "mission_stores",
+   "asset": "storage_shelf",
+   "facing": "west"
+  },
+  {
+   "id": "ed_nurses_1_lockers_1",
+   "name": "Lockers",
+   "type": "storage",
+   "bounds": {
+    "x": 171,
+    "y": 79,
+    "width": 5,
+    "height": 1
+   },
+   "room_id": "ed_nurses_1",
+   "asset": "lockers",
+   "facing": "north"
+  },
+  {
+   "id": "ed_nurses_2_lockers_1",
+   "name": "Lockers",
+   "type": "storage",
+   "bounds": {
+    "x": 177,
+    "y": 73,
+    "width": 1,
+    "height": 5
+   },
+   "room_id": "ed_nurses_2",
+   "asset": "lockers",
+   "facing": "east"
+  },
+  {
+   "id": "ed_nurses_2_lockers_2",
+   "name": "Lockers",
+   "type": "storage",
+   "bounds": {
+    "x": 177,
+    "y": 79,
+    "width": 5,
+    "height": 1
+   },
+   "room_id": "ed_nurses_2",
+   "asset": "lockers",
+   "facing": "north"
+  },
+  {
+   "id": "ed_workers_1_lockers_1",
+   "name": "Lockers",
+   "type": "storage",
+   "bounds": {
+    "x": 164,
+    "y": 81,
+    "width": 5,
+    "height": 1
+   },
+   "room_id": "ed_workers_1",
+   "asset": "lockers",
+   "facing": "south"
+  },
+  {
+   "id": "ed_workers_1_lockers_2",
+   "name": "Lockers",
+   "type": "storage",
+   "bounds": {
+    "x": 171,
+    "y": 81,
+    "width": 1,
+    "height": 5
+   },
+   "room_id": "ed_workers_1",
+   "asset": "lockers",
+   "facing": "west"
+  },
+  {
+   "id": "ed_workers_2_lockers_1",
+   "name": "Lockers",
+   "type": "storage",
+   "bounds": {
+    "x": 173,
+    "y": 81,
+    "width": 5,
+    "height": 1
+   },
+   "room_id": "ed_workers_2",
+   "asset": "lockers",
+   "facing": "south"
+  },
+  {
+   "id": "ed_workers_2_lockers_2",
+   "name": "Lockers",
+   "type": "storage",
+   "bounds": {
+    "x": 182,
+    "y": 81,
+    "width": 1,
+    "height": 5
+   },
+   "room_id": "ed_workers_2",
+   "asset": "lockers",
+   "facing": "west"
+  },
+  {
+   "id": "ed_workers_2_table_3",
+   "name": "Table",
+   "type": "furniture",
+   "bounds": {
+    "x": 173,
+    "y": 83,
+    "width": 2,
+    "height": 3
+   },
+   "room_id": "ed_workers_2",
+   "asset": "table",
+   "facing": "east"
+  },
+  {
+   "id": "stay_room_1_hospital_bed_1",
+   "name": "Hospital Bed",
+   "type": "furniture",
+   "bounds": {
+    "x": 7,
+    "y": 99,
+    "width": 3,
+    "height": 5
+   },
+   "room_id": "stay_room_1",
+   "asset": "hospital_bed",
+   "facing": "north"
+  },
+  {
+   "id": "stay_room_1_hospital_bed_2",
+   "name": "Hospital Bed",
+   "type": "furniture",
+   "bounds": {
+    "x": 11,
+    "y": 99,
+    "width": 3,
+    "height": 5
+   },
+   "room_id": "stay_room_1",
+   "asset": "hospital_bed",
+   "facing": "north"
+  },
+  {
+   "id": "stay_room_1_hospital_bed_3",
+   "name": "Hospital Bed",
+   "type": "furniture",
+   "bounds": {
+    "x": 15,
+    "y": 99,
+    "width": 3,
+    "height": 5
+   },
+   "room_id": "stay_room_1",
+   "asset": "hospital_bed",
+   "facing": "north"
+  },
+  {
+   "id": "stay_room_2_hospital_bed_1",
+   "name": "Hospital Bed",
+   "type": "furniture",
+   "bounds": {
+    "x": 21,
+    "y": 99,
+    "width": 3,
+    "height": 5
+   },
+   "room_id": "stay_room_2",
+   "asset": "hospital_bed",
+   "facing": "north"
+  },
+  {
+   "id": "stay_room_2_hospital_bed_2",
+   "name": "Hospital Bed",
+   "type": "furniture",
+   "bounds": {
+    "x": 25,
+    "y": 99,
+    "width": 3,
+    "height": 5
+   },
+   "room_id": "stay_room_2",
+   "asset": "hospital_bed",
+   "facing": "north"
+  },
+  {
+   "id": "stay_room_2_hospital_bed_3",
+   "name": "Hospital Bed",
+   "type": "furniture",
+   "bounds": {
+    "x": 29,
+    "y": 99,
+    "width": 3,
+    "height": 5
+   },
+   "room_id": "stay_room_2",
+   "asset": "hospital_bed",
+   "facing": "north"
+  },
+  {
+   "id": "labs_nurses_nurse_counter_1",
+   "name": "Nurse Counter",
+   "type": "furniture",
+   "bounds": {
+    "x": 35,
+    "y": 102,
+    "width": 6,
+    "height": 2
+   },
+   "room_id": "labs_nurses",
+   "asset": "nurse_counter",
+   "facing": "north"
+  },
+  {
+   "id": "labs_nurses_shelf_2",
+   "name": "Shelf",
+   "type": "storage",
+   "bounds": {
+    "x": 35,
+    "y": 95,
+    "width": 1,
+    "height": 4
+   },
+   "room_id": "labs_nurses",
+   "asset": "shelf",
+   "facing": "east"
+  },
+  {
+   "id": "labs_nurses_shelf_3",
+   "name": "Shelf",
+   "type": "storage",
+   "bounds": {
+    "x": 43,
+    "y": 95,
+    "width": 1,
+    "height": 4
+   },
+   "room_id": "labs_nurses",
+   "asset": "shelf",
+   "facing": "west"
+  },
+  {
+   "id": "shared_space_1_lockers_1",
+   "name": "Lockers",
+   "type": "storage",
+   "bounds": {
+    "x": 45,
+    "y": 103,
+    "width": 5,
+    "height": 1
+   },
+   "room_id": "shared_space_1",
+   "asset": "lockers",
+   "facing": "north"
+  },
+  {
+   "id": "shared_space_1_lockers_2",
+   "name": "Lockers",
+   "type": "storage",
+   "bounds": {
+    "x": 51,
+    "y": 103,
+    "width": 5,
+    "height": 1
+   },
+   "room_id": "shared_space_1",
+   "asset": "lockers",
+   "facing": "north"
+  },
+  {
+   "id": "shared_space_1_sofa_3",
+   "name": "Sofa",
+   "type": "furniture",
+   "bounds": {
+    "x": 45,
+    "y": 95,
+    "width": 2,
+    "height": 5
+   },
+   "room_id": "shared_space_1",
+   "asset": "sofa",
+   "facing": "east"
+  },
+  {
+   "id": "shared_space_1_table_4",
+   "name": "Table",
+   "type": "furniture",
+   "bounds": {
+    "x": 54,
+    "y": 95,
+    "width": 2,
+    "height": 3
+   },
+   "room_id": "shared_space_1",
+   "asset": "table",
+   "facing": "west"
+  },
+  {
+   "id": "rad_nurses_lockers_1",
+   "name": "Lockers",
+   "type": "storage",
+   "bounds": {
+    "x": 57,
+    "y": 103,
+    "width": 5,
+    "height": 1
+   },
+   "room_id": "rad_nurses",
+   "asset": "lockers",
+   "facing": "north"
+  },
+  {
+   "id": "rad_nurses_lockers_2",
+   "name": "Lockers",
+   "type": "storage",
+   "bounds": {
+    "x": 63,
+    "y": 95,
+    "width": 1,
+    "height": 5
+   },
+   "room_id": "rad_nurses",
+   "asset": "lockers",
+   "facing": "west"
+  },
+  {
+   "id": "rad_nurses_table_3",
+   "name": "Table",
+   "type": "furniture",
+   "bounds": {
+    "x": 57,
+    "y": 98,
+    "width": 2,
+    "height": 3
+   },
+   "room_id": "rad_nurses",
+   "asset": "table",
+   "facing": "east"
+  },
+  {
+   "id": "shared_space_2_lockers_1",
+   "name": "Lockers",
+   "type": "storage",
+   "bounds": {
+    "x": 65,
+    "y": 103,
+    "width": 5,
+    "height": 1
+   },
+   "room_id": "shared_space_2",
+   "asset": "lockers",
+   "facing": "north"
+  },
+  {
+   "id": "shared_space_2_lockers_2",
+   "name": "Lockers",
+   "type": "storage",
+   "bounds": {
+    "x": 71,
+    "y": 103,
+    "width": 5,
+    "height": 1
+   },
+   "room_id": "shared_space_2",
+   "asset": "lockers",
+   "facing": "north"
+  },
+  {
+   "id": "shared_space_2_sofa_3",
+   "name": "Sofa",
+   "type": "furniture",
+   "bounds": {
+    "x": 65,
+    "y": 95,
+    "width": 2,
+    "height": 5
+   },
+   "room_id": "shared_space_2",
+   "asset": "sofa",
+   "facing": "east"
+  },
+  {
+   "id": "shared_space_2_table_4",
+   "name": "Table",
+   "type": "furniture",
+   "bounds": {
+    "x": 74,
+    "y": 95,
+    "width": 2,
+    "height": 3
+   },
+   "room_id": "shared_space_2",
+   "asset": "table",
+   "facing": "west"
+  },
+  {
+   "id": "rad_manager_desk_1",
+   "name": "Desk",
+   "type": "furniture",
+   "bounds": {
+    "x": 77,
+    "y": 102,
+    "width": 4,
+    "height": 2
+   },
+   "room_id": "rad_manager",
+   "asset": "desk",
+   "facing": "north"
+  },
+  {
+   "id": "rad_manager_desk_2",
+   "name": "Desk",
+   "type": "furniture",
+   "bounds": {
+    "x": 82,
+    "y": 102,
+    "width": 4,
+    "height": 2
+   },
+   "room_id": "rad_manager",
+   "asset": "desk",
+   "facing": "north"
+  },
+  {
+   "id": "rad_manager_cabinet_3",
+   "name": "Cabinet",
+   "type": "storage",
+   "bounds": {
+    "x": 77,
+    "y": 95,
+    "width": 1,
+    "height": 3
+   },
+   "room_id": "rad_manager",
+   "asset": "cabinet",
+   "facing": "east"
+  },
+  {
+   "id": "rad_manager_cabinet_4",
+   "name": "Cabinet",
+   "type": "storage",
+   "bounds": {
+    "x": 85,
+    "y": 95,
+    "width": 1,
+    "height": 3
+   },
+   "room_id": "rad_manager",
+   "asset": "cabinet",
+   "facing": "west"
+  },
+  {
+   "id": "rad_secretary_desk_1",
+   "name": "Desk",
+   "type": "furniture",
+   "bounds": {
+    "x": 87,
+    "y": 102,
+    "width": 4,
+    "height": 2
+   },
+   "room_id": "rad_secretary",
+   "asset": "desk",
+   "facing": "north"
+  },
+  {
+   "id": "rad_secretary_desk_2",
+   "name": "Desk",
+   "type": "furniture",
+   "bounds": {
+    "x": 93,
+    "y": 95,
+    "width": 2,
+    "height": 4
+   },
+   "room_id": "rad_secretary",
+   "asset": "desk",
+   "facing": "west"
+  },
+  {
+   "id": "rad_secretary_cabinet_3",
+   "name": "Cabinet",
+   "type": "storage",
+   "bounds": {
+    "x": 92,
+    "y": 103,
+    "width": 3,
+    "height": 1
+   },
+   "room_id": "rad_secretary",
+   "asset": "cabinet",
+   "facing": "north"
+  },
+  {
+   "id": "rad_secretary_cabinet_4",
+   "name": "Cabinet",
+   "type": "storage",
+   "bounds": {
+    "x": 87,
+    "y": 95,
+    "width": 1,
+    "height": 3
+   },
+   "room_id": "rad_secretary",
+   "asset": "cabinet",
+   "facing": "east"
+  },
+  {
+   "id": "central_control_control_desk_1",
+   "name": "Control Desk",
+   "type": "furniture",
+   "bounds": {
+    "x": 103,
+    "y": 102,
+    "width": 5,
+    "height": 2
+   },
+   "room_id": "central_control",
+   "asset": "control_desk",
+   "facing": "north"
+  },
+  {
+   "id": "main_reading_desk_1",
+   "name": "Desk",
+   "type": "furniture",
+   "bounds": {
+    "x": 117,
+    "y": 102,
+    "width": 4,
+    "height": 2
+   },
+   "room_id": "main_reading",
+   "asset": "desk",
+   "facing": "north"
+  },
+  {
+   "id": "main_reading_desk_2",
+   "name": "Desk",
+   "type": "furniture",
+   "bounds": {
+    "x": 122,
+    "y": 102,
+    "width": 4,
+    "height": 2
+   },
+   "room_id": "main_reading",
+   "asset": "desk",
+   "facing": "north"
+  },
+  {
+   "id": "main_reading_cabinet_3",
+   "name": "Cabinet",
+   "type": "storage",
+   "bounds": {
+    "x": 117,
+    "y": 95,
+    "width": 1,
+    "height": 3
+   },
+   "room_id": "main_reading",
+   "asset": "cabinet",
+   "facing": "east"
+  },
+  {
+   "id": "main_reading_cabinet_4",
+   "name": "Cabinet",
+   "type": "storage",
+   "bounds": {
+    "x": 128,
+    "y": 95,
+    "width": 1,
+    "height": 3
+   },
+   "room_id": "main_reading",
+   "asset": "cabinet",
+   "facing": "west"
+  },
+  {
+   "id": "stairs_south_elevator_1",
+   "name": "Elevator",
+   "type": "furniture",
+   "bounds": {
+    "x": 130,
+    "y": 100,
+    "width": 4,
+    "height": 4
+   },
+   "room_id": "stairs_south",
+   "asset": "elevator",
+   "facing": "north"
+  },
+  {
+   "id": "doctor_room_1_desk_1",
+   "name": "Desk",
+   "type": "furniture",
+   "bounds": {
+    "x": 137,
+    "y": 102,
+    "width": 4,
+    "height": 2
+   },
+   "room_id": "doctor_room_1",
+   "asset": "desk",
+   "facing": "north"
+  },
+  {
+   "id": "doctor_room_1_desk_2",
+   "name": "Desk",
+   "type": "furniture",
+   "bounds": {
+    "x": 143,
+    "y": 95,
+    "width": 2,
+    "height": 4
+   },
+   "room_id": "doctor_room_1",
+   "asset": "desk",
+   "facing": "west"
+  },
+  {
+   "id": "doctor_room_1_cabinet_3",
+   "name": "Cabinet",
+   "type": "storage",
+   "bounds": {
+    "x": 142,
+    "y": 103,
+    "width": 3,
+    "height": 1
+   },
+   "room_id": "doctor_room_1",
+   "asset": "cabinet",
+   "facing": "north"
+  },
+  {
+   "id": "doctor_room_1_cabinet_4",
+   "name": "Cabinet",
+   "type": "storage",
+   "bounds": {
+    "x": 137,
+    "y": 95,
+    "width": 1,
+    "height": 3
+   },
+   "room_id": "doctor_room_1",
+   "asset": "cabinet",
+   "facing": "east"
+  },
+  {
+   "id": "doctor_room_2_desk_1",
+   "name": "Desk",
+   "type": "furniture",
+   "bounds": {
+    "x": 146,
+    "y": 102,
+    "width": 4,
+    "height": 2
+   },
+   "room_id": "doctor_room_2",
+   "asset": "desk",
+   "facing": "north"
+  },
+  {
+   "id": "doctor_room_2_desk_2",
+   "name": "Desk",
+   "type": "furniture",
+   "bounds": {
+    "x": 152,
+    "y": 95,
+    "width": 2,
+    "height": 4
+   },
+   "room_id": "doctor_room_2",
+   "asset": "desk",
+   "facing": "west"
+  },
+  {
+   "id": "doctor_room_2_cabinet_3",
+   "name": "Cabinet",
+   "type": "storage",
+   "bounds": {
+    "x": 151,
+    "y": 103,
+    "width": 3,
+    "height": 1
+   },
+   "room_id": "doctor_room_2",
+   "asset": "cabinet",
+   "facing": "north"
+  },
+  {
+   "id": "doctor_room_2_cabinet_4",
+   "name": "Cabinet",
+   "type": "storage",
+   "bounds": {
+    "x": 146,
+    "y": 95,
+    "width": 1,
+    "height": 3
+   },
+   "room_id": "doctor_room_2",
+   "asset": "cabinet",
+   "facing": "east"
+  },
+  {
+   "id": "doctor_room_3_desk_1",
+   "name": "Desk",
+   "type": "furniture",
+   "bounds": {
+    "x": 155,
+    "y": 102,
+    "width": 4,
+    "height": 2
+   },
+   "room_id": "doctor_room_3",
+   "asset": "desk",
+   "facing": "north"
+  },
+  {
+   "id": "doctor_room_3_desk_2",
+   "name": "Desk",
+   "type": "furniture",
+   "bounds": {
+    "x": 161,
+    "y": 95,
+    "width": 2,
+    "height": 4
+   },
+   "room_id": "doctor_room_3",
+   "asset": "desk",
+   "facing": "west"
+  },
+  {
+   "id": "doctor_room_3_cabinet_3",
+   "name": "Cabinet",
+   "type": "storage",
+   "bounds": {
+    "x": 160,
+    "y": 103,
+    "width": 3,
+    "height": 1
+   },
+   "room_id": "doctor_room_3",
+   "asset": "cabinet",
+   "facing": "north"
+  },
+  {
+   "id": "doctor_room_3_cabinet_4",
+   "name": "Cabinet",
+   "type": "storage",
+   "bounds": {
+    "x": 155,
+    "y": 95,
+    "width": 1,
+    "height": 3
+   },
+   "room_id": "doctor_room_3",
+   "asset": "cabinet",
+   "facing": "east"
+  },
+  {
+   "id": "doctors_rest_lockers_1",
+   "name": "Lockers",
+   "type": "storage",
+   "bounds": {
+    "x": 164,
+    "y": 103,
+    "width": 5,
+    "height": 1
+   },
+   "room_id": "doctors_rest",
+   "asset": "lockers",
+   "facing": "north"
+  },
+  {
+   "id": "doctors_rest_lockers_2",
+   "name": "Lockers",
+   "type": "storage",
+   "bounds": {
+    "x": 170,
+    "y": 103,
+    "width": 5,
+    "height": 1
+   },
+   "room_id": "doctors_rest",
+   "asset": "lockers",
+   "facing": "north"
+  },
+  {
+   "id": "doctors_rest_sofa_3",
+   "name": "Sofa",
+   "type": "furniture",
+   "bounds": {
+    "x": 164,
+    "y": 95,
+    "width": 2,
+    "height": 5
+   },
+   "room_id": "doctors_rest",
+   "asset": "sofa",
+   "facing": "east"
+  },
+  {
+   "id": "doctors_rest_table_4",
+   "name": "Table",
+   "type": "furniture",
+   "bounds": {
+    "x": 175,
+    "y": 95,
+    "width": 2,
+    "height": 3
+   },
+   "room_id": "doctors_rest",
+   "asset": "table",
+   "facing": "west"
+  },
+  {
+   "id": "ed_changing_lockers_1",
+   "name": "Lockers",
+   "type": "storage",
+   "bounds": {
+    "x": 178,
+    "y": 103,
+    "width": 5,
+    "height": 1
+   },
+   "room_id": "ed_changing",
+   "asset": "lockers",
+   "facing": "north"
+  },
+  {
+   "id": "ed_changing_lockers_2",
+   "name": "Lockers",
+   "type": "storage",
+   "bounds": {
+    "x": 183,
+    "y": 95,
+    "width": 1,
+    "height": 5
+   },
+   "room_id": "ed_changing",
+   "asset": "lockers",
+   "facing": "west"
+  },
+  {
+   "id": "ed_changing_table_3",
+   "name": "Table",
+   "type": "furniture",
+   "bounds": {
+    "x": 178,
+    "y": 98,
+    "width": 2,
+    "height": 3
+   },
+   "room_id": "ed_changing",
+   "asset": "table",
+   "facing": "east"
+  },
+  {
+   "id": "ed_staff_wc_wc_cubicles_1",
+   "name": "Wc Cubicles",
+   "type": "furniture",
+   "bounds": {
+    "x": 185,
+    "y": 98,
+    "width": 3,
+    "height": 6
+   },
+   "room_id": "ed_staff_wc",
+   "asset": "wc_cubicles",
+   "facing": "east"
+  },
+  {
+   "id": "ed_staff_wc_sink_counter_2",
+   "name": "Sink Counter",
+   "type": "furniture",
+   "bounds": {
+    "x": 189,
+    "y": 98,
+    "width": 1,
+    "height": 4
+   },
+   "room_id": "ed_staff_wc",
+   "asset": "sink_counter",
+   "facing": "west"
+  },
+  {
+   "id": "envelope_1",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 6,
+    "y": 39,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_2",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 6,
+    "y": 40,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_3",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 6,
+    "y": 41,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_4",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 6,
+    "y": 42,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_5",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 6,
+    "y": 43,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_6",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 6,
+    "y": 44,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_7",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 6,
+    "y": 45,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_8",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 190,
+    "y": 46,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_9",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 190,
+    "y": 47,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_10",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 190,
+    "y": 48,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_11",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 190,
+    "y": 49,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_12",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 190,
+    "y": 50,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_13",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 190,
+    "y": 51,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_14",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 190,
+    "y": 52,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_15",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 190,
+    "y": 53,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_16",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 190,
+    "y": 54,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_17",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 190,
+    "y": 55,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_18",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 56,
+    "y": 56,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_19",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 190,
+    "y": 56,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_20",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 56,
+    "y": 57,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_21",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 190,
+    "y": 57,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_22",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 56,
+    "y": 58,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_23",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 190,
+    "y": 58,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_24",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 56,
+    "y": 59,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_25",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 190,
+    "y": 59,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_26",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 56,
+    "y": 60,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_27",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 190,
+    "y": 60,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_28",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 6,
+    "y": 61,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_29",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 56,
+    "y": 61,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_30",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 190,
+    "y": 61,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_31",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 6,
+    "y": 62,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_32",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 56,
+    "y": 62,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_33",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 190,
+    "y": 62,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_34",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 6,
+    "y": 63,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_35",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 56,
+    "y": 63,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_36",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 190,
+    "y": 63,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_37",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 6,
+    "y": 64,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_38",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 56,
+    "y": 64,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_39",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 190,
+    "y": 64,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_40",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 6,
+    "y": 65,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_41",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 56,
+    "y": 65,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_42",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 190,
+    "y": 65,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_43",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 56,
+    "y": 66,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_44",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 190,
+    "y": 66,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_45",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 56,
+    "y": 67,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_46",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 190,
+    "y": 67,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_47",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 56,
+    "y": 68,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_48",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 190,
+    "y": 68,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_49",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 56,
+    "y": 69,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_50",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 190,
+    "y": 69,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_51",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 56,
+    "y": 70,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_52",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 190,
+    "y": 70,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_53",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 56,
+    "y": 71,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_54",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 190,
+    "y": 71,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_55",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 56,
+    "y": 72,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_56",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 190,
+    "y": 72,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_57",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 56,
+    "y": 73,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_58",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 190,
+    "y": 73,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_59",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 56,
+    "y": 74,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_60",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 190,
+    "y": 74,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_61",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 56,
+    "y": 75,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_62",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 190,
+    "y": 75,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_63",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 56,
+    "y": 76,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_64",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 190,
+    "y": 76,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_65",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 56,
+    "y": 77,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_66",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 190,
+    "y": 77,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_67",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 56,
+    "y": 78,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_68",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 190,
+    "y": 78,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_69",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 190,
+    "y": 79,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_70",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 190,
+    "y": 80,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_71",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 190,
+    "y": 81,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_72",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 190,
+    "y": 82,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_73",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 190,
+    "y": 83,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_74",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 190,
+    "y": 84,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_75",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 190,
+    "y": 85,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_76",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 190,
+    "y": 86,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_77",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 190,
+    "y": 87,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_78",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 6,
+    "y": 88,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_79",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 190,
+    "y": 88,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_80",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 6,
+    "y": 89,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_81",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 190,
+    "y": 89,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_82",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 6,
+    "y": 90,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_83",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 190,
+    "y": 90,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_84",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 6,
+    "y": 91,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_85",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 190,
+    "y": 91,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_86",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 6,
+    "y": 92,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_87",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 190,
+    "y": 92,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_88",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 6,
+    "y": 93,
+    "width": 1,
+    "height": 1
+   }
+  },
+  {
+   "id": "envelope_89",
+   "name": "Exterior wall",
+   "type": "wall",
+   "bounds": {
+    "x": 190,
+    "y": 93,
+    "width": 1,
+    "height": 1
+   }
+  }
+ ],
+ "outdoor_areas": [
+  {
+   "id": "entrance_plaza",
+   "name": "Entrance Plaza",
+   "kind": "plaza",
+   "bounds": {
+    "x": 89,
+    "y": 2,
+    "width": 54,
+    "height": 13
+   }
+  },
+  {
+   "id": "ed_planter",
+   "name": "ED Garden",
+   "kind": "garden",
+   "bounds": {
+    "x": 158,
+    "y": 22,
+    "width": 16,
+    "height": 7
+   }
+  },
+  {
+   "id": "west_courtyard",
+   "name": "Healing Garden",
+   "kind": "courtyard",
+   "bounds": {
+    "x": 57,
+    "y": 57,
+    "width": 18,
+    "height": 21
+   }
+  },
+  {
+   "id": "inner_courtyard",
+   "name": "Inner Courtyard",
+   "kind": "courtyard",
+   "bounds": {
+    "x": 117,
+    "y": 57,
+    "width": 26,
+    "height": 20
+   }
+  },
+  {
+   "id": "ambulance_bay",
+   "name": "Ambulance Bay",
+   "kind": "parking",
+   "bounds": {
+    "x": 192,
+    "y": 48,
+    "width": 15,
+    "height": 53
+   }
+  },
+  {
+   "id": "drop_off",
+   "name": "Drop-off Lane",
+   "kind": "road",
+   "bounds": {
+    "x": 144,
+    "y": 2,
+    "width": 63,
+    "height": 17
+   }
+  },
+  {
+   "id": "south_road",
+   "name": "Service Road",
+   "kind": "road",
+   "bounds": {
+    "x": 0,
+    "y": 106,
+    "width": 208,
+    "height": 6
+   }
+  },
+  {
+   "id": "west_lawn",
+   "name": "West Lawn",
+   "kind": "garden",
+   "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 5,
+    "height": 105
+   }
+  }
+ ]
+}

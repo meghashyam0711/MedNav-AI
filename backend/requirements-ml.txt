@@ -1,0 +1,12 @@
+# Machine-learning stack (perception, LSTM prediction, PPO).
+# The core simulator, API and tests in requirements.txt run without these.
+#
+# PyTorch with CUDA 12.6 (RTX GPUs). For a CPU-only machine use
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+--extra-index-url https://download.pytorch.org/whl/cu126
+torch>=2.6
+numpy>=2.1
+opencv-python-headless>=4.10
+gymnasium>=1.0
+# YOLOv8 (AGPL-3.0). Downloads the official yolov8n.pt (~6 MB) to backend/models/ on first use.
+ultralytics>=8.3

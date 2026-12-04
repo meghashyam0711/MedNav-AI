@@ -1,0 +1,169 @@
+{
+  "ttc": {
+    "analytic": {
+      "mae_s": 0.154,
+      "samples": 250,
+      "missed": 51,
+      "false_alarms_lt_2s": 13
+    },
+    "predicted": {
+      "mae_s": 0.215,
+      "samples": 246,
+      "missed": 55,
+      "false_alarms_lt_2s": 9
+    }
+  },
+  "risk": {
+    "samples": 3000,
+    "accuracy": 0.871,
+    "within_one_level": 1.0,
+    "dangerous_underestimates": 101,
+    "confusion_truth_vs_predicted": {
+      "LOW": {
+        "LOW": 2355,
+        "MODERATE": 4,
+        "HIGH": 0,
+        "CRITICAL": 0
+      },
+      "MODERATE": {
+        "LOW": 281,
+        "MODERATE": 141,
+        "HIGH": 0,
+        "CRITICAL": 0
+      },
+      "HIGH": {
+        "LOW": 0,
+        "MODERATE": 66,
+        "HIGH": 57,
+        "CRITICAL": 0
+      },
+      "CRITICAL": {
+        "LOW": 0,
+        "MODERATE": 0,
+        "HIGH": 35,
+        "CRITICAL": 61
+      }
+    }
+  },
+  "strategies": [
+    {
+      "scenario_id": "dynamic_pedestrians",
+      "decision_strategy": "weighted",
+      "status": "success",
+      "duration_s": 112.8,
+      "path_length_m": 52.79,
+      "collisions": 0,
+      "min_human_distance_m": 0.027,
+      "safety_overrides": 855,
+      "stops": 2,
+      "replans": 11,
+      "decision_latency_ms": 0.06,
+      "decision_latency_p95_ms": 0.08,
+      "action_counts": {
+        "CONTINUE": 519,
+        "REDUCE_SPEED": 310,
+        "STOP": 243,
+        "ALTERNATIVE_ROUTE": 26,
+        "WAIT": 30
+      }
+    },
+    {
+      "scenario_id": "dynamic_pedestrians",
+      "decision_strategy": "fuzzy",
+      "status": "success",
+      "duration_s": 103.8,
+      "path_length_m": 62.33,
+      "collisions": 0,
+      "min_human_distance_m": 0.073,
+      "safety_overrides": 813,
+      "stops": 4,
+      "replans": 8,
+      "decision_latency_ms": 0.24,
+      "decision_latency_p95_ms": 0.309,
+      "action_counts": {
+        "CONTINUE": 855,
+        "REDUCE_SPEED": 19,
+        "WAIT": 62,
+        "STOP": 82,
+        "ALTERNATIVE_ROUTE": 20
+      }
+    },
+    {
+      "scenario_id": "static_obstacles",
+      "decision_strategy": "weighted",
+      "status": "success",
+      "duration_s": 110.1,
+      "path_length_m": 117.1,
+      "collisions": 0,
+      "min_human_distance_m": null,
+      "safety_overrides": 33,
+      "stops": 0,
+      "replans": 9,
+      "decision_latency_ms": 0.049,
+      "decision_latency_p95_ms": 0.064,
+      "action_counts": {
+        "CONTINUE": 1101
+      }
+    },
+    {
+      "scenario_id": "static_obstacles",
+      "decision_strategy": "fuzzy",
+      "status": "success",
+      "duration_s": 110.1,
+      "path_length_m": 117.1,
+      "collisions": 0,
+      "min_human_distance_m": null,
+      "safety_overrides": 33,
+      "stops": 0,
+      "replans": 9,
+      "decision_latency_ms": 0.208,
+      "decision_latency_p95_ms": 0.232,
+      "action_counts": {
+        "CONTINUE": 1101
+      }
+    },
+    {
+      "scenario_id": "complex",
+      "decision_strategy": "weighted",
+      "status": "success",
+      "duration_s": 154.3,
+      "path_length_m": 85.85,
+      "collisions": 0,
+      "min_human_distance_m": 0.023,
+      "safety_overrides": 1478,
+      "stops": 6,
+      "replans": 14,
+      "decision_latency_ms": 0.064,
+      "decision_latency_p95_ms": 0.09,
+      "action_counts": {
+        "CONTINUE": 827,
+        "WAIT": 102,
+        "ALTERNATIVE_ROUTE": 110,
+        "REDUCE_SPEED": 414,
+        "STOP": 90
+      }
+    },
+    {
+      "scenario_id": "complex",
+      "decision_strategy": "fuzzy",
+      "status": "success",
+      "duration_s": 206.35,
+      "path_length_m": 94.25,
+      "collisions": 0,
+      "min_human_distance_m": 0.025,
+      "safety_overrides": 1824,
+      "stops": 13,
+      "replans": 24,
+      "decision_latency_ms": 0.275,
+      "decision_latency_p95_ms": 0.512,
+      "action_counts": {
+        "CONTINUE": 1338,
+        "WAIT": 222,
+        "ALTERNATIVE_ROUTE": 141,
+        "REDUCE_SPEED": 67,
+        "STOP": 286,
+        "RESUME": 9
+      }
+    }
+  ]
+}
